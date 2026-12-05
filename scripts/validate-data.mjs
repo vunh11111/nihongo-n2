@@ -17,6 +17,13 @@ import { readFileSync } from "node:fs";
 //   star     (8)  Hái sao: before + 4 mảnh `pieces` theo thứ tự đúng + after
 //   cloze    (9)  bài đọc có chỗ trống [1], [2]... + câu hỏi tương ứng
 //   short (10), medium (11), ab (12), long (13), info (14): bài đọc + các câu hỏi
+//
+// N1 (src/data/n1/): 13 mondai, dùng lại các loại ở trên:
+//   reading (1), context (2), synonym (3), usage (4), grammar (5), star (6), cloze (7), short (8),
+//   medium = Trung văn 1 (9), medium2 = Trung văn 2 (10), ab = So sánh A-B (11), long (12), info (13)
+//   Các bài đọc của N1 phải có đúng số câu hỏi quy định (perSet): đục lỗ 5, trung văn 1: 3, trung văn 2: 4,
+//   so sánh A-B: 3, trường văn: 4, tìm thông tin: 2. Đoản văn không giới hạn số câu.
+//   File N1 để mảng rỗng [] là hợp lệ (chưa có dữ liệu).
 const FILES = [
   { file: "src/data/reading.json", kind: "reading" },
   { file: "src/data/kanji.json", kind: "kanji" },
@@ -32,6 +39,21 @@ const FILES = [
   { file: "src/data/ab.json", kind: "ab" },
   { file: "src/data/long.json", kind: "long" },
   { file: "src/data/info.json", kind: "info" },
+
+  // ----- N1 -----
+  { file: "src/data/n1/reading.json", kind: "reading" },
+  { file: "src/data/n1/context.json", kind: "context" },
+  { file: "src/data/n1/synonym.json", kind: "synonym" },
+  { file: "src/data/n1/usage.json", kind: "usage" },
+  { file: "src/data/n1/grammar.json", kind: "grammar" },
+  { file: "src/data/n1/star.json", kind: "star" },
+  { file: "src/data/n1/cloze.json", kind: "cloze", perSet: 5 },
+  { file: "src/data/n1/short.json", kind: "short" },
+  { file: "src/data/n1/medium.json", kind: "medium", perSet: 3 },
+  { file: "src/data/n1/medium2.json", kind: "medium2", perSet: 4 },
+  { file: "src/data/n1/ab.json", kind: "ab", perSet: [2, 3]},
+  { file: "src/data/n1/long.json", kind: "long", perSet: 4 },
+  { file: "src/data/n1/info.json", kind: "info", perSet: 2 },
 ];
 
 const REQUIRED = {
@@ -44,7 +66,7 @@ const REQUIRED = {
   grammar: ["id", "sentence", "answer", "choices", "meaning", "grammar"],
   star: ["id", "pieces", "meaning"],
 };
-const SET_KINDS = new Set(["cloze", "short", "medium", "ab", "long", "info"]);
+const SET_KINDS = new Set(["cloze", "short", "medium", "medium2", "ab", "long", "info"]);
 
 // Chấp nhận cả dấu half-width [ ] lẫn full-width ［ ］ để đánh dấu phần cần hỏi
 const MARK_TEST = /[\[［].+[\]］]/;
@@ -111,7 +133,7 @@ function checkChoices(q, at) {
   }
 }
 
-for (const { file, kind } of FILES) {
+for (const { file, kind, perSet } of FILES) {
   const list = JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), "utf8"));
   const ids = new Set();
   const seen = new Map(); // để cảnh báo dữ liệu trùng nội dung
@@ -124,7 +146,7 @@ for (const { file, kind } of FILES) {
 
     let key;
     if (SET_KINDS.has(kind)) {
-      validateSet(q, at, kind);
+      validateSet(q, at, kind, perSet);
       key = (q.passages ?? []).map((p) => p?.text).join("|");
     } else if (kind === "star") {
       for (const f of REQUIRED.star) if (q[f] === undefined || q[f] === "") errors.push(`${at}: thiếu trường "${f}"`);
@@ -186,7 +208,7 @@ function validateStar(q, at) {
 }
 
 // Các trò đọc hiểu (mondai 9-14): 1 bài đọc (passages) + nhiều câu hỏi (questions)
-function validateSet(q, at, kind) {
+function validateSet(q, at, kind, perSet) {
   if (!Array.isArray(q.passages) || q.passages.length === 0) {
     errors.push(`${at}: cần mảng passages có ít nhất 1 đoạn`);
   } else {
@@ -207,6 +229,11 @@ function validateSet(q, at, kind) {
     errors.push(`${at}: cần mảng questions có ít nhất 1 câu hỏi`);
     return;
   }
+  if (perSet !== undefined) {
+  const allowed = Array.isArray(perSet) ? perSet : [perSet];
+  if (!allowed.includes(q.questions.length))
+    errors.push(`${at}: mỗi bài cần có ${allowed.join(" hoặc ")} câu hỏi (đang có ${q.questions.length})`);
+}
   const qids = new Set();
   q.questions.forEach((sub, i) => {
     const sat = `${at} › câu ${i + 1} (${sub.id ?? "không có id"})`;

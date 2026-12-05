@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { GAMES } from "../games.js";
+import { gamesOf } from "../games.js";
 import { buildStarDeck, pickRandomGame } from "../lib/quiz.js";
 
 const SLOTS = 4;
@@ -85,7 +85,7 @@ export default function StarGame({ game }) {
     setFinished(false);
   };
 
-  const playRandomOther = () => navigate(pickRandomGame(GAMES, game.id).path);
+  const playRandomOther = () => navigate(pickRandomGame(gamesOf(game.level), game.id).path);
 
   // Phím tắt: 1-4 xếp/bỏ mảnh, Backspace bỏ mảnh vừa xếp, Enter / Space / mũi tên phải để kiểm tra rồi sang câu tiếp
   useEffect(() => {
@@ -115,7 +115,7 @@ export default function StarGame({ game }) {
         <p>{score === deck.length ? "Tuyệt vời, bạn trả lời đúng tất cả." : "Hãy luyện lại để nhớ chắc hơn nhé."}</p>
         <div className="row">
           <button className="btn primary" onClick={restart}>Chơi lại</button>
-          {GAMES.length > 1 && (
+          {gamesOf(game.level).length > 1 && (
             <button className="btn" onClick={playRandomOther}>🎲 Trò ngẫu nhiên khác</button>
           )}
         </div>
@@ -187,7 +187,7 @@ export default function StarGame({ game }) {
       </div>
 
       <div className="feedback" aria-live="polite">
-        {!checked && <span className="hint">Bấm mảnh (hoặc phím 1-4) để xếp vào ô trống. Bấm ô đã xếp hoặc Backspace để bỏ ra.</span>}
+        {!checked && <span className="hint"></span>}
         {checked && (
           <>
             <b className={starOk ? "ok" : "bad"}>

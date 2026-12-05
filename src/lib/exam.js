@@ -1,94 +1,110 @@
-import { GAMES } from "../games.js";
+import { gamesOf } from "../games.js";
 import { buildDeck, buildStarDeck, shuffle } from "./quiz.js";
 
-// ===== Cấu trúc đề thi thật =====
-// Với mondai 1-8: count = SỐ CÂU lấy ngẫu nhiên từ database.
-// Với mondai 9-14 (bài đọc): count = SỐ BÀI; số câu hỏi do dữ liệu của từng bài quyết định
-//   m9 Đục lỗ: 1 bài (số chỗ trống của bài) | m10: 5 bài x 1 câu | m11: 3 bài x 3 câu
-//   m12: 1 bài (2 câu) | m13: 1 bài (3 câu) | m14: 1 bài (2 câu)
+// ===== Cấu trúc đề thi thật (theo từng cấp độ) =====
+// count = SỐ CÂU lấy ngẫu nhiên (mondai dạng câu hỏi lẻ) hoặc SỐ BÀI (mondai dạng bài đọc;
+// số câu hỏi của mỗi bài do dữ liệu của bài đó quyết định).
 // Muốn đổi cấu trúc đề thì chỉ cần sửa các con số này.
-export const EXAM_SPEC = {
-  1: { count: 5 },
-  2: { count: 5 },
-  3: { count: 3 },
-  4: { count: 7 },
-  5: { count: 5 },
-  6: { count: 5 },
-  7: { count: 12 },
-  8: { count: 5 },
-  9: { count: 1 },
-  10: { count: 5 },
-  11: { count: 3 },
-  12: { count: 1 },
-  13: { count: 1 },
-  14: { count: 1 },
+export const EXAM_SPECS = {
+  // N2 - mondai 1-8: số câu | mondai 9-14: số bài
+  //   m9 Đục lỗ: 1 bài (số chỗ trống của bài) | m10: 5 bài x 1 câu | m11: 3 bài x 3 câu
+  //   m12: 1 bài (2 câu) | m13: 1 bài (3 câu) | m14: 1 bài (2 câu)
+  n2: {
+    1: { count: 5 },
+    2: { count: 5 },
+    3: { count: 3 },
+    4: { count: 7 },
+    5: { count: 5 },
+    6: { count: 5 },
+    7: { count: 12 },
+    8: { count: 5 },
+    9: { count: 1 },
+    10: { count: 5 },
+    11: { count: 3 },
+    12: { count: 1 },
+    13: { count: 1 },
+    14: { count: 1 },
+  },
+  // N1 - mondai 1-6: số câu | mondai 7-13: số bài
+  //   m7 Đục lỗ: 1 bài (5 câu) | m8 Đoản văn: 4 bài | m9 Trung văn 1: 3 bài x 3 câu
+  //   m10 Trung văn 2: 1 bài (4 câu) | m11 So sánh A-B: 1 bài (3 câu)
+  //   m12 Trường văn: 1 bài (4 câu) | m13 Tìm thông tin: 1 bài (2 câu)
+  n1: {
+    1: { count: 6 },
+    2: { count: 7 },
+    3: { count: 6 },
+    4: { count: 6 },
+    5: { count: 10 },
+    6: { count: 5 },
+    7: { count: 1 },
+    8: { count: 4 },
+    9: { count: 3 },
+    10: { count: 1 },
+    11: { count: 1 },
+    12: { count: 1 },
+    13: { count: 1 },
+  },
 };
 
-// Phần thi: mondai 1-9 là từ vựng + ngữ pháp, mondai 10-14 là đọc hiểu
-export const SECTIONS = [
-  { id: "language", title: "Từ vựng + Ngữ pháp", from: 1, to: 9 },
-  { id: "reading", title: "Đọc hiểu", from: 10, to: 14 },
-];
-export const sectionOf = (mondai) => SECTIONS.find((s) => mondai >= s.from && mondai <= s.to);
+// Phần thi: N2 mondai 1-9 là từ vựng + ngữ pháp, 10-14 là đọc hiểu; N1 mondai 1-7 và 8-13
+export const SECTIONS_BY_LEVEL = {
+  n2: [
+    { id: "language", title: "Từ vựng + Ngữ pháp", from: 1, to: 9 },
+    { id: "reading", title: "Đọc hiểu", from: 10, to: 14 },
+  ],
+  n1: [
+    { id: "language", title: "Từ vựng + Ngữ pháp", from: 1, to: 7 },
+    { id: "reading", title: "Đọc hiểu", from: 8, to: 13 },
+  ],
+};
 
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 // Các chế độ thi: thời gian chọn trong khoảng [min, max] phút
-export const MODES = [
-  {
-    id: "language",
-    title: "Từ vựng + Ngữ pháp",
-    desc: "Mondai 1 → 9",
-    mondai: range(1, 9),
-    min: 30,
-    max: 40,
-    defaultMinutes: 35,
-  },
-  {
-    id: "reading",
-    title: "Đọc hiểu",
-    desc: "Mondai 10 → 14",
-    mondai: range(10, 14),
-    min: 65,
-    max: 75,
-    defaultMinutes: 70,
-  },
-  {
-    id: "full",
-    title: "Toàn bộ đề",
-    desc: "Mondai 1 → 14",
-    mondai: range(1, 14),
-    min: 105,
-    max: 105,
-    defaultMinutes: 105,
-  },
-];
-export const getMode = (id) => MODES.find((m) => m.id === id) ?? MODES[2];
+export const MODES_BY_LEVEL = {
+  n2: [
+    { id: "language", title: "Từ vựng + Ngữ pháp", desc: "Mondai 1 → 9", mondai: range(1, 9), min: 30, max: 40, defaultMinutes: 35 },
+    { id: "reading", title: "Đọc hiểu", desc: "Mondai 10 → 14", mondai: range(10, 14), min: 65, max: 75, defaultMinutes: 70 },
+    { id: "full", title: "Toàn bộ đề", desc: "Mondai 1 → 14", mondai: range(1, 14), min: 105, max: 105, defaultMinutes: 105 },
+  ],
+  n1: [
+    { id: "language", title: "Từ vựng + Ngữ pháp", desc: "Mondai 1 → 7", mondai: range(1, 7), min: 35, max: 45, defaultMinutes: 40 },
+    { id: "reading", title: "Đọc hiểu", desc: "Mondai 8 → 13", mondai: range(8, 13), min: 65, max: 75, defaultMinutes: 70 },
+    { id: "full", title: "Toàn bộ đề", desc: "Mondai 1 → 13", mondai: range(1, 13), min: 110, max: 110, defaultMinutes: 110 },
+  ],
+};
+export const getModes = (level) => MODES_BY_LEVEL[level] ?? MODES_BY_LEVEL.n2;
+export const getMode = (level, id) => {
+  const modes = getModes(level);
+  return modes.find((m) => m.id === id) ?? modes[modes.length - 1];
+};
+const specOf = (level) => EXAM_SPECS[level] ?? EXAM_SPECS.n2;
+const findGame = (level, mondai) => gamesOf(level).find((g) => g.mondai === mondai);
 
 // ===== Lấy ngẫu nhiên =====
-// GAMES[].questions đã được loại câu trùng nội dung trong games.js nên ở đây chỉ cần xáo rồi lấy.
+// games[].questions đã được loại câu trùng nội dung trong games.js nên ở đây chỉ cần xáo rồi lấy.
 const randomPool = (game) => shuffle(game.questions);
 
 // Mỗi mondai: cần bao nhiêu, database hiện có bao nhiêu (đã loại trùng)
-export function getAvailability(modeId) {
-  return getMode(modeId).mondai.map((m) => {
-    const game = GAMES.find((g) => g.mondai === m);
+export function getAvailability(level, modeId) {
+  return getMode(level, modeId).mondai.map((m) => {
+    const game = findGame(level, m);
     return {
       mondai: m,
       title: game?.title ?? `Mondai ${m}`,
       unit: game?.kind === "reading" ? "bài" : "câu",
-      need: EXAM_SPEC[m]?.count ?? 0,
+      need: specOf(level)[m]?.count ?? 0,
       have: game ? game.questions.length : 0,
     };
   });
 }
 
 // Tạo đề thi: danh sách câu hỏi (đã trải phẳng) theo đúng thứ tự mondai
-export function buildExam(modeId) {
+export function buildExam(level, modeId) {
   const items = [];
-  for (const m of getMode(modeId).mondai) {
-    const game = GAMES.find((g) => g.mondai === m);
-    const need = EXAM_SPEC[m]?.count ?? 0;
+  for (const m of getMode(level, modeId).mondai) {
+    const game = findGame(level, m);
+    const need = specOf(level)[m]?.count ?? 0;
     if (!game || !need) continue;
     const picked = randomPool(game).slice(0, need);
 
@@ -133,7 +149,7 @@ export function isCorrect(item, answer) {
   return answer === item.q.answer;
 }
 
-export function scoreExam(items, answers) {
+export function scoreExam(level, items, answers) {
   const rows = new Map();
   let correct = 0;
   let answered = 0;
@@ -148,7 +164,7 @@ export function scoreExam(items, answers) {
     rows.set(it.mondai, row);
   }
   const list = [...rows.values()].sort((a, b) => a.mondai - b.mondai);
-  const sections = SECTIONS.map((s) => {
+  const sections = (SECTIONS_BY_LEVEL[level] ?? SECTIONS_BY_LEVEL.n2).map((s) => {
     const inSection = list.filter((r) => r.mondai >= s.from && r.mondai <= s.to);
     return {
       id: s.id,

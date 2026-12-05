@@ -1,0 +1,884 @@
+[
+  {
+    "id": "n1_2010_07_m2_07",
+    "mondai": "問題2",
+    "sentence": "この連載小説は全12話で[ ]する。",
+    "answer": "完結",
+    "choices": [
+      "静止",
+      "成就",
+      "完結",
+      "終息"
+    ],
+    "meaning": "Bộ tiểu thuyết đăng nhiều kỳ này sẽ hoàn thành trong tất cả 12 tập.",
+    "explanation": "完結: hoàn thành, kết thúc (tác phẩm, tiểu thuyết, phim).",
+    "choice_meanings": {
+      "静止": "đứng yên, tĩnh lặng",
+      "成就": "thành tựu, đạt được (nguyện vọng, ước mơ)",
+      "完結": "hoàn thành, kết thúc (tác phẩm)",
+      "終息": "chấm dứt, dập tắt (dịch bệnh, sự cố)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m2_08",
+    "mondai": "問題2",
+    "sentence": "会議で質問に答えられなくて困っていたら、課長が[ ]してくれた。",
+    "answer": "フォロー",
+    "choices": [
+      "キープ",
+      "フォロー",
+      "マッチ",
+      "アップ"
+    ],
+    "meaning": "Khi tôi gặp khó khăn vì không trả lời được câu hỏi trong cuộc họp, trưởng phòng đã hỗ trợ giúp tôi.",
+    "explanation": "フォロー: hỗ trợ, giúp đỡ, theo sát (follow/support).",
+    "choice_meanings": {
+      "キープ": "giữ nguyên, duy trì (keep)",
+      "フォロー": "hỗ trợ, giúp đỡ, theo sát (follow)",
+      "マッチ": "phù hợp, ăn khớp (match)",
+      "アップ": "nâng cao, tăng lên (up)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m2_09",
+    "mondai": "問題2",
+    "sentence": "この春、とうとう[ ]のマイホームを手に入れた。",
+    "answer": "念願",
+    "choices": [
+      "切望",
+      "欲望",
+      "念願",
+      "志願"
+    ],
+    "meaning": "Mùa xuân này, cuối cùng tôi đã có được ngôi nhà riêng hằng mong ước.",
+    "explanation": "念願: nguyện vọng, hằng mong ước.",
+    "choice_meanings": {
+      "切望": "khao khát, thèm muốn",
+      "欲望": "ham muốn, dục vọng",
+      "念願": "nguyện vọng, hằng mong ước",
+      "志願": "tự nguyện, đăng ký nguyện vọng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m2_10",
+    "mondai": "問題2",
+    "sentence": "会議ではA案に賛成したが、[ ]を言えばB案の方がいいと思う。",
+    "answer": "本音",
+    "choices": [
+      "本音",
+      "本気",
+      "弱音",
+      "弱気"
+    ],
+    "meaning": "Trong cuộc họp tôi đã tán thành phương án A, nhưng nói thật lòng thì tôi nghĩ phương án B tốt hơn.",
+    "explanation": "本音: ý định thực sự, suy nghĩ thật lòng.",
+    "choice_meanings": {
+      "本音": "suy nghĩ thật lòng, ý định thực sự",
+      "本気": "nghiêm túc, đứng đắn",
+      "弱音": "than thở, yếu đuối",
+      "弱気": "rụt rè, nhút nhát"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m2_11",
+    "mondai": "問題2",
+    "sentence": "先方に協力を依頼したが、[ ]断られてしまった。",
+    "answer": "やんわり",
+    "choices": [
+      "しんなり",
+      "やんわり",
+      "うんざり",
+      "ひんやり"
+    ],
+    "meaning": "Tôi đã nhờ đối phương hợp tác nhưng bị từ chối khéo léo.",
+    "explanation": "やんわり: nhẹ nhàng, khéo léo (từ chối).",
+    "choice_meanings": {
+      "しんなり": "mềm mại, ỉu đi (rau củ)",
+      "やんわり": "nhẹ nhàng, khéo léo",
+      "うんざり": "chán ngấy, phát bực",
+      "ひんやり": "mát mẻ, lạnh lẽo dễ chịu"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m2_12",
+    "mondai": "問題2",
+    "sentence": "[ ]ホテルでは、全室禁煙です。",
+    "answer": "当",
+    "choices": [
+      "自",
+      "主",
+      "実",
+      "当"
+    ],
+    "meaning": "Khách sạn chúng tôi cấm hút thuốc ở tất cả các phòng.",
+    "explanation": "当: này, phía chúng tôi (当ホテル: khách sạn này/khách sạn chúng tôi).",
+    "choice_meanings": {
+      "自": "tự, chính mình (dùng trong 自社)",
+      "主": "chính (dùng trong 主に)",
+      "実": "thực tế",
+      "当": "này, quý (dùng trong 当ホテル, 当社)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m2_13",
+    "mondai": "問題2",
+    "sentence": "新しいビジネスを始めるにあたっては、[ ]計画を立てる必要がある。",
+    "answer": "綿密な",
+    "choices": [
+      "零細な",
+      "綿密な",
+      "繊細な",
+      "濃密な"
+    ],
+    "meaning": "Khi bắt đầu một công việc kinh doanh mới, cần lập kế hoạch tỉ mỉ, chặt chẽ.",
+    "explanation": "綿密な: tỉ mỉ, chặt chẽ, kỹ lưỡng (kế hoạch).",
+    "choice_meanings": {
+      "零細な": "nhỏ lẻ, manh mún (doanh nghiệp)",
+      "綿密な": "tỉ mỉ, chặt chẽ, kỹ lưỡng",
+      "繊細な": "tinh tế, mảnh mai, nhạy cảm",
+      "濃密な": "đậm đặc, dày đặc"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m2_07",
+    "mondai": "問題2",
+    "sentence": "各国のテレビがそのニュースを[ ]。",
+    "answer": "報じた",
+    "choices": [
+      "投じた",
+      "配送した",
+      "報じた",
+      "配布した"
+    ],
+    "meaning": "Truyền hình các nước đã đưa tin về tin tức đó.",
+    "explanation": "報じた (報じる): đưa tin, thông báo.",
+    "choice_meanings": {
+      "投じた": "đầu tư, ném vào",
+      "配送した": "giao hàng, vận chuyển",
+      "報じた": "đưa tin, báo tin",
+      "配布した": "phân phát (tài liệu)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m2_08",
+    "mondai": "問題2",
+    "sentence": "森林伐採が環境に[ ]影響は大きい。",
+    "answer": "及ぼす",
+    "choices": [
+      "及ぼす",
+      "授ける",
+      "費やす",
+      "掲げる"
+    ],
+    "meaning": "Việc chặt phá rừng gây ra ảnh hưởng lớn đến môi trường.",
+    "explanation": "及ぼす: gây ra, ảnh hưởng tới (影響を及ぼす).",
+    "choice_meanings": {
+      "及ぼす": "gây ra, ảnh hưởng tới",
+      "授ける": "truyền thụ, ban cho",
+      "費やす": "tiêu tốn, dành (thời gian/tiền bạc)",
+      "掲げる": "treo lên, đưa ra (mục tiêu)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m2_09",
+    "mondai": "問題2",
+    "sentence": "吉田さんは弁護士として20年もの[ ]を積んできた。",
+    "answer": "キャリア",
+    "choices": [
+      "ベテラン",
+      "ポジション",
+      "ステータス",
+      "キャリア"
+    ],
+    "meaning": "Anh Yoshida đã tích lũy 20 năm kinh nghiệm với tư cách là một luật sư.",
+    "explanation": "キャリア: sự nghiệp, kinh nghiệm làm việc (career).",
+    "choice_meanings": {
+      "ベテラン": "người giàu kinh nghiệm (veteran)",
+      "ポジション": "vị trí (position)",
+      "ステータス": "địa vị xã hội (status)",
+      "キャリア": "sự nghiệp, kinh nghiệm làm việc (career)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m2_10",
+    "mondai": "問題2",
+    "sentence": "この小説の主人公は、歴史[ ]の人物をモデルにしている。",
+    "answer": "上",
+    "choices": [
+      "上",
+      "面",
+      "側",
+      "内"
+    ],
+    "meaning": "Nhân vật chính của cuốn tiểu thuyết này lấy hình mẫu từ một nhân vật trên lịch sử.",
+    "explanation": "上 (じょう): về mặt, trên phương diện (歴史上: về mặt lịch sử).",
+    "choice_meanings": {
+      "上": "về mặt, trên phương diện",
+      "面": "phương diện, bề mặt",
+      "側": "phía, bên",
+      "内": "trong, bên trong"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m2_11",
+    "mondai": "問題2",
+    "sentence": "交渉が[ ]進み、無事に契約することができた。",
+    "answer": "円滑に",
+    "choices": [
+      "しとやかに",
+      "しなやかに",
+      "円滑に",
+      "急性に"
+    ],
+    "meaning": "Cuộc đàm phán diễn ra thuận lợi trôi chảy và chúng tôi đã ký được hợp đồng thành công.",
+    "explanation": "円滑に: trôi chảy, thuận lợi, êm đẹp.",
+    "choice_meanings": {
+      "しとやかに": "dịu dàng, thùy mị",
+      "しなやかに": "mềm mại, dẻo dai",
+      "円滑に": "trôi chảy, thuận lợi",
+      "急性に": "cấp tính (bệnh tật)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m2_12",
+    "mondai": "問題2",
+    "sentence": "次の大会に向けて、チームの[ ]を強めよう。",
+    "answer": "結束",
+    "choices": [
+      "収束",
+      "結束",
+      "親密",
+      "緊密"
+    ],
+    "meaning": "Hướng tới giải đấu tiếp theo, hãy thắt chặt sự đoàn kết của toàn đội.",
+    "explanation": "結束: đoàn kết, gắn kết lại.",
+    "choice_meanings": {
+      "収束": "dập tắt, lắng xuống (dịch bệnh, hỗn loạn)",
+      "結束": "đoàn kết, gắn kết",
+      "親密": "thân mật, thân thiết",
+      "緊密": "chặt chẽ, mật thiết (hợp tác)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m2_13",
+    "mondai": "問題2",
+    "sentence": "その企業は巨大な資本を[ ]に、海外の市場に進出した。",
+    "answer": "背景",
+    "choices": [
+      "背景",
+      "根源",
+      "後援",
+      "発端"
+    ],
+    "meaning": "Doanh nghiệp đó đã tiến ra thị trường nước ngoài nhờ bối cảnh/nền tảng nguồn vốn khổng lồ.",
+    "explanation": "背景: bối cảnh, nền tảng, nguồn hậu thuẫn phía sau.",
+    "choice_meanings": {
+      "背景": "bối cảnh, nền tảng, nguồn hậu thuẫn",
+      "根源": "căn nguyên, gốc rễ",
+      "後援": "bảo trợ, ủng hộ",
+      "発端": "khởi đầu, mầm mống"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m2_07",
+    "mondai": "問題2",
+    "sentence": "物置の隅で、ほこり[ ]になっている古い人形を見つけた。",
+    "answer": "まみれ",
+    "choices": [
+      "ぐるみ",
+      "がらみ",
+      "まみれ",
+      "ずくめ"
+    ],
+    "meaning": "Ở góc kho đồ, tôi tìm thấy một con búp bê cũ bám đầy bụi.",
+    "explanation": "まみれ: phủ đầy, bám đầy (bụi, mồ hôi, bùn).",
+    "choice_meanings": {
+      "ぐるみ": "bao gồm toàn bộ (dùng trong 家族ぐるみ)",
+      "がらみ": "liên quan đến, khoảng (số lượng)",
+      "まみれ": "phủ đầy, bám đầy (bụi, bùn)",
+      "ずくめ": "toàn là, chỉ toàn (dùng trong 黒ずくめ)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m2_08",
+    "mondai": "問題2",
+    "sentence": "木村さんとは共通の趣味があるので、いつも会話が[ ]。",
+    "answer": "弾む",
+    "choices": [
+      "舞う",
+      "弾む",
+      "転がる",
+      "跳ねる"
+    ],
+    "meaning": "Vì có cùng sở thích với anh Kimura nên câu chuyện giữa chúng tôi luôn sôi nổi.",
+    "explanation": "弾む: sôi nổi, rộn ràng (cuộc trò chuyện).",
+    "choice_meanings": {
+      "舞う": "bay, múa",
+      "弾む": "nảy lên, sôi nổi (trò chuyện)",
+      "転がる": "lăn, lăn lóc",
+      "跳ねる": "nhảy, bắn (nước/dầu)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m2_09",
+    "mondai": "問題2",
+    "sentence": "地域の[ ]に合った医療のシステムが求められている。",
+    "answer": "実情",
+    "choices": [
+      "実情",
+      "実況",
+      "実権",
+      "実在"
+    ],
+    "meaning": "Người ta đang đòi hỏi một hệ thống y tế phù hợp với tình hình thực tế của địa phương.",
+    "explanation": "実情: thực trạng, tình hình thực tế.",
+    "choice_meanings": {
+      "実情": "thực trạng, tình hình thực tế",
+      "実況": "truyền hình trực tiếp, tình hình tại chỗ",
+      "実権": "thực quyền",
+      "実在": "tồn tại thực tế"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m2_10",
+    "mondai": "問題2",
+    "sentence": "その選手は、十年に一人の[ ]だと言われている。",
+    "answer": "逸材",
+    "choices": [
+      "玄人",
+      "大家",
+      "巨匠",
+      "逸材"
+    ],
+    "meaning": "Vận động viên đó được đánh giá là tài năng kiệt xuất 10 năm mới có một người.",
+    "explanation": "逸材: tài năng xuất sắc, nhân tài hiếm có.",
+    "choice_meanings": {
+      "玄人": "người sành sỏi, chuyên gia",
+      "大家": "chuyên gia bậc thầy (nghệ thuật)",
+      "巨匠": "danh họa, bậc thầy",
+      "逸材": "tài năng kiệt xuất, nhân tài hiếm có"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m2_11",
+    "mondai": "問題2",
+    "sentence": "書類に[ ]があった場合、申請は受理されません。",
+    "answer": "不備",
+    "choices": [
+      "不穏",
+      "不当",
+      "不備",
+      "不順"
+    ],
+    "meaning": "Trường hợp giấy tờ có thiếu sót thì đơn xin sẽ không được tiếp nhận.",
+    "explanation": "不備: thiếu sót, không đầy đủ (giấy tờ, chuẩn bị).",
+    "choice_meanings": {
+      "不穏": "bất ổn, nguy hiểm",
+      "不当": "bất đáng, không thỏa đáng",
+      "不備": "thiếu sót, không đầy đủ",
+      "不順": "bất thuận, không đều (thời tiết)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m2_12",
+    "mondai": "問題2",
+    "sentence": "約300年前の絵画の[ ]が終わり、来月から公開される予定だ。",
+    "answer": "修復",
+    "choices": [
+      "回復",
+      "修復",
+      "復旧",
+      "復興"
+    ],
+    "meaning": "Việc phục chế bức tranh từ khoảng 300 năm trước đã hoàn tất và dự kiến sẽ được công khai từ tháng sau.",
+    "explanation": "修復: phục chế, tu sửa (bức tranh, tác phẩm nghệ thuật).",
+    "choice_meanings": {
+      "回復": "hồi phục (sức khỏe, kinh tế)",
+      "修復": "phục chế, tu sửa (bức tranh, tác phẩm)",
+      "復旧": "khôi phục lại trạng thái ban đầu (đường sá, điện nước)",
+      "復興": "phục hưng, tái thiết (kinh tế, vùng đất)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m2_13",
+    "mondai": "問題2",
+    "sentence": "経済だけでなく、法律にも詳しいのが彼の[ ]だ。",
+    "answer": "強み",
+    "choices": [
+      "深み",
+      "強み",
+      "高み",
+      "重み"
+    ],
+    "meaning": "Điểm mạnh của anh ấy là không chỉ am hiểu kinh tế mà còn am hiểu cả luật pháp.",
+    "explanation": "強み: điểm mạnh, ưu thế.",
+    "choice_meanings": {
+      "深み": "độ sâu, sự sâu sắc",
+      "強み": "điểm mạnh, ưu thế",
+      "高み": "độ cao, tầm cao",
+      "重み": "sức nặng, độ trọng yếu"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m2_07",
+    "mondai": "問題2",
+    "sentence": "大学をやめると言ったら、母に[ ]反対された。",
+    "answer": "猛",
+    "choices": [
+      "猛",
+      "強",
+      "頑",
+      "厳"
+    ],
+    "meaning": "Khi tôi nói sẽ bỏ học đại học, mẹ tôi đã phản đối dữ dội.",
+    "explanation": "猛 (もう): dữ dội, mãnh liệt (猛反対: phản đối kịch liệt).",
+    "choice_meanings": {
+      "猛": "mãnh liệt, dữ dội (dùng trong 猛反対, 猛練習)",
+      "強": "mạnh (dùng trong 強風)",
+      "頑": "bướng bỉnh (dùng trong 頑固)",
+      "厳": "nghiêm khắc (dùng trong 厳重)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m2_08",
+    "mondai": "問題2",
+    "sentence": "そんな軽装で冬の山に登るなんて、[ ]だ。",
+    "answer": "無謀",
+    "choices": [
+      "無残",
+      "無謀",
+      "無実",
+      "無念"
+    ],
+    "meaning": "Leo núi mùa đông với trang phục sơ sài như vậy thật là liều lĩnh.",
+    "explanation": "無謀: liều lĩnh, nông nổi, thiếu suy nghĩ.",
+    "choice_meanings": {
+      "無残": "thảm hại, tàn khốc",
+      "無謀": "liều lĩnh, nông nổi",
+      "無実": "vô tội, vô thực",
+      "無念": "hối tiếc, tiếc nuối"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m2_09",
+    "mondai": "問題2",
+    "sentence": "今回の作品は、彼にとって[ ]の出来と言えるだろう。",
+    "answer": "会心",
+    "choices": [
+      "核心",
+      "検診",
+      "会心",
+      "気心"
+    ],
+    "meaning": "Tác phẩm lần này có thể nói là một thành quả rất đắc ý đối với anh ấy.",
+    "explanation": "会心: đắc ý, cực kỳ hài lòng (会心の出来).",
+    "choice_meanings": {
+      "核心": "trọng tâm, cốt lõi",
+      "検診": "khám sức khỏe",
+      "会心": "đắc ý, cực kỳ hài lòng",
+      "気心": "tính tình, tâm tính"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m2_10",
+    "mondai": "問題2",
+    "sentence": "この言葉には、やや批判的な[ ]が含まれている。",
+    "answer": "ニュアンス",
+    "choices": [
+      "センサー",
+      "キャラクター",
+      "ニュアンス",
+      "インスピレーション"
+    ],
+    "meaning": "Từ ngữ này có chứa sắc thái hơi mang tính phê phán.",
+    "explanation": "ニュアンス: sắc thái, ẩn ý nhẹ (nuance).",
+    "choice_meanings": {
+      "センサー": "cảm biến (sensor)",
+      "キャラクター": "tính cách, nhân vật (character)",
+      "ニュアンス": "sắc thái, ẩn ý nhẹ (nuance)",
+      "インスピレーション": "cảm hứng (inspiration)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m2_11",
+    "mondai": "問題2",
+    "sentence": "この辺りは、高速道路と鉄道が[ ]して走っている。",
+    "answer": "並行",
+    "choices": [
+      "同調",
+      "並列",
+      "同伴",
+      "並行"
+    ],
+    "meaning": "Khu vực này đường cao tốc và đường sắt chạy song song với nhau.",
+    "explanation": "並行: chạy song song, tiến hành song song.",
+    "choice_meanings": {
+      "同調": "đồng điệu, hòa theo",
+      "並列": "xếp hàng ngang, song song (mạch điện)",
+      "同伴": "đi cùng, đồng hành",
+      "並行": "chạy song song, tiến hành song song"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m2_12",
+    "mondai": "問題2",
+    "sentence": "この文章は新聞記事からの[ ]です。",
+    "answer": "抜粋",
+    "choices": [
+      "抽選",
+      "摘出",
+      "採取",
+      "抜粋"
+    ],
+    "meaning": "Đoạn văn này là trích dẫn từ một bài báo.",
+    "explanation": "抜粋: trích dẫn, trích đoạn văn bản.",
+    "choice_meanings": {
+      "抽選": "rút thăm, bốc thăm",
+      "摘出": "mổ lấy ra, trích xuất (y học)",
+      "採取": "thu thập, gặt hái (mẫu vật)",
+      "抜粋": "trích dẫn, trích đoạn văn bản"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m2_13",
+    "mondai": "問題2",
+    "sentence": "コピー用紙の[ ]が減ったら、注文しておいてください。",
+    "answer": "ストック",
+    "choices": [
+      "キープ",
+      "チャージ",
+      "ストック",
+      "シェア"
+    ],
+    "meaning": "Nếu lượng giấy in dự trữ giảm xuống, hãy đặt mua trước nhé.",
+    "explanation": "ストック: lượng dự trữ, hàng trong kho (stock).",
+    "choice_meanings": {
+      "キープ": "giữ nguyên (keep)",
+      "チャージ": "nạp tiền, nạp năng lượng (charge)",
+      "ストック": "lượng dự trữ, hàng trong kho (stock)",
+      "シェア": "chia sẻ, thị phần (share)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m2_07",
+    "mondai": "問題2",
+    "sentence": "この本は内容が難しすぎて、初心者には[ ]が高いと思う。",
+    "answer": "ハードル",
+    "choices": [
+      "リミット",
+      "ブロック",
+      "ノルマ",
+      "ハードル"
+    ],
+    "meaning": "Cuốn sách này nội dung quá khó, tôi nghĩ rào cản quá cao đối với người mới bắt đầu.",
+    "explanation": "ハードル: rào cản, chướng ngại (ハードルが高い).",
+    "choice_meanings": {
+      "リミット": "giới hạn (limit)",
+      "ブロック": "chặn, khối (block)",
+      "ノルマ": "chỉ tiêu, định mức (norma)",
+      "ハードル": "rào cản, chướng ngại (hurdle)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m2_08",
+    "mondai": "問題2",
+    "sentence": "プランの[ ]はすでに固まっています。",
+    "answer": "大筋",
+    "choices": [
+      "大筋",
+      "大幅",
+      "大口",
+      "大台"
+    ],
+    "meaning": "Đại ý / phác thảo chính của kế hoạch đã được chốt xong.",
+    "explanation": "大筋: đại ý, phác thảo chính.",
+    "choice_meanings": {
+      "大筋": "đại ý, phác thảo chính",
+      "大幅": "phạm vi rộng, lớn",
+      "大口": "hợp đồng lớn, khách hàng lớn",
+      "大台": "mốc lớn (giá cả, con số)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m2_09",
+    "mondai": "問題2",
+    "sentence": "本書の改訂[ ]は、9月上旬に発売の予定です。",
+    "answer": "版",
+    "choices": [
+      "刷",
+      "刊",
+      "誌",
+      "版"
+    ],
+    "meaning": "Bản tái bản của cuốn sách này dự kiến sẽ được phát hành vào đầu tháng 9.",
+    "explanation": "版: bản (改訂版: bản sửa đổi/tái bản).",
+    "choice_meanings": {
+      "刷": "lần in (初刷)",
+      "刊": "lần xuất bản (創刊)",
+      "誌": "tạp chí",
+      "版": "bản (改訂版, 最新版)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m2_10",
+    "mondai": "問題2",
+    "sentence": "システムトラブルの原因を徹底的に[ ]し、再発防止に取り組みたい。",
+    "answer": "究明",
+    "choices": [
+      "究明",
+      "釈明",
+      "察知",
+      "探知"
+    ],
+    "meaning": "Tôi muốn điều tra làm rõ nguyên nhân sự cố hệ thống một cách triệt để và nỗ lực ngăn ngừa tái phát.",
+    "explanation": "究明: điều tra làm rõ (nguyên nhân, sự thật).",
+    "choice_meanings": {
+      "究明": "điều tra làm rõ (nguyên nhân)",
+      "釈明": "thanh minh, giải trình",
+      "察知": "nhận ra, cảm nhận được",
+      "探知": "dò tìm, phát hiện (bằng thiết bị)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m2_11",
+    "mondai": "問題2",
+    "sentence": "カタカナの「ソ」と「リ」は[ ]ので、名前を書くときは気をつけてください。",
+    "answer": "まぎらわしい",
+    "choices": [
+      "悩ましい",
+      "疑わしい",
+      "まぎらわしい",
+      "わずらわしい"
+    ],
+    "meaning": "Chữ Katakana 'ソ' và 'リ' rất dễ gây nhầm lẫn nên khi viết tên hãy chú ý.",
+    "explanation": "まぎらわしい: dễ gây nhầm lẫn, mơ hồ.",
+    "choice_meanings": {
+      "悩ましい": "sầu não, khó khăn tâm trí",
+      "疑わしい": "nghi ngờ, đáng nghi",
+      "まぎらわしい": "dễ gây nhầm lẫn",
+      "わずらわしい": "phiền phức, phiền hà"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m2_12",
+    "mondai": "問題2",
+    "sentence": "この業者は魚を缶詰に[ ]し、それを海外に輸出している。",
+    "answer": "加工",
+    "choices": [
+      "変換",
+      "転換",
+      "細工",
+      "加工"
+    ],
+    "meaning": "Đơn vị này chế biến cá thành đồ đóng hộp và xuất khẩu ra nước ngoài.",
+    "explanation": "加工: chế biến, gia công (thực phẩm, nguyên liệu).",
+    "choice_meanings": {
+      "変換": "biến đổi, chuyển đổi (dữ liệu)",
+      "転換": "chuyển đổi (phương châm)",
+      "細工": "chế tác tỉ mỉ, tiểu xảo",
+      "加工": "chế biến, gia công (thực phẩm)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m2_13",
+    "mondai": "問題2",
+    "sentence": "市役所のロビーで、アマチュア写真家による写真展が[ ]います。",
+    "answer": "催されて",
+    "choices": [
+      "施されて",
+      "催されて",
+      "設けられて",
+      "挙げられて"
+    ],
+    "meaning": "Tại sảnh tòa thị chính, triển lãm ảnh của các nhiếp ảnh gia nghiệp dư đang được tổ chức.",
+    "explanation": "催されて (催す): tổ chức (triển lãm, sự kiện).",
+    "choice_meanings": {
+      "施されて": "thực thi, tiến hành (biện pháp)",
+      "催されて": "tổ chức (triển lãm, sự kiện)",
+      "設けられて": "thiết lập, bố trí",
+      "挙げられて": "nêu lên, đưa lên"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m2_07",
+    "mondai": "問題2",
+    "sentence": "会議の直前に部長の都合が悪くなり、[ ]私が代理で出席することになった。",
+    "answer": "急遽",
+    "choices": [
+      "瞬時に",
+      "迅速に",
+      "即刻",
+      "急遽"
+    ],
+    "meaning": "Ngay trước cuộc họp, trưởng phòng bận đột xuất nên tôi phải vội vàng đi tham dự thay.",
+    "explanation": "急遽: gấp rút, đột xuất, vội vàng.",
+    "choice_meanings": {
+      "瞬時に": "trong chớp mắt",
+      "迅速に": "nhanh chóng, thần tốc",
+      "即刻": "ngay lập tức (mệnh lệnh)",
+      "急遽": "gấp rút, đột xuất, vội vàng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m2_08",
+    "mondai": "問題2",
+    "sentence": "あの人は｢申請書は締め切りまでに絶対に提出した｣と、まだ[ ]いる。",
+    "answer": "言い張って",
+    "choices": [
+      "言い残して",
+      "言い張って",
+      "言い渡して",
+      "言い放って"
+    ],
+    "meaning": "Người đó vẫn khăng khăng rằng 'tôi nhất định đã nộp đơn xin trước hạn chót rồi'.",
+    "explanation": "言い張って (言い張る): khăng khăng, quả quyết cố chấp.",
+    "choice_meanings": {
+      "言い残して": "trăn trối, dặn lại",
+      "言い張って": "khăng khăng, quả quyết cố chấp",
+      "言い渡して": "tuyên án, phán quyết",
+      "言い放って": "thốt ra thẳng thừng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m2_09",
+    "mondai": "問題2",
+    "sentence": "このままでは交渉がまとまらないので、互いに[ ]せざるをえない。",
+    "answer": "妥協",
+    "choices": [
+      "同調",
+      "妥協",
+      "和解",
+      "融合"
+    ],
+    "meaning": "Nếu cứ thế này cuộc đàm phán sẽ không đi đến đâu, nên đành phải thỏa hiệp lẫn nhau.",
+    "explanation": "妥協: thỏa hiệp, nhượng bộ.",
+    "choice_meanings": {
+      "同調": "đồng điệu, tán đồng",
+      "妥協": "thỏa hiệp, nhượng bộ",
+      "和解": "hòa giải (tranh chấp)",
+      "融合": "dung hợp, hòa quyện"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m2_10",
+    "mondai": "問題2",
+    "sentence": "この論文が今後の医学の発展に[ ]するところは大きいだろう。",
+    "answer": "寄与",
+    "choices": [
+      "寄与",
+      "普及",
+      "供与",
+      "波及"
+    ],
+    "meaning": "Luận văn này đóng góp phần lớn cho sự phát triển của y học trong tương lai.",
+    "explanation": "寄与: đóng góp, cống hiến (寄与する).",
+    "choice_meanings": {
+      "寄与": "đóng góp, cống hiến",
+      "普及": "phổ biến, lan rộng",
+      "供与": "cung cấp, tài trợ",
+      "波及": "lan truyền, ảnh hưởng lan rộng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m2_11",
+    "mondai": "問題2",
+    "sentence": "今年の花火大会は、30万人を超える[ ]が予想されている。",
+    "answer": "人出",
+    "choices": [
+      "人込み",
+      "人波",
+      "人通り",
+      "人出"
+    ],
+    "meaning": "Lễ hội bắn pháo hoa năm nay dự kiến sẽ có lượng người đổ ra đường tham dự vượt quá 300.000 người.",
+    "explanation": "人出: lượng người đổ ra tham gia (lễ hội, sự kiện).",
+    "choice_meanings": {
+      "人込み": "đám đông xô đẩy",
+      "人波": "dòng người đông đúc",
+      "人通り": "lượng người qua lại",
+      "人出": "lượng người đổ ra tham gia (lễ hội)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m2_12",
+    "mondai": "問題2",
+    "sentence": "仕事の分担を決める前に、必要な作業をすべて[ ]した。",
+    "answer": "リストアップ",
+    "choices": [
+      "リストアップ",
+      "エントリー",
+      "ストック",
+      "コーディネート"
+    ],
+    "meaning": "Trước khi phân công công việc, tôi đã lập danh sách tất cả các hạng mục công việc cần thiết.",
+    "explanation": "リストアップ: lập danh sách (list up).",
+    "choice_meanings": {
+      "リストアップ": "lập danh sách (list up)",
+      "エントリー": "đăng ký, tham gia (entry)",
+      "ストック": "tích trữ (stock)",
+      "コーディネート": "phối hợp, điều phối (coordinate)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m2_13",
+    "mondai": "問題2",
+    "sentence": "朝から頭痛がひどかったが、薬を飲んだら、だいぶ痛みが[ ]きた。",
+    "answer": "和らいで",
+    "choices": [
+      "弱って",
+      "和らいで",
+      "薄まって",
+      "安らいで"
+    ],
+    "meaning": "Từ sáng tôi bị đau đầu dữ dội, nhưng sau khi uống thuốc thì cơn đau đã dịu đi khá nhiều.",
+    "explanation": "和らいで (和らぐ): dịu đi, thuyên giảm (đau đớn, căng thẳng).",
+    "choice_meanings": {
+      "弱って": "suy yếu (sức khỏe)",
+      "和らいで": "dịu đi, thuyên giảm (đau đớn)",
+      "薄まって": "nhạt đi (dung dịch, mùi vị)",
+      "安らいで": "thong thả, bình yên"
+    },
+    "level": "N1"
+  }
+]

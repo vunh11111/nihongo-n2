@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { GAMES } from "../games.js";
+import { gamesOf } from "../games.js";
 import { buildDeck, parseSentence, pickRandomGame } from "../lib/quiz.js";
 import ChoiceNotes from "./ChoiceNotes.jsx";
 
@@ -44,7 +44,7 @@ export default function QuizGame({ game }) {
     setFinished(false);
   };
 
-  const playRandomOther = () => navigate(pickRandomGame(GAMES, game.id).path);
+  const playRandomOther = () => navigate(pickRandomGame(gamesOf(game.level), game.id).path);
 
   // Phím tắt: 1-4 để chọn đáp án, Enter / Space / mũi tên phải để sang câu tiếp
   useEffect(() => {
@@ -70,7 +70,7 @@ export default function QuizGame({ game }) {
         <p>{score === deck.length ? "Tuyệt vời, bạn trả lời đúng tất cả." : "Hãy luyện lại để nhớ chắc hơn nhé."}</p>
         <div className="row">
           <button className="btn primary" onClick={restart}>Chơi lại</button>
-          {GAMES.length > 1 && (
+          {gamesOf(game.level).length > 1 && (
             <button className="btn" onClick={playRandomOther}>🎲 Trò ngẫu nhiên khác</button>
           )}
         </div>

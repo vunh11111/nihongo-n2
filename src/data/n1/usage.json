@@ -1,0 +1,542 @@
+[
+  {
+    "id": "n1_2010_07_m4_20",
+    "sentence": "[密集]",
+    "word": "密集",
+    "answer": "この地区は古い住宅が密集している。",
+    "choices": [
+      "この地区は古い住宅が密集している。",
+      "毎週水曜日に会議のメンバーを密集している。",
+      "このコンサートには世界中から有名な歌手が密集している。",
+      "趣味で外国の切手を密集している。"
+    ],
+    "meaning": "密集（みっしゅう）: tập trung dày đặc, san sát nhau (nhà cửa, dân cư, cây cối).",
+    "explanation": "密集 là tự động từ, chỉ trạng thái nhiều vật thể hoặc người tập trung dày đặc ở một khu vực.\nCâu 2 dùng 招集 hoặc 集めている, câu 3 dùng 集まっている, câu 4 dùng 収集している.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m4_21",
+    "sentence": "[潔い]",
+    "word": "潔い",
+    "answer": "間違ったことをしたと思うなら、潔く謝ったほうがいいよ。",
+    "choices": [
+      "間違ったことをしたと思うなら、潔く謝ったほうがいいよ。",
+      "裁判で、被告は「自分は無実だ、潔い」と主張した。",
+      "資料は配らずに、潔く説明だけですませた。",
+      "家に帰ったら、潔くなるまでしっかり手を洗いましょう。"
+    ],
+    "meaning": "潔い（いさぎよい）: dứt khoát, thẳng thắn, không quanh co hay lưu luyến.",
+    "explanation": "潔い diễn tả thái độ thẳng thắn, dứt khoát nhận lỗi hoặc từ bỏ mà không do dự.\nCâu 2 dùng 潔白だ, câu 3 dùng 簡単に/手短に, câu 4 dùng 清潔に/きれいに.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m4_22",
+    "sentence": "[発足]",
+    "word": "発足",
+    "answer": "この団体は先月発足したばかりです。",
+    "choices": [
+      "これから、先日発足した問題について検討します。",
+      "新技術を発足したおかげで、他社との勝負に勝てた。",
+      "この団体は先月発足したばかりです。",
+      "この出版社は、来月、新しい週刊誌を発足する。"
+    ],
+    "meaning": "発足（ほっそく）: thành lập, ra mắt, bắt đầu hoạt động (tổ chức, hội nhóm, chính quyền).",
+    "explanation": "発足 dùng cho tổ chức, đoàn thể, ủy ban mới được thành lập và đi vào hoạt động.\nCâu 1 dùng 発生した, câu 2 dùng 開発した, câu 4 dùng 創刊する.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m4_23",
+    "sentence": "[にぎわう]",
+    "word": "にぎわう",
+    "answer": "休みの前の日の夜は、どこのレストランもにぎわっている。",
+    "choices": [
+      "朝の電車は会社に行くサラリーマンでにぎわっている。",
+      "休みの前の日の夜は、どこのレストランもにぎわっている。",
+      "都会の真ん中にあるこの公園は、いつも緑でにぎわっている。",
+      "この図書館には、いろいろな分野の本がにぎわっている。"
+    ],
+    "meaning": "にぎわう（賑わう）: nhộn nhịp, tấp nập, đông vui (quán xá, khu phố, sự kiện).",
+    "explanation": "にぎわう chỉ sự đông đúc, nhộn nhịp mang sắc thái vui vẻ, sầm uất ở hàng quán, đường phố, lễ hội.\nCâu 1 dùng 混雑している/混んでいる, câu 3 dùng あふれている, câu 4 dùng そろっている/並んでいる.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m4_24",
+    "sentence": "[ひとまず]",
+    "word": "ひとまず",
+    "answer": "今日の作業はひとまずこれで終わりにしよう。",
+    "choices": [
+      "この機械はひとまず動かすとすぐには止められない。",
+      "政府が発表した経済対策は、ひとまずしか効果がなかった。",
+      "ご飯を食べてひとまずたってから、薬を飲んでください。",
+      "今日の作業はひとまずこれで終わりにしよう。"
+    ],
+    "meaning": "ひとまず（一先ず）: tạm thời, trước mắt (tạm dừng/tạm kết thúc ở một giai đoạn).",
+    "explanation": "ひとまず dùng để chỉ việc tạm thời kết thúc hoặc tạm gác lại một việc ở thời điểm hiện tại.\nCâu 1 dùng いったん/一度, câu 2 dùng 一時的に, câu 3 dùng しばらく.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_07_m4_25",
+    "sentence": "[満喫]",
+    "word": "満喫",
+    "answer": "海外旅行に行って、久しぶりの休暇を満喫した。",
+    "choices": [
+      "この音楽を聞くと、気持ちがとても満喫する。",
+      "この雑誌には、安いアパートの情報が満喫されている。",
+      "海外旅行に行って、久しぶりの休暇を満喫した。",
+      "これらの条件を満喫する人材を探しています。"
+    ],
+    "meaning": "満喫（まんきつ）: tận hưởng trọn vẹn, thưởng thức thỏa thích (kỳ nghỉ, ẩm thực, thiên nhiên).",
+    "explanation": "満喫 là tha động từ (〜を満喫する), mang nghĩa tận hưởng trọn vẹn niềm vui của kỳ nghỉ, món ăn, phong cảnh.\nCâu 1 dùng 満たされる/癒される, câu 2 dùng 満載されている, câu 4 dùng 満たす.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m4_20",
+    "sentence": "[調達]",
+    "word": "調達",
+    "answer": "新しい事業のために、資金を調達しなければならない。",
+    "choices": [
+      "新しい事業のために、資金を調達しなければならない。",
+      "インターネットで奨学金の申請方法を調達した。",
+      "希望の職種に就くためには、早めに必要な資格を調達した方がいい。",
+      "環境問題に対する各国の若者の意識を調達した。"
+    ],
+    "meaning": "調達（ちょうたつ）: huy động, chuẩn bị đầy đủ, cung ứng (vốn, nguyên vật liệu, nhân lực).",
+    "explanation": "調達 dùng cho việc huy động, thu xếp tiền vốn, vật tư hoặc nhân lực cần thiết.\nCâu 2 dùng 調べた, câu 3 dùng 取得した, câu 4 dùng 調査した.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m4_21",
+    "sentence": "[細心]",
+    "word": "細心",
+    "answer": "美術品の運搬には、細心の注意を払う必要がある。",
+    "choices": [
+      "初めて一人で海外旅行をしたときは、細心の思いをした。",
+      "この二つの言葉は似ているが、細心のところでは意味が異なる。",
+      "美術品の運搬には、細心の注意を払う必要がある。",
+      "イベントの概要は伺いましたが、細心の説明はまだです。"
+    ],
+    "meaning": "細心（さいしん）: cẩn trọng, hết sức tỉ mỉ, thận trọng.",
+    "explanation": "細心 thường đi trong cụm cố định 細心の注意を払う (hết sức cẩn trọng).\nCâu 1 dùng 心細い/不安な, câu 2 dùng 細かい/微妙な, câu 4 dùng 詳細な/詳しい.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m4_22",
+    "sentence": "[意地]",
+    "word": "意地",
+    "answer": "そう意地を張らずに、すなおに謝った方がいいよ。",
+    "choices": [
+      "彼は何がやりたいのか、意地がはっきりしない。",
+      "そう意地を張らずに、すなおに謝った方がいいよ。",
+      "会議で、この調査の意地を説明した。",
+      "わが社は顧客の意地に沿った商品開発を目指している。"
+    ],
+    "meaning": "意地（いじ）: sự cố chấp, bướng bỉnh, lòng tự ái (thường dùng trong 意地を張る).",
+    "explanation": "意地 trong cụm 意地を張る nghĩa là cố chấp, bướng bỉnh không chịu nhượng bộ.\nCâu 1 dùng 意図/意志, câu 3 dùng 意義, câu 4 dùng 意向/ニーズ.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m4_23",
+    "sentence": "[めきめき]",
+    "word": "めきめき",
+    "answer": "水泳教室に通ったおかげで、めきめき上達した。",
+    "choices": [
+      "あの人は発言するたびに意見がめきめき変わる。",
+      "入院して、健康のありがたみをめきめき感じた。",
+      "遠慮しないで、めきめき召し上がってくださいね。",
+      "水泳教室に通ったおかげで、めきめき上達した。"
+    ],
+    "meaning": "めきめき: tiến bộ rõ rệt, phát triển nhanh chóng trông thấy.",
+    "explanation": "めきめき diễn tả sự tiến bộ, phát triển hoặc hồi phục nhanh chóng đến mức có thể nhận thấy rõ (めきめき上達する).\nCâu 1 dùng ころころ, câu 2 dùng しみじみ/つくづく, câu 3 dùng どんどん.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m4_24",
+    "sentence": "[目先]",
+    "word": "目先",
+    "answer": "目先の利益を追うのではなく、会社の将来を考えるべきだ。",
+    "choices": [
+      "田中さんはつい目先に帰ってしまいましたよ。",
+      "あのモデルのファッションは流行の目先を行っている。",
+      "目先の利益を追うのではなく、会社の将来を考えるべきだ。",
+      "決勝戦を目先に控え、選手はだいぶ緊張しているようだ。"
+    ],
+    "meaning": "目先（めさき）: trước mắt, thiển cận (chỉ nhìn lợi ích hoặc tình hình ngay trước mắt).",
+    "explanation": "目先 thường dùng để chỉ những thứ ngay trước mắt, mang tính ngắn hạn (目先の利益).\nCâu 1 dùng さっき, câu 2 dùng 先端, câu 4 dùng 目前/間近.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2010_12_m4_25",
+    "sentence": "[見落とす]",
+    "word": "見落とす",
+    "answer": "メールが多すぎて、重要な連絡を見落としていた。",
+    "choices": [
+      "人が困っているのを見落とすわけにはいかない。",
+      "飛行機に乗っている間、窓からずっと海を見落としていた。",
+      "部長は、気づいていたようだが、今回の失敗を見落としてくれた。",
+      "メールが多すぎて、重要な連絡を見落としていた。"
+    ],
+    "meaning": "見落とす（みおとす）: bỏ sót, nhìn sót, không để ý thấy (lỗi sai, thông tin).",
+    "explanation": "見落とす nghĩa là vô tình không nhìn thấy, bỏ sót thông tin hoặc chi tiết nào đó.\nCâu 1 dùng 見過ごす/見捨てる, câu 2 dùng 見下ろしていた, câu 3 dùng 見逃してくれた.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m4_20",
+    "sentence": "[連携]",
+    "word": "連携",
+    "answer": "学校は地域と連携して生徒の安全を守っている。",
+    "choices": [
+      "学校は地域と連携して生徒の安全を守っている。",
+      "複数の社員で一台のプリンターを連携して使っている。",
+      "最近の株価は、為替レートと連携して上下している。",
+      "登山の時には、必ず地図を連携してください。"
+    ],
+    "meaning": "連携（れんけい）: liên kết, phối hợp chặt chẽ cùng nhau hành động.",
+    "explanation": "連携 chỉ sự phối hợp, liên kết giữa các cá nhân hoặc tổ chức để cùng thực hiện một mục tiêu chung.\nCâu 2 dùng 共有して, câu 3 dùng 連動して, câu 4 dùng 携帯してください.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m4_21",
+    "sentence": "[不服]",
+    "word": "不服",
+    "answer": "審判の判定に不服を唱えることはできない。",
+    "choices": [
+      "彼の失礼な態度は、そこにいた人々の不服を買った。",
+      "カラオケで思い切り歌って、日ごろの不服を晴らそう。",
+      "審判の判定に不服を唱えることはできない。",
+      "この部署で、お客様からの不服を受け付けています。"
+    ],
+    "meaning": "不服（ふふく）: không phục, bất mãn (với phán quyết, quyết định, điều kiện).",
+    "explanation": "不服 nghĩa là không đồng tình, không phục với một quyết định hay phán xét (不服を唱える).\nCâu 1 dùng 反感, câu 2 dùng ストレス/うっぷん, câu 4 dùng 苦情.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m4_22",
+    "sentence": "[かなう]",
+    "word": "かなう",
+    "answer": "自分の店を持つという夢が、とうとうかなった。",
+    "choices": [
+      "苦労をかない、彼は俳優として成功をおさめる。",
+      "天気予報がかない、今日は一日中快晴だった。",
+      "準備を重ねてきたイベントが無事かなった。",
+      "自分の店を持つという夢が、とうとうかなった。"
+    ],
+    "meaning": "かなう（叶う）: trở thành hiện thực (ước mơ, nguyện vọng, mong muốn).",
+    "explanation": "かなう là tự động từ, đi với trợ từ が để chỉ ước mơ, nguyện vọng thành hiện thực (夢がかなう).\nCâu 1 dùng 乗り越え, câu 2 dùng 当たり, câu 3 dùng 成功した/終わった.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m4_23",
+    "sentence": "[目覚ましい]",
+    "word": "目覚ましい",
+    "answer": "あの新人選手は目覚ましい成長を見せている。",
+    "choices": [
+      "あの新人選手は目覚ましい成長を見せている。",
+      "上の階で目覚ましいほどの大きな物音がした。",
+      "この赤はとても目覚ましい色で目をひくね。",
+      "夕べ早く寝たので、今朝はとても目覚ましい。"
+    ],
+    "meaning": "目覚ましい（めざましい）: vượt bậc, đáng kinh ngạc, rực rỡ (sự phát triển, thành tích).",
+    "explanation": "目覚ましい diễn tả sự phát triển, tiến bộ hoặc hoạt động nổi bật đến mức đáng ngạc nhiên (目覚ましい成長).\nCâu 2 dùng すごい/驚く, câu 3 dùng 鮮やかな, câu 4 dùng 目覚めがいい.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m4_24",
+    "sentence": "[ほどける]",
+    "word": "ほどける",
+    "answer": "靴のひもがほどけないようにしっかりと結んだ。",
+    "choices": [
+      "ねじがほどけて、イスがぐらぐらしている。",
+      "靴のひもがほどけないようにしっかりと結んだ。",
+      "シャツのボタンがほどけているから、とめたほうがいいよ。",
+      "グラスに浮かぶ氷がみるうちにほどけた。"
+    ],
+    "meaning": "ほどける（解ける）: bị tuột, bị bung ra (nút thắt, dây buộc, tóc).",
+    "explanation": "ほどける chỉ trạng thái thứ gì đó được buộc/thắt lại bị tuột hoặc bung ra (ひもがほどける).\nCâu 1 dùng ゆるんで, câu 3 dùng はずれている, câu 4 dùng とけた.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_07_m4_25",
+    "sentence": "[赴任]",
+    "word": "赴任",
+    "answer": "部長が海外の支社に赴任するので、みんなで送別会を開いた。",
+    "choices": [
+      "明日から三日間東京へ赴任しなければならない。",
+      "新入社員の研修では、実際は売り場にも赴任してもらう。",
+      "部長が海外の支社に赴任するので、みんなで送別会を開いた。",
+      "田中氏が新しい社長に赴任することが発表された。"
+    ],
+    "meaning": "赴任（ふにん）: nhận nhiệm sở, lên đường đến nơi làm việc mới (do điều chuyển công tác).",
+    "explanation": "赴任 dùng khi đi đến một nơi làm việc/chi nhánh mới để nhận chức vụ hoặc công tác lâu dài.\nCâu 1 dùng 出張, câu 2 dùng 配属, câu 4 dùng 就任.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m4_20",
+    "sentence": "[とっくに]",
+    "word": "とっくに",
+    "answer": "山田さんならとっくに帰りましたよ。",
+    "choices": [
+      "このへんには、とっくに大きいお寺があった。",
+      "山田さんならとっくに帰りましたよ。",
+      "あのときのことを今ごろ謝ってもとっくに遅いよ。",
+      "さっきから電話がとっくに鳴りっぱなしだ。"
+    ],
+    "meaning": "とっくに: từ lâu rồi, đã xong từ lâu rồi.",
+    "explanation": "とっくに nhấn mạnh một việc đã xảy ra hoặc đã hoàn thành từ rất lâu trước thời điểm hiện tại (thường đi với thì quá khứ).\nCâu 1 dùng 昔/ずっと前に, câu 3 dùng もう, câu 4 dùng ずっと.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m4_21",
+    "sentence": "[まちまち]",
+    "word": "まちまち",
+    "answer": "うちの家族は夕食をとる時間がみんなまちまちだ。",
+    "choices": [
+      "うちの家族は夕食をとる時間がみんなまちまちだ。",
+      "自分用と贈り物用をまちまちに包んでもらった。",
+      "この花束はまちまちな色が混ざっていてきれいだね。",
+      "営業時間や定休日は、まちまちの店舗で異なります。"
+    ],
+    "meaning": "まちまち（区々）: khác nhau, không đồng nhất, mỗi người/mỗi nơi một kiểu.",
+    "explanation": "まちまち chỉ sự không thống nhất, không giống nhau giữa nhiều đối tượng (ý kiến, thời gian, giá cả...).\nCâu 2 dùng 別々に, câu 3 dùng いろいろな, câu 4 dùng それぞれの.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m4_22",
+    "sentence": "[ゆとり]",
+    "word": "ゆとり",
+    "answer": "子どもが生まれてからは経済的にゆとりがなくなった。",
+    "choices": [
+      "参加者が多かったので、資料のゆとりはあと1枚だけです。",
+      "子どもが生まれてからは経済的にゆとりがなくなった。",
+      "レポート提出まで、あと一日だけゆとりをください。",
+      "すでにかなり譲歩したので、これ以上交渉のゆとりはない。"
+    ],
+    "meaning": "ゆとり: sự dư dả, thoải mái (về tiền bạc, thời gian, tinh thần, không gian).",
+    "explanation": "ゆとり chỉ trạng thái dư dả, thong thả không bị gò bó về tài chính, thời gian hoặc tâm lý (経済的にゆとりがある).\nCâu 1 dùng 予備/余り, câu 3 dùng 猶予, câu 4 dùng 余地.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m4_23",
+    "sentence": "[配布]",
+    "word": "配布",
+    "answer": "あの店では今、化粧品の無料サンプルを配布している。",
+    "choices": [
+      "インターネットでは、最新のニュースがすぐに配布される。",
+      "携帯電話の電波は、どこにいても配布される。",
+      "ご購入いただいた商品は、ご自宅まで配布いたします。",
+      "あの店では今、化粧品の無料サンプルを配布している。"
+    ],
+    "meaning": "配布（はいふ）: phân phát, phát miễn phí cho nhiều người (tài liệu, tờ rơi, hàng mẫu).",
+    "explanation": "配布 dùng khi phát trực tiếp tài liệu, tờ rơi, mẫu thử đến nhiều người.\nCâu 1 dùng 配信される, câu 2 dùng 届く, câu 3 dùng 配達/配送いたします.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m4_24",
+    "sentence": "[質素]",
+    "word": "質素",
+    "answer": "無駄なものは買わずに、質素な生活を送っている。",
+    "choices": [
+      "この文章は質素で、とてもわかりやすい。",
+      "もう少し値段の質素なツアーはありませんか。",
+      "経験は質素でも、やる気のある人を採用したい。",
+      "無駄なものは買わずに、質素な生活を送っている。"
+    ],
+    "meaning": "質素（しっそ）: giản dị, đạm bạc, tiết kiệm (lối sống, ăn mặc, bữa ăn).",
+    "explanation": "質素 dùng cho lối sống, trang phục, ăn uống đơn giản, không xa hoa lãng phí (質素な生活).\nCâu 1 dùng 簡潔, câu 2 dùng 手頃な/安い, câu 3 dùng 乏しくても.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2011_12_m4_25",
+    "sentence": "[見失う]",
+    "word": "見失う",
+    "answer": "よそ見をしながら歩いていたら、友達を見失ってしまった。",
+    "choices": [
+      "相手チームのわずかなすきを見失わず、点を取った。",
+      "何度もチェックしたはずなのに、間違いを見失っていた。",
+      "先生は、最後まで私たちを見失わずに指導してくれた。",
+      "よそ見をしながら歩いていたら、友達を見失ってしまった。"
+    ],
+    "meaning": "見失う（みうしなう）: mất dấu, không nhìn thấy nữa (người/vật đang đi cùng hoặc đang theo dõi).",
+    "explanation": "見失う nghĩa là để lạc mất dấu vết, không còn nhìn thấy người hoặc vật vốn đang ở trong tầm mắt.\nCâu 1 dùng 見逃さず, câu 2 dùng 見落としていた, câu 3 dùng 見捨てずに.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m4_20",
+    "sentence": "[免除]",
+    "word": "免除",
+    "answer": "入学試験の成績優秀者は、入学金が免除になります。",
+    "choices": [
+      "会費を2年間滞納すると、自動的に会から免除されます。",
+      "3年後にもう一度試験を受けないと、この資格は免除されます。",
+      "入学試験の成績優秀者は、入学金が免除になります。",
+      "うがいをすれば、風邪の免除になります。"
+    ],
+    "meaning": "免除（めんじょ）: miễn trừ (nghĩa vụ, thuế, học phí, hình phạt).",
+    "explanation": "免除 dùng khi được miễn thực hiện nghĩa vụ nào đó như đóng học phí, thuế.\nCâu 1 dùng 除名されます, câu 2 dùng 失効します/取り消されます, câu 4 dùng 予防になります.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m4_21",
+    "sentence": "[ブランク]",
+    "word": "ブランク",
+    "answer": "2年のブランクがあり心配だったが、先月から職場に復帰した。",
+    "choices": [
+      "2年のブランクがあり心配だったが、先月から職場に復帰した。",
+      "15分ほどブランクにしませんか。みんな疲れたようだし。",
+      "プレゼンの最中は緊張しちゃって、頭がブランクだったよ。",
+      "大事なデータをブランクしてしまった。"
+    ],
+    "meaning": "ブランク (blank): khoảng trống, thời gian gián đoạn (không làm việc, không luyện tập).",
+    "explanation": "ブランク trong tiếng Nhật thường chỉ khoảng thời gian gián đoạn công việc, học tập hoặc luyện tập.\nCâu 2 dùng 休憩, câu 3 dùng 真っ白, câu 4 dùng 消去/削除.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m4_22",
+    "sentence": "[怠る]",
+    "word": "怠る",
+    "answer": "成功を勝ち取るためには、日々の努力を怠ってはいけない。",
+    "choices": [
+      "昨日、会社を怠って映画を見に行ってしまった。",
+      "忙しいときは料理を怠って、買ってきた弁当で済ますこともある。",
+      "彼はどんな苦労も怠らずに、いつも積極的に仕事に取り組んでいる。",
+      "成功を勝ち取るためには、日々の努力を怠ってはいけない。"
+    ],
+    "meaning": "怠る（おこたる）: lơ là, xao nhãng, chểnh mảng (nghĩa vụ, nỗ lực, cảnh giác).",
+    "explanation": "怠る dùng cho việc lơ là, không làm tròn bổn phận, nỗ lực hay sự chú ý cần thiết (努力を怠る, 注意を怠る).\nCâu 1 dùng サボって/休んで, câu 2 dùng 手を抜いて/省略して, câu 3 dùng いとわずに.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m4_23",
+    "sentence": "[見込み]",
+    "word": "見込み",
+    "answer": "田中さんは、来週には退院の見込みです。",
+    "choices": [
+      "今日はこれから取引先に打ち合わせに行く見込みです。",
+      "周囲の見込みに応えて、すばらしい仕事を成し遂げた。",
+      "田中さんは、来週には退院の見込みです。",
+      "見込みもしないところで昔の友人に会った。"
+    ],
+    "meaning": "見込み（みこみ）: dự kiến, triển vọng, khả năng xảy ra.",
+    "explanation": "見込み chỉ sự dự đoán, triển vọng hoặc khả năng diễn ra trong tương lai dựa trên tình hình hiện tại.\nCâu 1 dùng 予定です, câu 2 dùng 期待, câu 4 dùng 思いがけない.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m4_24",
+    "sentence": "[満たない]",
+    "word": "満たない",
+    "answer": "私が生まれたのは、人口500人に満たない小さな村です。",
+    "choices": [
+      "私が生まれたのは、人口500人に満たない小さな村です。",
+      "会議資料が3人分満たないから、コピーしてきて。",
+      "どうがんばっても、英語力では田中さんに満たない。",
+      "当店のサービスについて何か満たない点があればご記入ください。"
+    ],
+    "meaning": "満たない（みたない）: chưa đạt tới, ít hơn, dưới mức (số lượng, tiêu chuẩn).",
+    "explanation": "〜に満たない dùng để chỉ một con số, số lượng hoặc tiêu chuẩn chưa đạt tới mức đó.\nCâu 2 dùng 足りない, câu 3 dùng 及ばない/かなわない, câu 4 dùng 不満な/至らない.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_07_m4_25",
+    "sentence": "[有数]",
+    "word": "有数",
+    "answer": "この国は世界でも有数の小麦生産国だ。",
+    "choices": [
+      "この商品は有数ですので、売り切れの場合もございます。",
+      "この国は世界でも有数の小麦生産国だ。",
+      "会議で反対意見を述べた人は有数のみだった。",
+      "いくつもの案を比較、検討し、その中から有数の案を選んだ。"
+    ],
+    "meaning": "有数（ゆうすう）: thuộc hàng đầu, nổi bật nhất nhì (trong số ít những cái tiêu biểu).",
+    "explanation": "有数 dùng để chỉ đối tượng thuộc top đầu, nổi bật trong một phạm vi (世界でも有数の〜).\nCâu 1 dùng 数量限定/少数, câu 3 dùng ごく少数, câu 4 dùng 最善の.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m4_20",
+    "sentence": "[広大]",
+    "word": "広大",
+    "answer": "緑が多い広大なキャンパスは、この大学の魅力のひとつです。",
+    "choices": [
+      "今回の金融危機は世界経済に広大な打撃を与えた。",
+      "緑が多い広大なキャンパスは、この大学の魅力のひとつです。",
+      "円高の影響は、ますます広大な業種に及んでいる。",
+      "A社は再開発地区に広大なビルの建設を予定している。"
+    ],
+    "meaning": "広大（こうだい）: rộng lớn, mênh mông (diện tích đất đai, khuôn viên, vũ trụ).",
+    "explanation": "広大 dùng để miêu tả diện tích mặt bằng, đất đai, không gian rộng lớn (広大なキャンパス, 広大な土地).\nCâu 1 dùng 甚大な/大きな, câu 3 dùng 幅広い/広範囲な, câu 4 dùng 巨大な.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m4_21",
+    "sentence": "[秘める]",
+    "word": "秘める",
+    "answer": "あの人はクールに見えるが、実は情熱を内に秘めている。",
+    "choices": [
+      "あの人はクールに見えるが、実は情熱を内に秘めている。",
+      "来月転職することは会社のみんなにはまだ秘めている。",
+      "彼が授業中に変な顔をしたので、笑いを秘めるのが大変だった。",
+      "チームで仕事をする上では、多少の不満は秘める必要もある。"
+    ],
+    "meaning": "秘める（ひめる）: ấp ủ, giấu kín trong lòng (cảm xúc, nhiệt huyết, tài năng, ý định).",
+    "explanation": "秘める diễn tả việc cất giữ, ấp ủ tình cảm, nhiệt huyết hoặc khả năng sâu bên trong mà không bộc lộ ra ngoài (内に秘める).\nCâu 2 dùng 秘密にしている/隠している, câu 3 dùng こらえる, câu 4 dùng 抑える/我慢する.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m4_22",
+    "sentence": "[発散]",
+    "word": "発散",
+    "answer": "冷蔵庫は、外部に熱を発散することで、内部を冷やしている。",
+    "choices": [
+      "インターネット時代になり、情報を発散することが容易になった。",
+      "袋を落として、コーヒーの粉を辺り一面に発散してしまった。",
+      "夏の暑い時には、朝晩2回ぐらい庭に水を発散している。",
+      "冷蔵庫は、外部に熱を発散することで、内部を冷やしている。"
+    ],
+    "meaning": "発散（はっさん）: tỏa ra, phát tán (nhiệt, mùi hương), giải tỏa (căng thẳng).",
+    "explanation": "発散 dùng cho nhiệt, khí, mùi hương tỏa ra ngoài hoặc giải tỏa cảm xúc, stress (熱を発散する, ストレスを発散する).\nCâu 1 dùng 発信する, câu 2 dùng ばらまいて, câu 3 dùng まいて.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m4_23",
+    "sentence": "[仕業]",
+    "word": "仕業",
+    "answer": "店のシャッターのいたずら書きは、近所に住む子供の仕業だった。",
+    "choices": [
+      "店のシャッターのいたずら書きは、近所に住む子供の仕業だった。",
+      "この公園にはいつもきれいな花が植えてあるけど、誰の仕業なんだろう。",
+      "まだ仕事に慣れていないんだから、彼の仕業を責めてもしかたがない。",
+      "おぼれている子どもを見つけたときの林さんの仕業は、本当に立派だった。"
+    ],
+    "meaning": "仕業（しわざ）: hành vi, trò làm (thường mang nghĩa tiêu cực, xấu xa, nghịch ngợm).",
+    "explanation": "仕業 dùng để chỉ hành động gây ra một sự việc xấu, trò nghịch ngợm hoặc tội ác (子供の仕業).\nCâu 2 dùng 好意/誰が植えたんだろう, câu 3 dùng ミス/失敗, câu 4 dùng 行動/振る舞い.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m4_24",
+    "sentence": "[無造作]",
+    "word": "無造作",
+    "answer": "彼女はおしゃれにはあまり興味がないようで、髪も無造作に束ねているだけだ。",
+    "choices": [
+      "専門店でしか買えなかった商品が、最近はどこでも無造作に買える。",
+      "あの人は料理の味に無造作で、食べられれば何でもいいらしい。",
+      "彼女はおしゃれにはあまり興味がないようで、髪も無造作に束ねているだけだ。",
+      "高級レストランにしては雰囲気が無造作で、初めての人でも入りやすい。"
+    ],
+    "meaning": "無造作（むぞうさ）: qua loa, tùy tiện, không cầu kỳ (hành động, cách ăn mặc, kiểu tóc).",
+    "explanation": "無造作 diễn tả thái độ hoặc hành động làm một cách đơn giản, không trau chuốt hay suy nghĩ kỹ.\nCâu 1 dùng 手軽に/簡単に, câu 2 dùng 無頓着, câu 4 dùng カジュアル/気さく.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2012_12_m4_25",
+    "sentence": "[総じて]",
+    "word": "総じて",
+    "answer": "今年は、各店舗の売り上げが総じて伸びている。",
+    "choices": [
+      "わかりやすい説明だったので、総じて理解できました。",
+      "私は子どものころから総じて眼鏡をかけています。",
+      "今年は、各店舗の売り上げが総じて伸びている。",
+      "昨日のセミナーの参加者は、総じて200名だった。"
+    ],
+    "meaning": "総じて（そうじて）: nhìn chung, nói chung, xét về tổng thể.",
+    "explanation": "総じて dùng để đánh giá tổng quát xu hướng chung của nhiều đối tượng hoặc sự việc.\nCâu 1 dùng だいたい/ほぼ, câu 2 dùng ずっと, câu 4 dùng 合計で/全部で.",
+    "level": "N1"
+  }
+]
