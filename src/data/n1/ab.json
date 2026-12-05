@@ -1,0 +1,272 @@
+[
+  {
+    "id": "n1-m11-001",
+    "passages": [
+      {
+        "label": "A",
+        "text": "テレビや新聞などで年々深刻化するゴミ問題が取り上げられている。例えば一般的な家庭ごみとして、生ゴミのほかにも食品容器などの過剰包装による廃棄物が多く見られるという報告がある。最近では指定されたゴミ袋を買ってゴミを捨てたり、客に買い物袋の持参を促したりする動きがあるが、ゴミの量に変化は見られない。\nもし、自治体が家庭ごみ一個の収集につき○○円と有料化すればゴミは減るかもしれない。ゴミ自体の廃棄にもお金がかかるようになれば、誰もがゴミを出す前に考えるようになるだろう。そうなれば消費者は不必要な包装を断り、使用可能な物まで捨ててしまうことも減少するのではないだろうか。"
+      },
+      {
+        "label": "B",
+        "text": "現代社会は数十年前と比較にならないほど便利な生活が可能になった。しかし、不要になった物を再利用することよりも便利さを優先してきた結果、家庭ごみは増え続ける一方だ。\n家庭ごみを減量するため、現在、ゴミ袋を有料化し消費者が処理費用の一部を負担することになっている。しかし、それだけでは不十分であり、所定の場所でのごみの収集にかかる費用を消費者に負担させようという意見も出ているが、そうなればごみを所定以外の所に隠れて捨てるおそれも出てくる。このような問題を解決せずに安易にこれを実行に移すのには賛成しかねる。\n物が生産され、消費者が購入し、不要なものは廃棄されゴミになるという循環を考えると、新しい製品を次々と作りだす生産者も、それに慣れ切ってしまった消費者も便利さに対する意識を変える必要があるのではないか。"
+      }
+    ],
+    "translation": "A: Trên truyền hình và báo chí, vấn đề rác thải ngày càng trầm trọng qua từng năm đang được đề cập đến. Ví dụ, có báo cáo cho thấy đối với rác thải sinh hoạt gia đình thông thường, ngoài rác hữu cơ còn thấy rất nhiều chất thải từ việc đóng gói quá mức như hộp đựng thực phẩm. Gần đây có những động thái như mua túi đựng rác theo quy định để vứt rác hay khuyến khích khách hàng tự mang theo túi mua sắm, nhưng lượng rác thải vẫn không thấy có sự thay đổi.\nNếu chính quyền địa phương thu phí theo kiểu thu mỗi đơn vị rác thải sinh hoạt là XX yên thì có lẽ rác sẽ giảm. Nếu việc vứt bỏ bản thân rác thải cũng tốn tiền thì ai cũng sẽ suy nghĩ trước khi bỏ rác. Khi đó, người tiêu dùng chẳng phải sẽ từ chối những bao bì không cần thiết và giảm bớt việc vứt bỏ cả những đồ vật vẫn còn dùng được hay sao.\nB: Xã hội hiện đại đã có thể sống một cuộc sống tiện lợi đến mức không thể so sánh với vài chục năm trước. Tuy nhiên, kết quả của việc ưu tiên sự tiện lợi hơn là tái sử dụng những đồ vật không còn cần thiết là rác thải sinh hoạt gia đình chỉ có tăng lên không ngừng.\nĐể giảm lượng rác thải sinh hoạt, hiện nay người ta đã thu phí túi đựng rác và để người tiêu dùng gánh một phần chi phí xử lý. Thế nhưng, chỉ như vậy vẫn chưa đủ, và còn có ý kiến đề xuất bắt người tiêu dùng gánh luôn chi phí thu gom rác tại nơi quy định, nhưng nếu làm thế sẽ nảy sinh nguy cơ người ta lén vứt rác ở những nơi ngoài quy định. Tôi khó lòng tán thành việc dễ dãi đưa điều này vào thực hiện khi chưa giải quyết những vấn đề như vậy.\nNếu xét đến vòng tuần hoàn: hàng hóa được sản xuất, người tiêu dùng mua, đồ không cần thiết bị vứt bỏ thành rác, thì chẳng phải cả nhà sản xuất liên tục tạo ra sản phẩm mới lẫn người tiêu dùng đã quá quen với điều đó đều cần thay đổi ý thức về sự tiện lợi hay sao.",
+    "questions": [
+      {
+        "id": "n1-m11-001-1",
+        "prompt": "AとBが共通して問題だと指摘していることは何か。",
+        "choices": [
+          "家庭ごみが所定の場所以外に捨てられること。",
+          "ゴミ処理の費用を消費者が負担すること。",
+          "ゴミ問題への生産者側の意識が薄いこと。",
+          "家庭で出されるゴミが減らないこと。"
+        ],
+        "answer": "家庭で出されるゴミが減らないこと。",
+        "explanation": "Đoạn A chỉ ra lượng rác thải gia đình không hề thay đổi dù đã có các biện pháp như túi đựng rác quy định hay túi mua sắm cá nhân (ゴミの量に変化は見られない), còn đoạn B cũng nêu rõ rác thải sinh hoạt gia đình vẫn tăng lên không ngừng (家庭ごみは増え続ける一方だ)."
+      },
+      {
+        "id": "n1-m11-001-2",
+        "prompt": "家庭ごみ収集の有料化についてAとBはどのように述べているか。",
+        "choices": [
+          "AもBも、ゴミ処理費用を消費者が負担することになるので、ゴミの減少に貢献するだろうと述べている。",
+          "AもBも、有料化しても家庭ごみは減らないばかりか、ゴミ捨ての規則を守らない人が出てくるだろうと述べている。",
+          "Aでは有料化すればゴミに対する考え方が変わるだろうと述べ、Bでは有料化する前に意識改革が必要だと述べている。",
+          "Aでは有料化すれば資源の無駄遣いが少なくなるだろうと述べ、Bでは有料化すれば便利さに対する意識が変わると述べている。"
+        ],
+        "answer": "Aでは有料化すればゴミに対する考え方が変わるだろうと述べ、Bでは有料化する前に意識改革が必要だと述べている。",
+        "explanation": "Đoạn A cho rằng nếu thu phí thu gom rác thì ai cũng sẽ suy nghĩ trước khi vứt rác và giảm lãng phí; đoạn B phản đối việc dễ dãi thực hiện thu phí thu gom trước khi giải quyết nguy cơ vứt rác bừa bãi và nhấn mạnh cả nhà sản xuất lẫn người tiêu dùng cần thay đổi ý thức về sự tiện lợi."
+      },
+      {
+        "id": "n1-m11-001-3",
+        "prompt": "ゴミ問題についてAとBはどのように考えているか。",
+        "choices": [
+          "AもBも生産者と消費者の双方が協力すれば改善できると考えている。",
+          "AもBも、自治体の協力を得て消費者自身が対応すべき問題だと考えている。",
+          "Aでは消費者が対応すべきだと考えているのに対し、Bでは主に生産者が取り組むべきだと考えている。",
+          "Aは自治体が対応すればいいと考えているのに対し、Bは生産者や消費者の意識も大切だと考えている。"
+        ],
+        "answer": "Aは自治体が対応すればいいと考えているのに対し、Bは生産者や消費者の意識も大切だと考えている。",
+        "explanation": "Đoạn A đề xuất chính quyền địa phương (自治体) áp dụng thu phí thu gom rác để giảm rác thải, trong khi đoạn B nhấn mạnh cả nhà sản xuất và người tiêu dùng đều cần thay đổi ý thức về sự tiện lợi."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-m11-002",
+    "passages": [
+      {
+        "label": "A",
+        "text": "しっかりした人生を歩むには、やはり「学歴」が必要です。そう断言すると眉をひそめる人もいる（注1）かもしれません。しかし私には、学歴なんかいらない、あるいは、ほどほど（注2）でかまわないという考え方は、中途半端なきれいごとに思えてなりません。\n学歴がなくて苦労をしたという話は、昔はさんざん聞かされました。最近はあまり言われていないだけで、本当はもっと厳しい選別が行われているそうです。（中略）\n親ならば、一生を幸せに生きていける、一生、食べるのに困らない「生きる力」を、子供に付けさせるべきです。そして、そのための最良の方法が「学歴を付けさせる」ことだということは、今も昔も、変わりないのではないでしょうか。\n（和田寿栄子『子供を東大に入れる母親のちょっとした「習慣術」』による）"
+      },
+      {
+        "label": "B",
+        "text": "いったい、学歴とはなにものなのか。\n会社は、厳しい過当競争のさなかにあって、実力で勝負しなければならないというのに、そこで働いている人は、入社前に教育を受けた「場所」で評価されるというのは、どう考えても納得がいかない。教育の「質」が問われるのならばまだ解る。「場所」というのは、正常ではない。わずか数年間の学校教育が、以後何十年にもわたって、その人の看板として通用するというのは、奇妙というほかはない。\n（中略）ほんの小さなグループから出発した私たちの会社では、何でもやれる人が、それをやる、といった気持ちで仕事をしてきたつもりであったのに、人数が増えてくるに従って、いつとはなしに、学歴による区分といった方式が、なんとなくとり入れられつつある事実に気付いて、はっとしたことがある。\n（盛田昭夫『学歴無用論』による）\n（注1）眉をひそめる：不快に感じる\n（注2）ほどほど：ちょうどよい程度"
+      }
+    ],
+    "translation": "A: Để bước đi một cuộc đời vững vàng, quả nhiên vẫn cần có “bằng cấp”. Nếu khẳng định như vậy thì có lẽ cũng có người nhíu mày khó chịu. Thế nhưng đối với tôi, cách nghĩ rằng không cần bằng cấp hay chỉ cần ở mức vừa phải là được nghe thật giống một lời nói hoa mỹ nửa vời.\nNhững câu chuyện về việc phải chịu khổ vì không có bằng cấp thì ngày xưa tôi đã nghe nói mãi rồi. Chẳng qua gần đây ít được nhắc đến thôi, chứ thực ra nghe nói sự sàng lọc khắt khe hơn nhiều vẫn đang diễn ra. (Lược bớt)\nNếu đã là cha mẹ, thì nên trang bị cho con cái “năng lực sống” để có thể sống hạnh phúc cả đời, cả đời không phải lo chuyện cơm ăn áo mặc. Và phương pháp tốt nhất để làm điều đó là “cho con có bằng cấp”, điều này dù xưa hay nay chẳng phải vẫn không hề thay đổi hay sao.\nB: Rốt cuộc bằng cấp là cái gì vậy?\nTrong khi công ty đang ở giữa cuộc cạnh tranh khốc liệt và phải phân thắng bại bằng thực lực, việc những người làm việc ở đó lại bị đánh giá dựa trên “nơi” họ được giáo dục trước khi vào công ty thì nghĩ thế nào cũng không thể chấp nhận được. Nếu người ta hỏi về “chất lượng” giáo dục thì còn hiểu được. Chứ đánh giá bằng “nơi chốn” là điều không bình thường. Việc nền giáo dục nhà trường chỉ kéo dài vài năm ngắn ngủi mà suốt mấy chục năm sau đó lại có giá trị như tấm biển hiệu của con người ấy thì chỉ có thể gọi là kỳ quặc.\n(Lược bớt) Trong công ty của chúng tôi vốn khởi đầu từ một nhóm rất nhỏ, chúng tôi cứ nghĩ mình làm việc với tinh thần ai làm được việc gì thì làm việc đó; thế nhưng khi số lượng nhân viên tăng lên, lúc nào không hay tôi giật mình nhận ra thực tế là phương thức phân loại theo bằng cấp đang dần được áp dụng một cách vô thức.",
+    "questions": [
+      {
+        "id": "n1-m11-002-1",
+        "prompt": "AとBの認識で共通しているのは何か。",
+        "choices": [
+          "学歴の重要性は否定できない。",
+          "学歴による区別は実在する。",
+          "学歴よりも実力が重要だ。",
+          "学歴は実力と関係がある。"
+        ],
+        "answer": "学歴による区別は実在する。",
+        "explanation": "Đoạn A nói sự sàng lọc khắt khe dựa trên bằng cấp thực chất vẫn đang diễn ra (本当はもっと厳しい選別が行われている), còn đoạn B cũng nhận ra thực tế phương thức phân loại theo bằng cấp đang dần được áp dụng trong công ty (学歴による区分といった方式が、なんとなくとり入れられつつある)."
+      },
+      {
+        "id": "n1-m11-002-2",
+        "prompt": "学歴や学校教育について、Bが批判しているのはどのようなことか。",
+        "choices": [
+          "実際の社会では学歴は関係なく、何でもできる人が高く評価されること",
+          "社会人になってからも、どこで学校教育を受けたかが重要視されること",
+          "実際の社会で必要とされる実力が、学校教育では養成されていないこと",
+          "社会的には学歴が重視されているのに、企業ではそれが通用しないこと"
+        ],
+        "answer": "社会人になってからも、どこで学校教育を受けたかが重要視されること",
+        "explanation": "Đoạn B phê phán việc nhân viên trong công ty bị đánh giá bởi “nơi” đã theo học trước khi vào công ty và nền giáo dục vài năm lại trở thành tấm biển hiệu suốt hàng chục năm sau đó."
+      },
+      {
+        "id": "n1-m11-002-3",
+        "prompt": "AとBの二つの文章を以下のようにまとめる場合、①と②に入るものの組み合わせとして適切なのはどれか。\n「Aの筆者は（ ① ）と考えているが、Bの筆者は（ ② ）と考えている。」",
+        "choices": [
+          "①学歴が高ければ高いほどよい　②社員が多くなれば学歴という区分も大切だ",
+          "①学歴を得るために苦労が必要だ　②会社で競争に勝つには学歴は通用しない",
+          "①学歴は生きていくのに必要なものだ　②会社は社員の学歴より実力を重視するべきだ",
+          "①子供に学歴を付けさせるのは親の役目だ　②社員は専門の知識と学歴の両方が必要だ"
+        ],
+        "answer": "①学歴は生きていくのに必要なものだ　②会社は社員の学歴より実力を重視するべきだ",
+        "explanation": "Tác giả A khẳng định bằng cấp là thứ cần thiết để bước đi cuộc đời vững vàng và không lo cái ăn, trong khi tác giả B cho rằng công ty phải đấu bằng thực lực chứ không thể chấp nhận việc đánh giá nhân viên theo nơi học tập."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-m11-2011-07",
+    "passages": [
+      {
+        "label": "A",
+        "text": "乳幼児期の子どもは、身近な人とのかかわりあい、そして遊びなどの実体験を重ねることによって、人間関係を築き、心と身体を成長させます。ところが乳児期からのメディア（注1）漬けの生活では、外遊びの機会を奪い、人とのかかわり体験の不足を招きます。実際、運動不足、睡眠不足そしてコミュニケーション能力の低下などを生じさせ、その結果、心身の発達の遅れや歪みが生じた事例が臨床の場（注2）から報告されています。このようなメディアの弊害は、ごく一部の影響を受けやすい個々の子どもの問題としてではなく、メディアが子ども全体に及ぼす影響の甚大さと私たちはとらえています。特に象徴機能（注3）が未熟な2歳以下の子どもや、発達に問題のある子どものテレビ画面への早期接触や長時間化は、親子が顔をあわせ一緒に遊ぶ時間を奪い、言葉や心の発達を妨げます。\n（社団法人日本小児科医会 2010年6月18日取得による）\n（注1）メディア：ここでは、テレビやビデオ\n（注2）臨床の場：実際の診察、治療の現場\n（注3）象徴機能：ここでは、身の回りのものを、例えば言葉などで表す働き"
+      },
+      {
+        "label": "B",
+        "text": "専門家からは「テレビをやめて積極的に外遊びをしましょう」「自然の中で遊びましょう」という意見が聞かれますが、お母さんたちは進んでテレビを見せているのではなく、地域に出ても同世代の子どもがいない、昔と比べて自然がなくなった、という問題もあるのだと思います。（中略）多くの親は、テレビの長時間視聴がよくないことを自覚しており、見せる内容にも気を遣っています。生活の中からテレビを排除するだけではなく、一日に六時間も七時間も子どもにテレビを見せる親の背景に何があるのかを考えなければ、問題の根本的な解決にはならないのです。したがって、私たちの生活スタイルと、子どもにとって望ましいテレビ視聴のあり方のバランスをとりながら、これらの検証を進める必要があるのではないでしょうか。\n（小西行郎による）"
+      }
+    ],
+    "translation": "A: Trẻ em ở giai đoạn nhũ nhi và mẫu giáo thông qua việc tương tác với những người gần gũi và tích lũy các trải nghiệm thực tế như vui chơi mà xây dựng các mối quan hệ con người, phát triển tâm hồn và thể chất. Thế nhưng, cuộc sống đắm chìm trong phương tiện truyền thông (tivi, video) ngay từ giai đoạn sơ sinh sẽ tước đoạt cơ hội vui chơi ngoài trời và dẫn đến thiếu hụt trải nghiệm tương tác với con người. Trên thực tế, đã có những trường hợp được báo cáo từ thực tiễn lâm sàng về việc gây ra thiếu vận động, thiếu ngủ và suy giảm năng lực giao tiếp, dẫn tới sự chậm trễ hoặc lệch lạc trong phát triển tâm sinh lý. Chúng tôi nhìn nhận tác hại như vậy của truyền thông không phải là vấn đề của một bộ phận nhỏ trẻ em dễ bị ảnh hưởng, mà là mức độ tác động to lớn của truyền thông đối với toàn thể trẻ em. Đặc biệt, việc trẻ dưới 2 tuổi có chức năng biểu tượng chưa hoàn thiện hoặc trẻ gặp vấn đề phát triển tiếp xúc sớm và kéo dài với màn hình tivi sẽ tước mất thời gian cha mẹ và con cái đối diện cùng chơi đùa, cản trở sự phát triển ngôn ngữ và tâm hồn.\nB: Từ các chuyên gia có thể nghe thấy ý kiến rằng “Hãy ngưng xem tivi và tích cực ra ngoài chơi”, “Hãy chơi giữa thiên nhiên”, nhưng tôi nghĩ các bà mẹ không phải tự nguyện thích cho con xem tivi, mà còn có vấn đề là dù ra ngoài khu vực sinh sống cũng không có trẻ em cùng trang lứa, hay thiên nhiên đã biến mất so với ngày xưa. (Lược bớt) Nhiều bậc cha mẹ tự ý thức được rằng xem tivi thời gian dài là không tốt và cũng rất chú ý đến nội dung cho con xem. Nếu không chỉ loại bỏ tivi khỏi cuộc sống mà còn suy nghĩ xem có điều gì đằng sau việc cha mẹ cho con xem tivi 6–7 tiếng mỗi ngày, thì sẽ không thể giải quyết tận gốc vấn đề được. Do đó, vừa giữ cân bằng giữa lối sống của chúng ta và cách xem tivi phù hợp cho trẻ, chúng ta chẳng phải cần tiến hành kiểm chứng những điều này hay sao.",
+    "questions": [
+      {
+        "id": "n1-m11-2011-07-1",
+        "prompt": "子どもにテレビを長時間見せることについて、AとBの観点はどのようなものか。",
+        "choices": [
+          "Aは問題解決を意識した今後の課題を述べ、Bは批判的に現状を報告している。",
+          "Aは解決を意識した問題提起をし、Bは問題の原因は社会的背景にあると指摘している。",
+          "Aは影響の大きさを示して注意を喚起し、Bは問題解決を意識した今後の課題を述べている。",
+          "Aは問題の原因は社会的背景にあると指摘し、Bは影響の大きさを示して注意を喚起している。"
+        ],
+        "answer": "Aは影響の大きさを示して注意を喚起し、Bは問題解決を意識した今後の課題を述べている。",
+        "explanation": "Đoạn A chỉ ra mức độ tác động to lớn của việc tiếp xúc truyền thông lên sự phát triển thể chất, ngôn ngữ và tâm hồn của trẻ để cảnh báo; đoạn B nêu cần tìm hiểu bối cảnh phía sau và cân bằng giữa lối sống với cách xem tivi để giải quyết tận gốc vấn đề."
+      },
+      {
+        "id": "n1-m11-2011-07-2",
+        "prompt": "子どもとテレビの関係について、AとBはどのように述べているか。",
+        "choices": [
+          "Aはメディアとの接触より親子のかかわりが大切だと述べ、Bはテレビを見せるよりも外での遊びを重視したほうがいいと述べている。",
+          "Aはメディアとの接触が子どもの発育を妨げる要因だと述べ、Bは子育てを取り巻く状況がテレビの見せ過ぎを引き起こす場合があると述べている。",
+          "Aはメディアとの接触が長いことよりも実体験の不足のほうが問題だと述べ、Bは生活の中からテレビを排除しただけでは問題は解決しないと述べている。",
+          "Aはメディアに長時間接することが子どもの成長に影響を与える場合が多いと述べ、Bは親が子どもに適切にテレビを見せることが大切だと述べている。"
+        ],
+        "answer": "Aはメディアとの接触が子どもの発育を妨げる要因だと述べ、Bは子育てを取り巻く状況がテレビの見せ過ぎを引き起こす場合があると述べている。",
+        "explanation": "Đoạn A nêu việc tiếp xúc với truyền thông làm thiếu hụt tương tác, vận động và cản trở phát triển ngôn ngữ, tâm hồn của trẻ; đoạn B giải thích hoàn cảnh xung quanh việc nuôi con (không có bạn cùng trang lứa, mất thiên nhiên) khiến các bà mẹ phải cho con xem tivi nhiều."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-m11-2011-12",
+    "passages": [
+      {
+        "label": "A",
+        "text": "アートを買うか買わないか。その後もコレクションし続けるか、止めてしまうのか。いずれも最初の一点を上手く買えるかどうか、そしてその最初の作品が、自分にとって後々までも価値あるものかどうかで決まってくると思います。\nもちろんここで言う価値とは単純な市場価値だけではなく、求めた人にとって、飽きずに長い間付き合い続けられる魅力のことを指しています。この自己満足の部分が大きくないと、なかなか次の一点に手が伸びにくいのではないでしょうか。\nアートは大好きだけれど作品を買うほどではないと最初は思っていても、一度購入してみれば、後は堰（注1）を切ったように買い続けてしまったコレクターの方達を身近に何人も見ています。\n（宮津大輔『現代アートを買おう!』による）"
+      },
+      {
+        "label": "B",
+        "text": "真にアートの価値がわかるようになるためには、やはり、買うというステップに至らないといけないと思う。実際に買って自分のものにしてこそ、本当にわかってくるものだ。自分がお金を出して手に入れたものだからこそ、愛着も出てくるだろうし、身近において毎日見ていることで、いろんな刺激を受けていくはずだ。（中略）\n数万円にしろ、数百万円にしろ、いくらかのお金を出して買うのだから、それに見合うだけのものかどうかをしっかり吟味すること。ギャラリー（注2）で作品と対峙（注3）して、これ、おもしろいな、とか、好きだなと心を動かされる作品に出会えたら、さらに、どうして自分はこれが好きなのか、一歩踏み込んでその理由を考えてみることだ。大切なのは、自分にとって、これは充分な価値のあるものだと思えるような、自分自身の基準を持つということである。\n（小山登美夫『その絵、いくら? 現代アートの相場がわかる』による）\n（注1）堰を切ったように：ここでは、勢いが止まらずに\n（注2）ギャラリー：美術品の展示場\n（注3）対峙する：向き合う"
+      }
+    ],
+    "translation": "A: Có mua tác phẩm nghệ thuật hay không. Sau đó có tiếp tục sưu tầm nữa hay dừng lại. Tất cả đều được quyết định bởi việc có mua khéo được tác phẩm đầu tiên hay không, và liệu tác phẩm đầu tiên đó có mang lại giá trị cho bản thân mình về lâu dài sau này hay không.\nTất nhiên, giá trị nói ở đây không chỉ đơn thuần là giá trị thị trường, mà còn chỉ sức hấp dẫn khiến người tìm mua có thể gắn bó lâu dài mà không thấy chán. Nếu phần tự thỏa mãn bản thân này không lớn, thì e rằng khó có thể vươn tay mua tiếp tác phẩm thứ hai.\nTôi từng chứng kiến rất nhiều nhà sưu tầm quanh mình, dù ban đầu nghĩ rằng mình rất thích nghệ thuật nhưng chưa đến mức phải mua tác phẩm, thế nhưng một khi đã thử mua một lần thì sau đó lại mua liên tiếp không sao ngăn lại được.\nB: Để thực sự hiểu được giá trị của nghệ thuật, quả nhiên vẫn phải đi đến bước mua nó. Chỉ khi thực sự bỏ tiền mua và biến nó thành của mình thì mới thực sự hiểu ra được. Chính vì là thứ bản thân bỏ tiền ra để có được nên mới nảy sinh sự gắn bó, và nhờ đặt bên mình ngắm nhìn mỗi ngày mà ta sẽ nhận được nhiều nguồn kích thích đa dạng. (Lược bớt)\nDù là vài vạn yên hay vài triệu yên, vì bỏ tiền ra mua nên hãy thẩm định thật kỹ xem nó có xứng đáng với số tiền đó hay không. Khi đối diện với tác phẩm tại phòng tranh và bắt gặp tác phẩm khiến lòng mình rung động kiểu “Cái này thú vị đấy” hay “Mình thích cái này”, hãy tiến thêm một bước suy nghĩ lý do tại sao mình lại thích nó. Điều quan trọng là phải có tiêu chuẩn của riêng bản thân mình để có thể nghĩ rằng đối với mình, đây là thứ có giá trị xứng đáng.",
+    "questions": [
+      {
+        "id": "n1-m11-2011-12-1",
+        "prompt": "AとBはアートを買うことについて、どのような考えを持っているか。",
+        "choices": [
+          "Aは一つ買ってみることがアート収集につながると考え、Bは心を動かされたらすぐに買ったほうがよいと考えている。",
+          "Aは最初に買った作品がその後のアート収集に影響すると考え、Bはアートを理解するには買うことが欠かせないと考えている。",
+          "Aは市場価値の高いものを買うことが重要だと考え、Bは作品が好きだと思う理由をよく考えてから買うことが大切だと考えている。",
+          "Aは買うほどではないと思った作品でも買うことが重要だと考え、Bは作品を選ぶ時の基準を高く設定することが大切だと考えている。"
+        ],
+        "answer": "Aは最初に買った作品がその後のアート収集に影響すると考え、Bはアートを理解するには買うことが欠かせないと考えている。",
+        "explanation": "Đoạn A nhấn mạnh việc có tiếp tục sưu tầm hay không được quyết định bởi tác phẩm đầu tiên mua được; đoạn B nhấn mạnh để thực sự hiểu giá trị của nghệ thuật thì nhất thiết phải đi đến bước mua nó."
+      },
+      {
+        "id": "n1-m11-2011-12-2",
+        "prompt": "アートの価値について、AとBが共通して述べていることは何か。",
+        "choices": [
+          "アートの価値と市場価値は連動している。",
+          "アートの価値は、買い続けることでわかるものである。",
+          "アートの価値は、買い手の価値観で決まるものである。",
+          "アートの価値は、多くの人に共有される価値観によって決められる。"
+        ],
+        "answer": "アートの価値は、買い手の価値観で決まるものである。",
+        "explanation": "Đoạn A định nghĩa giá trị không chỉ là giá trị thị trường mà là sức hấp dẫn và sự tự thỏa mãn đối với người mua; đoạn B nhấn mạnh điều quan trọng là có tiêu chuẩn của riêng bản thân để thấy tác phẩm đủ giá trị với mình."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-m11-2012-07",
+    "passages": [
+      {
+        "label": "A",
+        "text": "生態系保全（注1）では、そこに生息（注2）する生物のことを考慮するが、生態系を構成するすべての生物を等しく扱うことはできない。なぜなら、一部の生物を守ろうとすると、必ず不利益を被る生物が生じるからである。すなわち、われわれ人間が何をしても、それによって利益を得る生物と不利益を受けるものが生じることになる。そうなると、生態系を保全する目的で、何らかの活動をするということは、一部の生物種に利益を与えるということになる。（中略）\n唯一われわれが言えることは、われわれが人類であるから、「地球生態系は人類が健全に生きていくためにある」ということである。すなわち、「生態系は人類のため」なのである。言い換えれば、人類に利益を与えてくれる生態系を保全すべきなのである。\n（花里孝幸『自然はそんなにヤワじゃない――誤解だらけの生態系』による）"
+      },
+      {
+        "label": "B",
+        "text": "保全生物学（注3）の核となる概念である生物多様性は種の存続によって維持される。したがって、保全生物学では、希少種や減少過程にある個体群の保全に関する知識と方法が一つの重要な課題である。（中略）\nしかし、個別の種をそれぞれ保護することは非常に困難である。一つの生態系をとっても、微生物から植物、昆虫、哺乳動物など多くの種が生存しているが、それらの全ての生態を把握して保護することは不可能に近い。さらに、未分類の種や種レベル以下の遺伝的多様性は、個別の種を保護する方法では逆に保護されなくなってしまう恐れがある。そこで、多様な生物の相互関係を含む自然をそのまま保全することが重要になってくる。つまり、生態系を保全することで、そこに含まれる全ての生物を保護するという考え方である。\n（高柳敦『琵琶湖研究所所報』1996年第15号による）\n（注1）保全：ここでは、守ること\n（注2）生息する：生きる\n（注3）保全生物学：生態学の研究分野のひとつ"
+      }
+    ],
+    "translation": "A: Trong bảo tồn hệ sinh thái, người ta cân nhắc đến các sinh vật sinh sống ở đó, nhưng không thể đối xử bình đẳng với toàn bộ các sinh vật cấu thành nên hệ sinh thái. Bởi lẽ, khi cố gắng bảo vệ một bộ phận sinh vật nào đó, chắc chắn sẽ phát sinh những sinh vật khác phải chịu bất lợi. Tức là, dù con người chúng ta có làm gì đi nữa thì cũng sẽ có sinh vật được hưởng lợi và sinh vật chịu thiệt từ việc đó. Nếu vậy, việc thực hiện một hoạt động nào đó với mục đích bảo tồn hệ sinh thái đồng nghĩa với việc mang lại lợi ích cho một số loài sinh vật nhất định. (Lược bớt)\nĐiều duy nhất chúng ta có thể nói, vì chúng ta là nhân loại, đó là “hệ sinh thái Trái Đất tồn tại để nhân loại sống một cách lành mạnh”. Nói cách khác, “hệ sinh thái là vì nhân loại”. Nói theo cách khác nữa, chúng ta nên bảo tồn hệ sinh thái mang lại lợi ích cho nhân loại.\nB: Đa dạng sinh học — khái niệm cốt lõi của sinh học bảo tồn — được duy trì nhờ sự tồn tại tiếp nối của các loài. Do đó, trong sinh học bảo tồn, kiến thức và phương pháp liên quan đến việc bảo tồn các loài quý hiếm và các quần thể đang trong quá trình suy giảm là một đề tài quan trọng. (Lược bớt)\nTuy nhiên, việc bảo vệ riêng lẻ từng loài một là vô cùng khó khăn. Chỉ tính riêng một hệ sinh thái thôi cũng đã có vô số loài sinh sống từ vi sinh vật đến thực vật, côn trùng, động vật có vú, nên việc nắm bắt tập tính sinh thái của tất cả chúng để bảo vệ là điều gần như bất khả thi. Hơn nữa, những loài chưa được phân loại hay sự đa dạng di truyền ở cấp độ dưới loài lại có nguy cơ ngược lại không được bảo vệ nếu áp dụng phương pháp bảo vệ từng loài riêng lẻ. Do đó, việc bảo tồn nguyên vẹn thiên nhiên bao gồm cả mối quan hệ tương hỗ giữa các sinh vật đa dạng trở nên quan trọng. Tức là tư duy bảo vệ toàn bộ các sinh vật nằm trong đó thông qua việc bảo tồn hệ sinh thái.",
+    "questions": [
+      {
+        "id": "n1-m11-2012-07-1",
+        "prompt": "生態系を構成する生物の保護について、AとBの文章で共通して述べられていることは何か。",
+        "choices": [
+          "多様な生物を含む自然全体を保護することが重要である。",
+          "多様な生物種を一様に保護していくことは非常に難しい。",
+          "生物種を分類して保護することは生物間の差別につながる。",
+          "人類に利益を与える生物を保護するべきである。"
+        ],
+        "answer": "多様な生物種を一様に保護していくことは非常に難しい。",
+        "explanation": "Đoạn A nói không thể đối xử bình đẳng với tất cả sinh vật cấu thành hệ sinh thái (すべての生物を等しく扱うことはできない); đoạn B cũng nói việc nắm bắt và bảo vệ tất cả các loài sinh vật đa dạng là vô cùng khó khăn, gần như bất khả thi."
+      },
+      {
+        "id": "n1-m11-2012-07-2",
+        "prompt": "保護すべき対象について、AとBはどのように考えているか。",
+        "choices": [
+          "Aは地球生態系を、Bは遺伝的多様性のある種を保護すべきだと考えている。",
+          "Aは生態系の全生物を、Bは希少価値のある生物を保護すべきだと考えている。",
+          "Aは人類に利益を与える生物種を、Bは個別の種を保護すべきだと考えている。",
+          "Aは人類のためになる生態系を、Bは生態系全体を保護すべきだと考えている。"
+        ],
+        "answer": "Aは人類のためになる生態系を、Bは生態系全体を保護すべきだと考えている。",
+        "explanation": "Đoạn A kết luận nên bảo tồn hệ sinh thái mang lại lợi ích cho nhân loại (人類に利益を与えてくれる生態系を保全すべき); đoạn B kết luận cần bảo tồn toàn bộ hệ sinh thái để bảo vệ tất cả các sinh vật nằm trong đó."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-m11-2012-12",
+    "passages": [
+      {
+        "label": "A",
+        "text": "私たち日本人がこれまで培ってきた日本語を次の世代に伝えていくうえで、国語辞典のデジタル化は避けて通れない課題です。辞書のデジタル化は「電子辞書」という形ですでに実用化され、多くの人が利用してきました。わからないことばを瞬時に検索できる電子辞書は「データ検索」というコンピューターの強みを生かしたもので、ことばに関する膨大な情報をポケットに入れて持ち歩けるようになりました。\nでも、書籍の大辞林（注1）を手にとって眺めていると、電子辞書では味わうことのできない楽しみがあることに気付かされます。ページをぱらぱらとめくりながら、気になったことばの解説を読むという楽しみ方です。辞書は単にことばを調べるだけでなく、読み物としてもじゅうぶんに楽しめます。\n（広瀬氏 三省堂 2011年11月25日取得による）"
+      },
+      {
+        "label": "B",
+        "text": "最近の電子辞書研究によると、電子辞書を用いた学生は単語にたどり着く時間は早いが第一義（注2）の意味だけを読むことによる誤答率が高まるという。また僕が行った大学生のメディア行動調査でも印刷辞書と電子辞書は、意外なことにかなりの率で使い分けられている。パソコンとネットを使いこなす理工系学生でも、アンダーラインを引いたり、使いこなすにしたがってカスタマイズできる（注3）印刷辞書の魅力を語っていた。「印刷辞書はマイ・ディクショナリー（注4）になりますから」という発言が象徴的だった。生まれたときからデジタル機器に囲まれて育った今の学生でも、メディアの本質を見抜き使い分けているのである。\n（植村八潮 三省堂 2011年11月25日取得による）\n（注1）大辞林：国語辞典の名前\n（注2）第一義の：ここでは、一番目に書いてある\n（注3）カスタマイズする：ここでは、自分に都合のいい使い方ができるようにする\n（注4）ディクショナリー：辞書"
+      }
+    ],
+    "translation": "A: Trong việc truyền lại tiếng Nhật mà người Nhật chúng ta đã vun đắp từ trước đến nay cho thế hệ tiếp theo, việc số hóa từ điển quốc ngữ là nhiệm vụ không thể né tránh. Việc số hóa từ điển đã được ứng dụng thực tế dưới hình thức “từ điển điện tử” và được rất nhiều người sử dụng. Từ điển điện tử có thể tra cứu tức thì những từ ngữ không biết, phát huy thế mạnh “tìm kiếm dữ liệu” của máy tính, giúp ta có thể bỏ túi mang theo lượng thông tin khổng lồ về ngôn từ.\nThế nhưng, khi cầm cuốn sách Daijirin trên tay và ngắm nhìn, ta nhận ra có một niềm vui mà từ điển điện tử không thể mang lại được. Đó là cách thưởng thức vừa lật giở sột soạt từng trang giấy vừa đọc phần giải thích của những từ ngữ mình tình cờ chú ý. Từ điển không chỉ đơn thuần để tra cứu từ ngữ, mà còn có thể thưởng thức trọn vẹn như một tác phẩm để đọc.\nB: Theo nghiên cứu gần đây về từ điển điện tử, sinh viên sử dụng từ điển điện tử tuy tìm đến từ vựng nhanh nhưng tỷ lệ trả lời sai do chỉ đọc nghĩa đầu tiên lại tăng cao. Ngoài ra, trong cuộc khảo sát hành vi sử dụng phương tiện truyền thông của sinh viên đại học do tôi thực hiện, từ điển in và từ điển điện tử bất ngờ lại được sử dụng phân tách theo mục đích với tỷ lệ khá cao. Ngay cả những sinh viên khối kỹ thuật sử dụng thành thạo máy tính và mạng cũng nói về sức hấp dẫn của từ điển in — thứ có thể gạch chân và tùy biến theo quá trình sử dụng thành thạo. Phát ngôn “Bởi vì từ điển in trở thành cuốn từ điển của riêng tôi (my dictionary)” mang tính biểu tượng rất rõ. Ngay cả sinh viên ngày nay vốn lớn lên trong sự bao bọc của thiết bị kỹ thuật số từ khi mới sinh cũng nhìn thấu bản chất của phương tiện và sử dụng phân tách chúng hợp lý.",
+    "questions": [
+      {
+        "id": "n1-m11-2012-12-1",
+        "prompt": "電子辞書の長所について、AとBが共通して述べていることは何か。",
+        "choices": [
+          "軽くて簡単に持ち運ぶことができる。",
+          "大量のデータを小さくまとめて収納できる。",
+          "インターネットを介して多くの人が利用できる。",
+          "知りたいことばを速く探し出すことができる。"
+        ],
+        "answer": "知りたいことばを速く探し出すことができる。",
+        "explanation": "Đoạn A nêu có thể tra cứu tức thì những từ không biết (わからないことばを瞬時に検索できる); đoạn B nêu thời gian tìm đến từ vựng rất nhanh (単語にたどり着く時間は早い)."
+      },
+      {
+        "id": "n1-m11-2012-12-2",
+        "prompt": "印刷された辞書について、AとBはどのように述べているか。",
+        "choices": [
+          "Aは紙の本ならではのよさがあると述べ、Bは電子辞書とは違う使い方で学生も使用していると述べている。",
+          "Aはデジタル化が避けられないと述べ、Bは学生は電子辞書よりも魅力を感じていると述べている。",
+          "Aは辞書としての使われ方はされなくなると述べ、Bは電子辞書と共存していくと述べている。",
+          "Aは本のように楽しんで読めると述べ、Bは電子辞書と使い分けるべきだと述べている。"
+        ],
+        "answer": "Aは紙の本ならではのよさがあると述べ、Bは電子辞書とは違う使い方で学生も使用していると述べている。",
+        "explanation": "Đoạn A nêu sách giấy có niềm vui riêng không thể có ở từ điển điện tử (lật trang đọc như tác phẩm); đoạn B nêu sinh viên ngày nay cũng phân tách sử dụng từ điển in và từ điển điện tử theo mục đích."
+      }
+    ],
+    "level": "N1"
+  }
+]

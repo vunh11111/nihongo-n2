@@ -2,20 +2,23 @@ import { useCallback, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import ExamRunner from "../components/ExamRunner.jsx";
 import ExamQuestion from "../components/ExamQuestion.jsx";
-import { MODES, buildExam, formatTime, getAvailability, getMode, isCorrect, isAnswered, percent, scoreExam } from "../lib/exam.js";
+import { getLevel } from "../games.js";
+import { buildExam, formatTime, getAvailability, getMode, getModes, isCorrect, isAnswered, percent, scoreExam } from "../lib/exam.js";
 
 // Trang thi thử: 3 bước = chọn chế độ (setup) -> làm bài (run) -> kết quả (result)
-export default function Exam() {
+export default function Exam({ level = "n2" }) {
+  const lv = getLevel(level);
+  const modes = getModes(level);
   const [phase, setPhase] = useState("setup");
   const [modeId, setModeId] = useState("full");
-  const [minutes, setMinutes] = useState(() => Object.fromEntries(MODES.map((m) => [m.id, m.defaultMinutes])));
+  const [minutes, setMinutes] = useState(() => Object.fromEntries(modes.map((m) => [m.id, m.defaultMinutes])));
   const [exam, setExam] = useState(null); // { items, minutes, modeId, attempt }
   const [result, setResult] = useState(null); // { answers, usedSeconds, timedOut }
 
   const start = () => {
-    const items = buildExam(modeId);
+    const items = buildExam(level, modeId);
     if (!items.length) return;
-    setExam({ items, minutes: minutes[modeId], modeId, attempt: Date.now() });
+    setExam({ items, minutes: minutes[modeId], modeId, level, attempt: Date.now() });
     setResult(null);
     setPhase("run");
   };
@@ -33,19 +36,19 @@ export default function Exam() {
     return <ResultView exam={exam} result={result} onRetry={() => setPhase("setup")} />;
   }
 
-  const mode = getMode(modeId);
-  const rows = getAvailability(modeId);
+  const mode = getMode(level, modeId);
+  const rows = getAvailability(level, modeId);
   const fixedTime = mode.min === mode.max;
   const totalAvailable = rows.reduce((n, r) => n + Math.min(r.need, r.have), 0);
   const short = rows.filter((r) => r.have < r.need);
 
   return (
     <section className="exam-setup">
-      <h2>Thi thử như đề thật</h2>
+      <h2>Thi thử như đề thật · {lv.label}</h2>
       <p className="sub">Đề được tạo ngẫu nhiên từ database, số lượng câu giống đề thi thật. Không hiện đáp án khi đang làm bài, hết giờ sẽ tự nộp.</p>
 
       <div className="mode-cards" role="radiogroup" aria-label="Chế độ thi">
-        {MODES.map((m) => (
+        {modes.map((m) => (
           <button
             key={m.id}
             role="radio"
@@ -102,7 +105,7 @@ export default function Exam() {
       </div>
 
       <div className="row center">
-        <Link className="btn" to="/">← Trang chủ</Link>
+        <Link className="btn" to={lv.home}>← Trang chủ</Link>
         <button className="btn primary big" onClick={start} disabled={totalAvailable === 0}>Bắt đầu thi</button>
       </div>
     </section>
@@ -113,7 +116,7 @@ export default function Exam() {
 function ResultView({ exam, result, onRetry }) {
   const { items } = exam;
   const { answers } = result;
-  const score = useMemo(() => scoreExam(items, answers), [items, answers]);
+  const score = useMemo(() => scoreExam(exam.level, items, answers), [exam.level, items, answers]);
   const [onlyWrong, setOnlyWrong] = useState(true);
   const pct = percent(score.correct, score.total);
   const shown = items.map((it, i) => ({ it, i })).filter(({ it }) => !onlyWrong || !isCorrect(it, answers[it.key]));
@@ -146,7 +149,7 @@ function ResultView({ exam, result, onRetry }) {
 
       <div className="row center">
         <button className="btn primary" onClick={onRetry}>Làm đề mới</button>
-        <Link className="btn" to="/">Về trang chủ</Link>
+        <Link className="btn" to={getLevel(exam.level).home}>Về trang chủ</Link>
       </div>
 
       <div className="review-head">

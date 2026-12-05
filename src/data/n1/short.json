@@ -1,0 +1,579 @@
+[
+  {
+    "id": "n1-001",
+    "passages": [
+      {
+        "text": "「コミュニケーション」という言葉はふつう、双方がメッセージを伝え合うこと、あるいは意思を疎通させること、といった意味合いで用いられているが、これはじっさいのコミュニケーションの全体像をとらえてはいない。たとえば、黙して何も語らないこともコミュニケーションの行為であり、また視線の動きやちょっとした仕草だけでも、十分にコミュニケーションは成立する。\n（小竹裕一『アジア人との正しい付き合い方―異文化へのまなざし』による）"
+      }
+    ],
+    "translation": "Từ “giao tiếp” thông thường được dùng với nghĩa hai bên truyền đạt thông điệp cho nhau hoặc thấu hiểu ý định của nhau, nhưng điều này không nắm bắt được bức tranh toàn cảnh của giao tiếp thực tế. Ví dụ, việc im lặng không nói gì cũng là một hành vi giao tiếp, và chỉ cần chuyển động của ánh mắt hay một cử chỉ nhỏ thôi cũng đủ để hình thành giao tiếp.\n（Theo “Cách giao tiếp đúng đắn với người châu Á — Ánh nhìn hướng về dị văn hóa” của Kotake Yuichi）",
+    "questions": [
+      {
+        "id": "n1-001-1",
+        "prompt": "コミュニケーションの全体像に最も近いものはどれか。",
+        "choices": [
+          "視線や仕草で相手と意思を疎通させること",
+          "言葉や言葉以外の方法で思いを伝え合うこと",
+          "黙って何も言わないことで思いを伝え合うこと",
+          "言葉を使って相手と意思を疎通させること"
+        ],
+        "answer": "言葉や言葉以外の方法で思いを伝え合うこと",
+        "explanation": "Tác giả chỉ ra rằng giao tiếp không chỉ là việc truyền đạt thông điệp thông thường (bằng lời nói) mà ngay cả việc im lặng, ánh mắt hay cử chỉ nhỏ cũng tạo nên giao tiếp. Vì vậy, bức tranh toàn cảnh của giao tiếp bao gồm cả phương thức bằng lời nói và phi ngôn ngữ (lựa chọn 2)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-002",
+    "passages": [
+      {
+        "text": "ネット社会の匿名性は完全に透明人間の心理です。自分がどこにアクセスしているかなど、みんなにわかってしまうなら、やっても面白くないはずです。それだと制限のある普通の社会と同じだから。ですから、ネット社会の匿名性というのは、心理的には透明人間の世界なのです。しかも初期には規制はほとんどなかった。今でも巨大匿名掲示板「ちゃんねる」などでは、犯罪を起こした場合は摘発されますが、そこまでいかなければ、何を書いてもいい社会になっています。\n（竹内薫・荒野健彦『「透明人間」の作り方』による）"
+      }
+    ],
+    "translation": "Tính ẩn danh của xã hội mạng hoàn toàn là tâm lý của người tàng hình. Nếu mọi người đều biết được bản thân mình đang truy cập vào đâu thì chắc hẳn sẽ chẳng còn gì thú vị nữa, bởi như vậy sẽ giống với xã hội bình thường vốn có nhiều giới hạn. Do đó, tính ẩn danh của xã hội mạng về mặt tâm lý chính là thế giới của người tàng hình. Hơn nữa, ở thời kỳ đầu hầu như không có quy định nào. Ngay cả hiện nay, trên các diễn đàn ẩn danh khổng lồ, nếu gây ra tội phạm thì sẽ bị phanh phui, nhưng nếu chưa đến mức đó thì trở thành một xã hội muốn viết gì cũng được.\n（Theo “Cách tạo ra ‘người tàng hình’” của Takeuchi Kaoru & Arano Takehiko）",
+    "questions": [
+      {
+        "id": "n1-002-1",
+        "prompt": "筆者が考えるネット上の透明人間の世界とは、どのようなものか。",
+        "choices": [
+          "情報の発信者が誰なのかが見えてしまう社会",
+          "犯罪を起こしても誰からも気づかれない社会",
+          "どんな情報を発信しても犯罪にならない社会",
+          "誰がどこに接続しているのかわからない社会"
+        ],
+        "answer": "誰がどこに接続しているのかわからない社会",
+        "explanation": "Tác giả giải thích rằng nếu mọi người đều biết mình đang truy cập (接続) vào đâu thì sẽ giống xã hội thường, nên tính ẩn danh trên mạng mới là thế giới của người tàng hình — tức là xã hội mà không ai biết ai đang kết nối vào đâu (lựa chọn 4). Lựa chọn 2 sai vì bài viết có nói nếu gây ra tội phạm thì vẫn bị phanh phui (摘発されます)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-003",
+    "passages": [
+      {
+        "text": "2009年12月14日\nお客様各位\n（株）ファニチャー美木\nhttp://www.Furnituremiki.co.jp/\n（ ）\n拝啓\n師走の候、ますますご盛栄のこととお喜び申し上げます。日頃より格別のごひいきを賜りありがとうございます。\nさて、誠に勝手ながら、弊社は年末年始の下記期間を休業とさせていただきます。休業期間中も弊社ホームページでのお問い合わせ・ご注文は可能ですが、対応はすべて休業明けとなります。お問い合わせへのご回答・商品の発送等に通常より時間がかかりますことをあらかじめご了承下さいますようお願い申し上げます。\n敬具\n記\n2009年12月29日から2010年1月4日まで\n以上"
+      }
+    ],
+    "translation": "Ngày 14 tháng 12 năm 2009\nKính gửi Quý khách hàng\nCông ty cổ phần Furniture Miki\nhttp://www.Furnituremiki.co.jp/\n( )\nKính thư,\nNhân dịp cuối năm, chúng tôi xin chúc Quý khách ngày càng phát đạt. Xin chân thành cảm ơn sự ủng hộ đặc biệt của Quý khách trong suốt thời gian qua.\nNay, chúng tôi xin phép được thông báo công ty sẽ nghỉ lễ cuối năm và đầu năm mới trong khoảng thời gian dưới đây. Trong thời gian nghỉ, Quý khách vẫn có thể gửi yêu cầu tư vấn hoặc đặt hàng qua trang web của công ty, nhưng mọi phản hồi sẽ được xử lý sau kỳ nghỉ. Mong Quý khách thông cảm trước vì việc trả lời thắc mắc và giao hàng sẽ mất nhiều thời gian hơn bình thường.\nTrân trọng,\nChi tiết:\nTừ ngày 29 tháng 12 năm 2009 đến ngày 4 tháng 1 năm 2010\nHết.",
+    "questions": [
+      {
+        "id": "n1-003-1",
+        "prompt": "この文書の件名として、（ ）に入るのはどれか。",
+        "choices": [
+          "回答・発送等の遅れに関するおわび",
+          "休業中のホームページ停止のご案内",
+          "年末年始の休業日のお知らせ",
+          "問い合わせ先の変更について"
+        ],
+        "answer": "年末年始の休業日のお知らせ",
+        "explanation": "Nội dung chính của văn bản là thông báo lịch nghỉ cuối năm và đầu năm mới (年末年始の下記期間を休業とさせていただきます) kèm thời gian cụ thể ở phần 記. Do đó tiêu đề phù hợp nhất là lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-004",
+    "passages": [
+      {
+        "text": "飲料大手の商品開発担当者が「当たり前の名前では消費者の琴線に触れず、踏み込みすぎると『ふざけている』と思われる。そのバランスを測り、試行錯誤を続けるしかない」と語っていましたが、本音でしょう。でも場当たり的なネーミングでは過激な競争に勝ち抜けません。音に対する感性を磨き、音の表情に敏感になり、何はさておき自社製品を愛し、育てる意欲を持つことがネーミングの前提条件です。\n（木通隆行『ネーミングの極意―日本語の魅力は音がつくる』による）"
+      }
+    ],
+    "translation": "Người phụ trách phát triển sản phẩm của một hãng đồ uống lớn từng chia sẻ: “Nếu đặt một cái tên bình thường quá thì không chạm đến trái tim người tiêu dùng, còn nếu đi quá đà thì lại bị nghĩ là ‘đùa cợt’. Chỉ còn cách cân đo sự cân bằng đó và tiếp tục thử nghiệm lặp đi lặp lại thôi”, đó hẳn là lời thật lòng. Tuy nhiên, nếu đặt tên một cách ngẫu hứng nhất thời thì không thể chiến thắng trong cuộc cạnh tranh khốc liệt. Điều kiện tiên quyết của việc đặt tên là phải mài giũa sự nhạy bén với âm thanh, nhạy cảm với sắc thái biểu cảm của âm thanh, và trước hết là phải yêu quý sản phẩm của công ty mình cũng như có ý chí nuôi dưỡng nó.\n（Theo “Bí quyết đặt tên — Sức hấp dẫn của tiếng Nhật được tạo nên bởi âm thanh” của Kitsu Takayuki）",
+    "questions": [
+      {
+        "id": "n1-004-1",
+        "prompt": "競争に勝つような商品名にするには、まず何が必要だと述べているか。",
+        "choices": [
+          "音の持つ表情に敏感になり、音と味とのバランスに気を配る。",
+          "自社のイメージを大切に思い、消費者の音の好みを考慮する。",
+          "音と味への感性を磨き、その商品が持つイメージを考慮する。",
+          "開発した商品への思いを大切にし、音の持つ響きに気を配る。"
+        ],
+        "answer": "開発した商品への思いを大切にし、音の持つ響きに気を配る。",
+        "explanation": "Tác giả nêu rõ điều kiện tiên quyết là mài giũa cảm thụ về âm thanh, nhạy cảm với sắc thái của âm (音の持つ響きに気を配る) và trước hết là yêu quý sản phẩm của công ty mình (開発した商品への思いを大切にし). Các lựa chọn 1 và 3 sai vì nhắc đến “hương vị” (味) không có trong bài; lựa chọn 2 nói về “hình ảnh công ty” thay vì sản phẩm."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-005",
+    "passages": [
+      {
+        "text": "他の人の成功事例をマネすることが、必ずしも自分の成功を約束するものではなくなったのがいまの時代です。昨日までの成功は、今日の成功を意味しません。そのような時代に大切なのは、やはり創造力です。そして創造力とは新しいものをつくりだす力を意味している以上、失敗を避けて培えるものではありません。\n創造力を身につける上でまず第一に必要なのは、決められた課題に解を出すことではなく、自分で課題を設定する能力です。\n（畑村洋太郎『失敗学のすすめ』による）"
+      }
+    ],
+    "translation": "Thời đại hiện nay là thời đại mà việc bắt chước ví dụ thành công của người khác không còn chắc chắn đảm bảo cho thành công của bản thân mình nữa. Thành công của ngày hôm qua không đồng nghĩa với thành công của ngày hôm nay. Trong thời đại như vậy, điều quan trọng vẫn là năng lực sáng tạo. Và một khi năng lực sáng tạo có nghĩa là sức mạnh tạo ra cái mới, thì không thể bồi đắp nó bằng cách né tránh thất bại.\nĐiều cần thiết đầu tiên để trau dồi năng lực sáng tạo không phải là đưa ra lời giải cho một đề bài có sẵn, mà là năng lực tự đặt ra vấn đề cho chính mình.\n（Theo “Khuyến nghị về thất bại học” của Hatamura Yotaro）",
+    "questions": [
+      {
+        "id": "n1-005-1",
+        "prompt": "筆者によると、いまの時代に創造力を養うには何が必要か。",
+        "choices": [
+          "失敗を経験しながら課題を見つけ出す力。",
+          "失敗を重ねながら課題をこなしていく力。",
+          "失敗を生かしながら課題を遂行する力。",
+          "失敗を受け入れながら課題を解く力。"
+        ],
+        "answer": "失敗を経験しながら課題を見つけ出す力。",
+        "explanation": "Tác giả khẳng định năng lực sáng tạo không thể bồi đắp nếu né tránh thất bại (cần trải nghiệm thất bại) và điều cần thiết trước nhất là tự đặt ra vấn đề chứ không phải giải quyết vấn đề có sẵn (自分で課題を設定する能力 = 課題を見つけ出す力). Do đó lựa chọn 1 là chính xác."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-006",
+    "passages": [
+      {
+        "text": "2010年11月10日\nエービーシー株式会社\n海外営業部長 田中春子 様\nアサクラ株式会社\n国際課長 西田良雄\n拝啓\n貴社ますますご盛栄のこととお喜び申し上げます。\n先日お知らせいたしました通り、弊社は、事業拡大のため、来月1月に本社を現在の朝日ビル（北森区）から山中ビル（西川区）に移転いたします。それに先立ちまして、これまで東川区にございました国際課も、12月3日に山中ビル5階に移転することになりました。つきましては、以下の通り新住所および連絡先をお知らせいたします。\n今後とも、なお一層のご愛顧のほどお願い申し上げます。\n敬具\n記\n新住所 ：141-0023 東京都西川区大町1-5-20 山中ビル5階\n新電話番号：03-7434-5656\n新FAX番号：03-7434-5657\n以上"
+      }
+    ],
+    "translation": "Ngày 10 tháng 11 năm 2010\nCông ty cổ phần ABC\nKính gửi Trưởng phòng Kinh doanh Quốc tế Tanaka Haruko\nCông ty cổ phần Asakura\nTrưởng phòng Quốc tế Nishida Yoshio\nKính thư,\nXin chúc Quý công ty ngày càng phát đạt.\nNhư đã thông báo hôm trước, để mở rộng kinh doanh, công ty chúng tôi sẽ chuyển trụ sở chính từ tòa nhà Asahi (quận Kitamori) hiện tại sang tòa nhà Yamanaka (quận Nishikawa) vào tháng 1 tới. Trước đó, Phòng Quốc tế vốn đặt tại quận Higashikawa cũng sẽ chuyển đến tầng 5 tòa nhà Yamanaka vào ngày 3 tháng 12. Theo đó, chúng tôi xin thông báo địa chỉ mới và thông tin liên hệ như dưới đây.\nRất mong tiếp tục nhận được sự ủng hộ hơn nữa của Quý công ty.\nTrân trọng,\nChi tiết:\nĐịa chỉ mới: Tầng 5, tòa nhà Yamanaka, 1-5-20 Omachi, quận Nishikawa, Tokyo 141-0023\nSố điện thoại mới: 03-7434-5656\nSố FAX mới: 03-7434-5657\nHết."
+    ,
+    "questions": [
+      {
+        "id": "n1-006-1",
+        "prompt": "この文章で最も伝えたいことは何か。",
+        "choices": [
+          "アサクラ株式会社の国際課が1月に山中ビルに移転すること。",
+          "アサクラ株式会社の国際課が12月に山中ビルに移転すること。",
+          "アサクラ株式会社の本社と国際課が1月に山中ビルに移転すること。",
+          "アサクラ株式会社の本社と国際課が12月に山中ビルに移転すること。"
+        ],
+        "answer": "アサクラ株式会社の国際課が12月に山中ビルに移転すること。",
+        "explanation": "Việc chuyển trụ sở chính vào tháng 1 đã được thông báo trước đó (先日お知らせいたしました通り). Trọng tâm của văn bản này là thông báo Phòng Quốc tế sẽ chuyển đến tầng 5 tòa nhà Yamanaka vào ngày 3 tháng 12 cùng địa chỉ và số liên lạc mới. Vì vậy lựa chọn 2 là đúng."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-007",
+    "passages": [
+      {
+        "text": "価値観や科学的常識は、誰にとってもいつの世でも、変わらぬものだと感じがちです。しかしそれは雲の形のように一見、静止しているように見えて、じつはゆっくりと変化しています。あまりにもゆっくり変化するため、多くの人が、雲は静止画のように変化しないものだと信じているのです。\n誰もが、たまたま自分の成長期に見ていた雲こそが「正しい雲の形」だと思い込みます。こうしてそれぞれの世代の人の脳裏にある雲の姿は、お互いに少しずつズレてきて、すれ違いが起こるのです。\n（藤沢晃治『「わかりやすい教え方」の技術——「教え上手」になるための13のポイント』による）"
+      }
+    ],
+    "translation": "Giá trị quan hay kiến thức khoa học phổ thông thường khiến chúng ta dễ có cảm giác là thứ bất biến đối với bất kỳ ai ở bất kỳ thời đại nào. Tuy nhiên, chúng giống như hình dáng của đám mây, thoạt nhìn tưởng chừng đứng yên nhưng thực chất lại đang thay đổi một cách chậm rãi. Vì thay đổi quá chậm nên nhiều người tin rằng mây là thứ không biến đổi giống như một bức ảnh tĩnh.\nAi cũng đinh ninh rằng đám mây mà mình tình cờ nhìn thấy vào thời kỳ trưởng thành mới chính là “hình dáng đám mây đúng đắn”. Như vậy, hình ảnh đám mây trong tâm trí của người thuộc các thế hệ khác nhau dần bị lệch nhau từng chút một, dẫn đến sự bất đồng.\n（Theo “Kỹ thuật ‘cách dạy dễ hiểu’ — 13 điểm để trở thành người dạy giỏi” của Fujisawa Koji）",
+    "questions": [
+      {
+        "id": "n1-007-1",
+        "prompt": "筆者は、すれ違いが起こる原因をどのように説明しているか。",
+        "choices": [
+          "見る雲の形はどの世代でも変わらないが、一人一人は違う雲の形を見ているため。",
+          "見る雲の形はどの世代でも同じだが、一人一人の記憶の中で雲の形が変わっていくため。",
+          "見る雲の形は世代によって違うが、一人一人は雲の形はいつも同じだと思っているため。",
+          "見る雲の形は世代によって異なるが、一人一人の好きな雲の形はそれ以上に違うため。"
+        ],
+        "answer": "見る雲の形は世代によって違うが、一人一人は雲の形はいつも同じだと思っているため。",
+        "explanation": "Đám mây (giá trị quan) thực tế thay đổi chậm rãi qua từng thế hệ nên hình dáng nhìn thấy ở mỗi thế hệ là khác nhau, nhưng mọi người lại tin rằng nó không đổi và coi thứ mình thấy khi trưởng thành là chuẩn mực, từ đó gây ra sự lệch pha (すれ違い). Đáp án đúng là lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-008",
+    "passages": [
+      {
+        "text": "データが示す姿は光の部分もあれば影の部分もある。そのどちらか一方だけを強調することは、分かりやすさという面はあるものの、いたずらに対立軸を先鋭化させたり、無用の混乱を生じさせる危険性がある。\nこれらをいちいち意識しているのは大変であるが、少なくともデータをやみくもに信じてしまう態度だけはとるべきでない。データの罠を見分ける力、すなわちデータリテラシーは、多くの人にとって必要なものではあるが、本来は、公平で客観的報道に努めるべきメディアに携わる人間が、しっかりと備えていなければならない必須の条件である。\n（田村秀『データの罠——世論はこうして作られる』による）"
+      }
+    ],
+    "translation": "Hình ảnh mà dữ liệu thể hiện có cả phần sáng lẫn phần tối. Việc chỉ nhấn mạnh một phía trong số đó tuy có mặt dễ hiểu nhưng lại tiềm ẩn nguy cơ làm gay gắt thêm trục đối lập một cách vô ích hoặc gây ra sự hỗn loạn không cần thiết.\nDù việc lúc nào cũng ý thức những điều này khá vất vả, nhưng ít nhất cũng không nên có thái độ tin tưởng mù quáng vào dữ liệu. Năng lực nhận diện cái bẫy của dữ liệu — tức năng lực đọc hiểu dữ liệu (data literacy) — tuy cần thiết cho nhiều người, nhưng vốn dĩ là điều kiện bắt buộc mà những người làm trong lĩnh vực truyền thông vốn phải nỗ lực đưa tin công bằng và khách quan cần phải trang bị vững vàng.\n（Theo “Cái bẫy của dữ liệu — Dư luận được tạo ra như thế nào” của Tamura Shigeru）",
+    "questions": [
+      {
+        "id": "n1-008-1",
+        "prompt": "筆者によると、報道に携わる人間が備えておくべき必須条件とは何か。",
+        "choices": [
+          "示されたデータから影の部分を取り除く力",
+          "示されたデータが偏ったものではないか見抜く力",
+          "示されたデータをありのまま分かりやすく伝える力",
+          "示されたデータから報道目的に合ったものを選び取る力"
+        ],
+        "answer": "示されたデータが偏ったものではないか見抜く力",
+        "explanation": "Tác giả cho rằng điều kiện bắt buộc đối với người làm truyền thông là “データの罠を見分ける力” (năng lực nhận diện cái bẫy của dữ liệu), tức nhìn thấu xem dữ liệu được đưa ra có bị thiên lệch một phía (chỉ nhấn mạnh phần sáng hoặc phần tối) hay không. Do đó lựa chọn 2 là chính xác."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-009",
+    "passages": [
+      {
+        "text": "食器のバラエティこそ、日本のやきものの特色の一つだと思います。そして、日本人のやきものに対する思いとか愛着は、食器のみならず、種類の豊富さにあらわれているといってもいいでしょう。\n私たちは食事のたびに、もちろん料理も食べていますが、知らずに目で食器も食べているのです。だから興味・関心がないというのは、不注意なだけなのです。すでに下地はできているのですから、あと一歩踏みこめば、やきものに興味・関心がグッと深まるはずなのだと思います。\n（江口滉『やきものの世界』による）"
+      }
+    ],
+    "translation": "Sự đa dạng của bộ đồ ăn chính là một trong những nét đặc sắc của đồ gốm sứ Nhật Bản. Và có thể nói tình cảm hay sự gắn bó của người Nhật đối với đồ gốm sứ được thể hiện không chỉ ở bộ đồ ăn mà còn ở sự phong phú về chủng loại.\nMỗi khi dùng bữa, tất nhiên chúng ta ăn món ăn, nhưng một cách vô thức chúng ta cũng đang “ăn” cả chén đĩa bằng mắt. Vì vậy, việc nói là không có hứng thú hay quan tâm thực ra chỉ là do không chú ý mà thôi. Bởi nền tảng đã có sẵn rồi, nên chỉ cần tiến thêm một bước nữa là sự hứng thú và quan tâm đối với đồ gốm sứ chắc chắn sẽ sâu sắc hơn hẳn.\n（Theo “Thế giới đồ gốm sứ” của Eguchi Akira）",
+    "questions": [
+      {
+        "id": "n1-009-1",
+        "prompt": "筆者の考えに合うのはどれか。",
+        "choices": [
+          "食事のたびに食器を眺めることで、陶芸品への愛着が強まる。",
+          "日常で使う食器に注意を向けることで、陶芸品への関心が高まる。",
+          "食器を通して陶芸品に興味を持つことで、芸術全般への関心が高まる。",
+          "家庭にいろいろな食器を取り入れることで、陶芸品への愛着が強まる。"
+        ],
+        "answer": "日常で使う食器に注意を向けることで、陶芸品への関心が高まる。",
+        "explanation": "Tác giả cho rằng việc không quan tâm chỉ là do thiếu chú ý (不注意なだけ) dù hằng ngày chúng ta đã tiếp xúc với chén đĩa qua mỗi bữa ăn; chỉ cần tiến thêm một bước (chú ý đến chén đĩa dùng hằng ngày) là sự quan tâm đến đồ gốm sứ (陶芸品) sẽ tăng lên mạnh mẽ (lựa chọn 2)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-010",
+    "passages": [
+      {
+        "text": "おとなは子どもに「嘘つきは泥棒のはじまり」として正直であることを強要しますが、弱者は苦しい嘘をついてでも自らの尊厳を守ろうとします。\n論理的に正しいことを理性と呼ぶとすれば、理性的にあることができるのは強者だからです。強者はそれゆえに理性的に弱者の過ちを責めようとしますが、弱者の立場からいえば、それは何の意味も持たないことが多いのです。弱者のする謝罪とは、劣勢を一時的に解消する手続きや儀式にすぎないのです。\n（吉田脩二『ヒトとサルのあいだ――精神はいつ生まれたのか』による）"
+      }
+    ],
+    "translation": "Người lớn ép buộc trẻ em phải trung thực với câu “nói dối là khởi đầu của ăn trộm”, nhưng kẻ yếu lại cố bảo vệ lòng tự tôn của bản thân ngay cả khi phải nói những lời dối trá gượng gạo.\nNếu gọi điều đúng đắn về mặt logic là lý tính, thì kẻ có thể hành xử một cách lý tính chính là kẻ mạnh. Chính vì thế, kẻ mạnh thường dùng lý tính để trách mắng lỗi lầm của kẻ yếu, nhưng đứng từ lập trường của kẻ yếu thì điều đó thường chẳng mang lại ý nghĩa gì. Lời xin lỗi mà kẻ yếu đưa ra chỉ đơn thuần là một thủ tục hay nghi thức để tạm thời hóa giải thế yếu mà thôi.\n（Theo “Giữa người và khỉ — Tinh thần đã sinh ra khi nào?” của Yoshida Shuji）",
+    "questions": [
+      {
+        "id": "n1-010-1",
+        "prompt": "筆者は、弱者をどのようにとらえているか。",
+        "choices": [
+          "弱者は正直であることで自らの尊厳を守ろうとする。",
+          "弱者は理性を持って自らの過ちをわびようとする。",
+          "弱者は正論に頼って劣勢を解消しようとする。",
+          "弱者は謝罪することで自らを守ろうとする。"
+        ],
+        "answer": "弱者は謝罪することで自らを守ろうとする。",
+        "explanation": "Bài viết nêu kẻ yếu nói dối để bảo vệ phẩm giá (nên 1 sai), người có lý tính và dùng lý lẽ đúng đắn là kẻ mạnh chứ không phải kẻ yếu (nên 2 và 3 sai). Lời xin lỗi của kẻ yếu là thủ tục để tạm thời thoát khỏi thế bất lợi, tức xin lỗi để tự bảo vệ mình (lựa chọn 4)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-011",
+    "passages": [
+      {
+        "text": "東本タイヤ株式会社\n2011年6月15日\nタイヤ価格改定のお知らせ\n当社は原材料価格の高騰を受け、トラック・バス等の特殊車両用タイヤの値上げを、本年3月（夏用タイヤ）、および4月（冬用タイヤ）実施致しました。\nしかし、原材料のさらなる価格高騰が続き、現在の出荷価格が不可能であると判断し、本年9月1日より、一般車両用タイヤを含むすべてのタイヤの出荷価格を改定することと致しました。何卒ご理解頂きますようお願い申し上げます。\n以上"
+      }
+    ],
+    "translation": "Công ty cổ phần Lốp xe Higashimoto\nNgày 15 tháng 6 năm 2011\nThông báo điều chỉnh giá lốp xe\nDo giá nguyên vật liệu tăng cao, công ty chúng tôi đã tiến hành tăng giá lốp xe chuyên dụng cho xe tải, xe buýt, v.v. vào tháng 3 (lốp mùa hè) và tháng 4 (lốp mùa đông) năm nay.\nTuy nhiên, giá nguyên vật liệu vẫn tiếp tục tăng cao hơn nữa nên chúng tôi nhận định không thể duy trì mức giá xuất xưởng hiện tại, và quyết định sẽ điều chỉnh giá xuất xưởng đối với tất cả các loại lốp xe bao gồm cả lốp xe thông thường kể từ ngày 1 tháng 9 năm nay. Rất mong nhận được sự thấu hiểu của Quý khách.\nHết.",
+    "questions": [
+      {
+        "id": "n1-011-1",
+        "prompt": "タイヤの出荷価格について、この文章は何を知らせているか。",
+        "choices": [
+          "すべてのタイヤの価格改定を3月、4月に続き、9月にも行う。",
+          "夏用タイヤ、冬用タイヤの両方の価格を、さらに2回改定する。",
+          "春に改定しなかった一般車両用のタイヤ価格等も含め、9月に改定を行う。",
+          "特殊車両用のタイヤに続き、9月からそれ以外のタイヤの価格も改定する。"
+        ],
+        "answer": "春に改定しなかった一般車両用のタイヤ価格等も含め、9月に改定を行う。",
+        "explanation": "Vào tháng 3 và tháng 4 công ty chỉ tăng giá lốp xe chuyên dụng (nên lựa chọn 1 sai vì nói tất cả các loại lốp đều tăng ở tháng 3, 4). Từ ngày 1/9 sẽ điều chỉnh giá TẤT CẢ các loại lốp bao gồm cả lốp xe thông thường (nên lựa chọn 4 sai vì nói chỉ điều chỉnh các loại ngoài lốp chuyên dụng). Lựa chọn 3 chính xác nhất: bao gồm cả lốp xe thông thường chưa điều chỉnh hồi mùa xuân, tháng 9 sẽ điều chỉnh."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-012",
+    "passages": [
+      {
+        "text": "思春期を迎えた最近の子どもがストレスに弱いのは、それまでの発達過程で適度にストレスにさらされる経験を十分にへてこなかったことが深く関係している。しかもそれは、彼らが社会化を十分に遂げてこなかったことと等しい。というのも、10代前半までの子どもは、それまでの生活圏を出てより広い社会的文脈のなかでいかにして自己を実現させるかという課題に取り組むなかで、もっとも強くストレスを味わうからにほかならない。\n（正高信男『父親力』による）"
+      }
+    ],
+    "translation": "Việc trẻ em ngày nay khi bước vào tuổi dậy thì dễ bị tổn thương trước áp lực (stress) có liên quan sâu sắc đến việc chúng chưa trải qua đầy đủ kinh nghiệm tiếp xúc với áp lực ở mức độ vừa phải trong quá trình phát triển trước đó. Hơn nữa, điều đó đồng nghĩa với việc chúng chưa hoàn thành đầy đủ quá trình xã hội hóa. Bởi lẽ, trẻ em cho đến đầu tuổi thiếu niên chính là trong quá trình rời khỏi phạm vi sinh hoạt quen thuộc trước đây để giải quyết bài toán làm thế nào khẳng định bản thân trong một bối cảnh xã hội rộng lớn hơn, mà nếm trải áp lực mạnh mẽ nhất.\n（Theo “Sức mạnh người cha” của Masataka Nobuo）",
+    "questions": [
+      {
+        "id": "n1-012-1",
+        "prompt": "筆者は、思春期を迎える前の子どもにとってどんな経験が必要だと考えているか。",
+        "choices": [
+          "家庭の外の社会で多くの社会問題に取り組む経験",
+          "日々の生活の場で自分自身と向き合うような経験",
+          "広い社会の中で自分を鍛えることができるような経験",
+          "日常生活の中で個人の発達段階に応じた役割を担う経験"
+        ],
+        "answer": "広い社会の中で自分を鍛えることができるような経験",
+        "explanation": "Tác giả cho rằng trẻ em trước tuổi dậy thì cần trải nghiệm áp lực vừa phải và quá trình xã hội hóa thông qua việc bước ra khỏi phạm vi sinh hoạt cũ để thử thách, khẳng định bản thân trong bối cảnh xã hội rộng lớn hơn (lựa chọn 3)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-013",
+    "passages": [
+      {
+        "text": "人間は、目の前の物やできごとを、自分の目だけで見ていると感じているように思うかもしれないが、実際には、脳の中では、同時に記憶の中から同じような情報を引っ張り出して、素早く比較、検討しているのだ。\nつまり、勘がいいとか、察しがいいというのは、目で見たこと、聞いたことだけでものごとを判断しているわけではなく、想像力が発達しているということになる。脳の記憶をいかにうまく使いこなしているかという差が表れてくるのだ。\n（米山公啓『「頭がいい」とはどういうことか』による）"
+      }
+    ],
+    "translation": "Con người có thể nghĩ rằng mình đang nhìn sự vật, sự việc trước mắt chỉ bằng đôi mắt của mình, nhưng thực tế bên trong não bộ đồng thời lôi ra những thông tin tương tự từ trong ký ức để so sánh, xem xét một cách nhanh chóng.\nNói cách khác, việc nhạy bén hay tinh ý không phải là phán đoán sự việc chỉ dựa trên những gì mắt thấy tai nghe, mà là do trí tưởng tượng phát triển. Sự khác biệt ở chỗ sử dụng khéo léo ký ức của não bộ đến mức nào được thể hiện ra.\n（Theo “‘Thông minh’ là như thế nào” của Yoneyama Kimihiro）",
+    "questions": [
+      {
+        "id": "n1-013-1",
+        "prompt": "筆者によると、勘や察しがいいとはどういうことか。",
+        "choices": [
+          "目や耳で得られる情報から、経験したことのないものごとを瞬時に判断できる。",
+          "今までの記憶にこだわらずに、目の前のできごとの本質を素早くとらえられる。",
+          "頭の中に蓄積した情報を上手に活用し、目の前のものごとを瞬時に判断できる。",
+          "目や耳から入る情報に集中し、その場のできごとの全体を一瞬で理解できる。"
+        ],
+        "answer": "頭の中に蓄積した情報を上手に活用し、目の前のものごとを瞬時に判断できる。",
+        "explanation": "Tác giả giải thích rằng nhạy bén/tinh ý là biết vận dụng khéo léo ký ức trong não (頭の中に蓄積した情報を上手に活用し) để nhanh chóng so sánh, phán đoán sự việc trước mắt (lựa chọn 3)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-014",
+    "passages": [
+      {
+        "text": "（株）中田清掃社\n総務課 田山 広 様\n毎度、お引立ていただきありがとうございます。\nさて、11月5日にご注文いただきました品を、本日、添付の納品明細書通り発送いたしました。\nなお、「床用洗剤スリーン」につきましては、誠に申し訳ございませんが、在庫不足のため、50箱のみの発送とさせていただきました。未発送分は入荷次第（2週間後の予定）発送いたします。本日発送の商品が到着しましたら、大変お手数をおかけしますが、一緒にお送りした物品受取書に押印のうえ、返信用封筒にてお送りくださるようお願い申し上げます。\n添付書類：納品明細書（写し）1通\n（株）キイト\n営業課長 佐川 明人"
+      }
+    ],
+    "translation": "Công ty cổ phần Vệ sinh Nakata\nKính gửi Ông Tayama Hiroshi - Phòng Tổng vụ\nXin chân thành cảm ơn Quý công ty đã luôn ủng hộ.\nCác mặt hàng Quý công ty đặt vào ngày 5 tháng 11, hôm nay chúng tôi đã gửi đi đúng theo Bảng kê giao hàng đính kèm.\nTuy nhiên, đối với sản phẩm “Nước lau sàn Surin”, chúng tôi thành thật xin lỗi vì không đủ hàng tồn kho nên chỉ có thể gửi trước 50 thùng. Số hàng chưa gửi sẽ được chuyển đi ngay khi nhập kho (dự kiến sau 2 tuần). Khi hàng gửi hôm nay đến nơi, rất phiền Quý công ty đóng dấu lên Giấy xác nhận nhận hàng được gửi kèm và gửi lại cho chúng tôi bằng phong bì trả lời sẵn.\nTài liệu đính kèm: 1 bản sao Bảng kê giao hàng\nCông ty cổ phần Kiito\nTrưởng phòng Kinh doanh Sagawa Akito",
+    "questions": [
+      {
+        "id": "n1-014-1",
+        "prompt": "このメールの用件は何か。",
+        "choices": [
+          "出荷状況のお知らせと受取書返信のお願い",
+          "不足分発送のお知らせと商品確認のお願い",
+          "入荷予定のお知らせと添付書類確認のお願い",
+          "在庫状況のお知らせと納品明細書返信のお願い"
+        ],
+        "answer": "出荷状況のお知らせと受取書返信のお願い",
+        "explanation": "Email thông báo tình trạng xuất hàng hôm nay (trong đó có một mặt hàng thiếu kho nên gửi trước 50 thùng, phần còn lại gửi sau 2 tuần) và nhờ khách hàng đóng dấu gửi lại Giấy xác nhận nhận hàng (物品受取書). Vì vậy lựa chọn 1 là đúng."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-015",
+    "passages": [
+      {
+        "text": "専門家・研究者やマスコミには、ごみ問題や斜面林や里山などの破壊といった身近な環境問題を重視せず、いくつかの代表的な環境問題ばかりを取り扱う傾向が強い。マスコミなどが注目する環境問題に取り組んでいることが専門家の専門性を誇示し、専門家としてのステータスを維持させることにつながっているかのように見える。環境問題が話題性の高いものに特化されることは、日常的な環境問題が大部分の専門家・研究者から無視され、放置されることになる。\n（御代川貴久夫・関啓子『環境教育を学ぶ人のために』による）"
+      }
+    ],
+    "translation": "Các chuyên gia, nhà nghiên cứu và giới truyền thông có xu hướng mạnh mẽ là không coi trọng những vấn đề môi trường gần gũi như rác thải hay sự tàn phá rừng sườn dốc, rừng núi gần làng, mà chỉ tập trung xử lý một số vấn đề môi trường mang tính đại diện. Việc nghiên cứu các vấn đề môi trường được truyền thông chú ý dường như giúp phô trương tính chuyên môn và duy trì vị thế của chuyên gia. Việc vấn đề môi trường chỉ tập trung vào những chủ đề có tính thời sự cao khiến các vấn đề môi trường thường nhật bị phần lớn chuyên gia, nhà nghiên cứu phớt lờ và bỏ mặc.\n（Theo “Dành cho người học giáo dục môi trường” của Miyokawa Kikuo & Seki Hiroko）",
+    "questions": [
+      {
+        "id": "n1-015-1",
+        "prompt": "筆者は、専門家・研究者の環境問題への取り組みをどのようにとらえているか。",
+        "choices": [
+          "専門性を生かして日常的な環境問題の解決を図っている。",
+          "マスコミが注目している問題に特化して研究を進めている。",
+          "社会的に注目されている身近な課題に積極的に取り組んでいる。",
+          "マスコミと連携してあまり注目されない問題を取り上げている。"
+        ],
+        "answer": "マスコミが注目している問題に特化して研究を進めている。",
+        "explanation": "Tác giả nhận xét các chuyên gia và nhà nghiên cứu bỏ qua vấn đề môi trường gần gũi thường nhật mà tập trung vào những vấn đề nổi bật được truyền thông chú ý để giữ vị thế chuyên môn (lựa chọn 2)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-016",
+    "passages": [
+      {
+        "text": "人は一人では生きられない。よほどの仙人のような人でなければ、人は世の中と無関係には生きられない。しかも、その世の中というものは固定されたものではなく、ものすごい速さで形を変えていて、それにいちいち適応していくのには、体力も技術も精神力も要る。そんな化け物のような世の中から自分を守るために、一人きりで孤高の城に籠城すれば、やがて孤独に自滅する。\nその矛盾をどうしていったらいいのだろう。\n（山本文緒『結婚願望』による）"
+      }
+    ],
+    "translation": "Con người không thể sống một mình. Trừ khi là người giống như tiên nhân, con người không thể sống tách rời khỏi thế gian. Hơn nữa, thế gian đó không phải là thứ cố định mà đang thay đổi hình dạng với tốc độ kinh khủng, và để thích nghi với từng thay đổi ấy đòi hỏi cả thể lực, kỹ năng lẫn tinh thần lực. Nếu tự nhốt mình trong tòa thành cô độc một mình để bảo vệ bản thân khỏi cái thế gian như quái vật ấy, chẳng mấy chốc sẽ tự hủy diệt trong cô đơn.\nNên làm thế nào với sự mâu thuẫn đó đây.\n（Theo “Nguyện vọng kết hôn” của Yamamoto Fumio）",
+    "questions": [
+      {
+        "id": "n1-016-1",
+        "prompt": "この文章で筆者が述べていることは何か。",
+        "choices": [
+          "世の中から自分を守るには一人で生きる精神力が必要だ。",
+          "世の中の矛盾に耐えるための精神力を維持するのは大変だ。",
+          "社会にうまく適応できたとしても、人間には孤独も必要だ。",
+          "人は孤独に生きられないが、世の中に合わせるのも大変だ。"
+        ],
+        "answer": "人は孤独に生きられないが、世の中に合わせるのも大変だ。",
+        "explanation": "Tác giả nêu lên sự mâu thuẫn: con người không thể sống một mình (sẽ tự diệt trong cô độc), nhưng thế giới lại biến đổi quá nhanh nên việc thích nghi với nó cũng đòi hỏi rất nhiều thể lực, kỹ năng và tinh thần (lựa chọn 4)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-017",
+    "passages": [
+      {
+        "text": "大人になっても、味覚は変わり続ける。二十代の血気盛んな頃、すき焼き鍋などを囲むと、肉ばかり食べている私を見て、「私たちはもう沢山。年をとると、キノコや野菜が一番おいしい」などと半ば私を、半ば自分自身を諭すかのように言う年長者がいた。なるほど、私も、最近では肉の味のしみた野菜やキノコがおいしい。一方で、肉も相変わらず食べる。年長者だって、肉を食べなくなるわけではない。\n（茂木健一郎『食のクオリア』による）"
+      }
+    ],
+    "translation": "Ngay cả khi đã trưởng thành, vị giác vẫn tiếp tục thay đổi. Vào những năm đôi mươi đầy nhiệt huyết, khi quây quần bên nồi lẩu sukiyaki, nhìn tôi chỉ toàn ăn thịt, có những người lớn tuổi nói như nửa khuyên bảo tôi, nửa tự nhủ với chính mình rằng: “Chúng tôi ăn đủ rồi. Có tuổi rồi thì nấm và rau là ngon nhất”. Quả thực, gần đây tôi cũng thấy rau và nấm thấm vị thịt rất ngon. Mặt khác, tôi vẫn ăn thịt như thường. Ngay cả người lớn tuổi cũng đâu phải là không ăn thịt nữa.\n（Theo “Qualia của ẩm thực” của Mogi Kenichiro）",
+    "questions": [
+      {
+        "id": "n1-017-1",
+        "prompt": "食べることに関して筆者はどのように感じているか。",
+        "choices": [
+          "若い頃肉が好きでよく食べた人も、年をとると食べ物の好みが変わる。",
+          "人は年齢を重ねるにつれて、野菜も肉も食べる量が少なくなってくる。",
+          "二十代の頃は肉よりも味のしみたキノコや野菜を好んで食べる人が多い。",
+          "年長者は肉と野菜を片寄りなく半分ずつ食べたほうがいいと思っている。"
+        ],
+        "answer": "若い頃肉が好きでよく食べた人も、年をとると食べ物の好みが変わる。",
+        "explanation": "Câu mở đầu khẳng định vị giác tiếp tục thay đổi ngay cả khi trưởng thành (大人になっても、味覚は変わり続ける). Chính tác giả hồi 20 tuổi chỉ toàn ăn thịt, nhưng gần đây cũng thấy rau và nấm thấm vị thịt rất ngon. Điều này khớp với lựa chọn 1."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-018",
+    "passages": [
+      {
+        "text": "相手を思いやる気持ち、これも、「あいさつ」の心にちがいありません。\n先年、アフリカへ行ったとき、タンザニアで聞いたことですが、現地の人たちが道で知人とあいさつを交わすとき、おたがいに家族の安否をたずねますが、たとえ自分の家族に病人がいても、それを口に出さないのが暗黙のルールになっているのだそうです。相手の気持ちに負担をかけまいとする心からです。\n（川崎洋『ことばの力』による）"
+      }
+    ],
+    "translation": "Tấm lòng quan tâm đến đối phương, đây chắc chắn cũng là tinh thần của “lời chào hỏi”.\nNăm trước khi đến châu Phi, tôi có nghe được ở Tanzania rằng khi người dân địa phương chào hỏi người quen trên đường, họ thường hỏi thăm tình hình bình an của gia đình nhau, nhưng nghe nói có một quy tắc ngầm là dù trong gia đình mình có người bị bệnh cũng không nói ra. Đó là xuất phát từ tấm lòng không muốn gây gánh nặng tâm lý cho đối phương.\n（Theo “Sức mạnh của ngôn từ” của Kawasaki Hiroshi）",
+    "questions": [
+      {
+        "id": "n1-018-1",
+        "prompt": "暗黙のルールになっているのはどんなことか。",
+        "choices": [
+          "安否をたずねる際には、ことばを口に出さないこと",
+          "あいさつを交わすときは、まず安否をたずねること",
+          "あいさつのとき、家族の病気のことは言わないこと",
+          "病気の人がいる家族とはあいさつを交わさないこと"
+        ],
+        "answer": "あいさつのとき、家族の病気のことは言わないこと",
+        "explanation": "Đoạn văn viết rõ: khi chào hỏi hỏi thăm gia đình nhau, dù gia đình mình có người bệnh cũng không nói ra miệng (たとえ自分の家族に病人がいても、それを口に出さないのが暗黙のルール). Vì vậy lựa chọn 3 là chính xác."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-019",
+    "passages": [
+      {
+        "text": "毎年、花の種を蒔いたり、球根を植えたりする季節が近づくと、種苗を扱う農園から、色刷りのカタログが送られてくる。私には植物を実際に取り寄せて植える土地などはないから、それを眺めて空想庭園を楽しむのである。しかし、それらの誇らしげに咲いている花の見合い写真を次々に見ていくと、連中が一様にある傾向を有していることに嫌でも気がつく。つまり、すべての花を「品種改良」によって、より大輪にし、そして何でもかでも八重咲に造りかえてしまおうという、人間の趣味と努力と一種の意地がそこに反映しているのである。\n（奥本大三郎『虫の宇宙誌』による）"
+      }
+    ],
+    "translation": "Hằng năm, cứ đến gần mùa gieo hạt hoa hay trồng củ giống, các nông trại kinh doanh hạt giống lại gửi đến những cuốn catalog in màu. Vì không có đất để thực sự đặt mua cây về trồng nên tôi ngắm nhìn chúng và tận hưởng khu vườn tưởng tượng. Tuy nhiên, khi lần lượt xem những bức ảnh khoe sắc rực rỡ của các loài hoa ấy, tôi bất giác nhận ra chúng đồng loạt mang một xu hướng. Nghĩa là, sở thích, nỗ lực và một thứ cố chấp của con người nhằm biến mọi loài hoa thành bông to hơn và cánh kép qua “cải tạo giống” được phản ánh ở đó.\n（Theo “Vũ trụ chí của côn trùng” của Okumoto Daizaburo）",
+    "questions": [
+      {
+        "id": "n1-019-1",
+        "prompt": "そこは何を指しているか。",
+        "choices": [
+          "品種改良されていない花",
+          "カタログに掲載されている花",
+          "筆者が取り寄せたいと思った花",
+          "筆者が空想している庭園の花"
+        ],
+        "answer": "カタログに掲載されている花",
+        "explanation": "Từ そこ thay thế cho 連中 (những loài hoa đang nở rộ trong các bức ảnh trên cuốn catalog in màu mà nông trại gửi đến). Do đó đáp án đúng là lựa chọn 2."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-020",
+    "passages": [
+      {
+        "text": "生き物は危機と遭遇しそれを乗り切ることで進化してきた。人間社会も同じである。環境変化による危機を受け、私たちの祖先は集団生活を始め、都市を築き文明を育ててきました。協調性が社会の基本にあり、皆が協調し、生存が脅かされるのを防いできた。しかし、すでに生存が脅かされなくなると、既定のものと、自分さえよければ、と自己利益の最大化に走ります。結果、滅亡です。\n（2003年11月8日付日本経済新聞朝刊による）"
+      }
+    ],
+    "translation": "Sinh vật tiến hóa bằng cách đối mặt với khủng hoảng và vượt qua nó. Xã hội loài người cũng vậy. Khi đối diện khủng hoảng do biến đổi môi trường, tổ tiên chúng ta đã bắt đầu sống theo bầy đàn, xây dựng đô thị và nuôi dưỡng nền văn minh. Tính hợp tác nằm ở nền tảng của xã hội, mọi người cùng phối hợp để ngăn chặn việc sự sinh tồn bị đe dọa. Tuy nhiên, một khi sự sinh tồn không còn bị đe dọa nữa, con người coi đó là điều hiển nhiên, chỉ cần bản thân mình tốt là được, và chạy theo việc tối đa hóa lợi ích cá nhân. Kết quả là diệt vong.\n（Theo báo Nihon Keizai Shimbun số sáng ngày 8 tháng 11 năm 2003）",
+    "questions": [
+      {
+        "id": "n1-020-1",
+        "prompt": "人間について、この文章からわかることは何か。",
+        "choices": [
+          "環境の変化に関係なく、協調性より自己利益を追求する。",
+          "生命の危機がなくなると、他者との協調性が薄れる。",
+          "文明が発展するにつれて、協調性が生まれる。",
+          "協調性を育てるために、集団生活をする。"
+        ],
+        "answer": "生命の危機がなくなると、他者との協調性が薄れる。",
+        "explanation": "Bài viết nêu khi gặp khủng hoảng sinh tồn thì con người hợp tác với nhau để vượt qua, nhưng khi sự sinh tồn không còn bị đe dọa nữa (生命の危機がなくなると) thì chỉ nghĩ đến bản thân và chạy theo lợi ích cá nhân (tính hợp tác với người khác phai nhạt đi). Do đó lựa chọn 2 là đúng."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-021",
+    "passages": [
+      {
+        "text": "ファッションなど、流行は模倣を前提にしている。真似られなければ、ファッションなど成立しない。ミニスカートをデザインしたとしても、特定のデザイナーのものだけが売れるのでは、流行にはならない。多くの者が模倣してはじめて流行は成立するため、ファッションなどには、模倣を誘発させようとする意図が最初から織り込みずみだ。\n（浜野保樹『模倣される日本——映画、アニメから料理、ファッションまで』による）"
+      }
+    ],
+    "translation": "Thời trang hay các xu hướng thịnh hành nói chung đều lấy sự bắt chước làm tiền đề. Nếu không được bắt chước thì thời trang sẽ không thể hình thành. Dù có thiết kế ra váy ngắn (miniskirt), nhưng nếu chỉ sản phẩm của một nhà thiết kế cụ thể bán chạy thì cũng không trở thành xu hướng. Bởi vì xu hướng chỉ được hình thành khi có nhiều người bắt chước, nên trong thời trang vốn dĩ đã lồng ghép sẵn ý đồ khơi gợi sự bắt chước ngay từ đầu.\n（Theo “Nhật Bản được bắt chước — Từ phim ảnh, anime đến ẩm thực, thời trang” của Hamano Yasuki）",
+    "questions": [
+      {
+        "id": "n1-021-1",
+        "prompt": "流行について、筆者はどのように考えているか。",
+        "choices": [
+          "多くの者に購買意欲を誘発させるものである。",
+          "多くの者に真似られることなしには始まらない。",
+          "特定のデザイナーによる誘発が欠かせない。",
+          "特定のデザイナーのものが真似られなければならない。"
+        ],
+        "answer": "多くの者に真似られることなしには始まらない。",
+        "explanation": "Tác giả khẳng định xu hướng lấy sự bắt chước làm tiền đề và chỉ hình thành khi có nhiều người bắt chước (多くの者が模倣してはじめて流行は成立する), tức không thể bắt đầu nếu không được nhiều người bắt chước (lựa chọn 2)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-022",
+    "passages": [
+      {
+        "text": "営業部社員 各位\n2012年6月27日\n総務部長\n業務用携帯電話の貸与について\nこのたび、業務用携帯電話を貸与することにいたしましたので、貸与申請書を7月10日までに総務部にご提出ください。業務用携帯電話は、7月17日以降順次配付いたします。\nまた私物の携帯電話の業務使用は、8月1日以降禁止いたします。7月31日までの通話料金の請求書類は、8月31日必着で総務部にご提出ください。"
+      }
+    ],
+    "translation": "Kính gửi Toàn thể nhân viên Phòng Kinh doanh\nNgày 27 tháng 6 năm 2012\nTrưởng phòng Tổng vụ\nVề việc cho mượn điện thoại di động phục vụ công việc\nNhân dịp này, chúng tôi quyết định cấp phát cho mượn điện thoại di động phục vụ công việc, vì vậy vui lòng nộp đơn xin mượn cho Phòng Tổng vụ trước ngày 10 tháng 7. Điện thoại công vụ sẽ được phát lần lượt từ ngày 17 tháng 7 trở đi.\nNgoài ra, việc sử dụng điện thoại cá nhân cho công việc sẽ bị cấm từ ngày 1 tháng 8 trở đi. Các chứng từ yêu cầu thanh toán cước cuộc gọi đến hết ngày 31 tháng 7, vui lòng nộp cho Phòng Tổng vụ chậm nhất phải đến nơi vào ngày 31 tháng 8.",
+    "questions": [
+      {
+        "id": "n1-022-1",
+        "prompt": "業務のために携帯電話を使用している人はどうしなければならないか。",
+        "choices": [
+          "貸与申請書を7月10日までに、7月31日までの通話料金請求書類を8月1日までに総務部に提出する。",
+          "貸与申請書を7月10日までに、7月31日までの通話料金請求書類を8月31日までに総務部に提出する。",
+          "貸与申請書を7月17日までに、7月31日までの通話料金請求書類を8月1日までに総務部に提出する。",
+          "貸与申請書と7月31日までの通話料金請求書類を、8月31日までに総務部に提出する。"
+        ],
+        "answer": "貸与申請書を7月10日までに、7月31日までの通話料金請求書類を8月31日までに総務部に提出する。",
+        "explanation": "Thông báo quy định rõ hai mốc thời gian nộp giấy tờ cho Phòng Tổng vụ: đơn xin mượn điện thoại (貸与申請書) nộp trước ngày 10/7, còn chứng từ thanh toán cước cuộc gọi đến hết 31/7 nộp trước ngày 31/8 (lựa chọn 2)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-023",
+    "passages": [
+      {
+        "text": "情報化、グローバル化と言われ、視野を広げるべき時代に、実は極めて限られた世界、社会でしか情報や価値観を得られていない人が増えているように思えます。インターネットは世界中どこにでもつながりますが、自分で意識しないと、限られた価値観の情報だけが集まり、さらに深く入り込む。世界観を広げるインターネットが、逆に世界観や価値観を狭めてしまう、視野狭窄に陥らせる道具となってしまうのです。\n（伊藤真『会社コンプライアンス―内部統制の条件』による）"
+      }
+    ],
+    "translation": "Trong thời đại được gọi là thời đại thông tin hóa, toàn cầu hóa và cần phải mở rộng tầm nhìn, thực tế dường như ngày càng có nhiều người chỉ tiếp nhận thông tin và giá trị quan trong một thế giới, xã hội vô cùng hạn hẹp. Internet có thể kết nối tới bất cứ đâu trên thế giới, nhưng nếu không tự ý thức thì chỉ những thông tin thuộc hệ giá trị hạn hẹp mới tập hợp lại và càng lún sâu hơn. Internet vốn mở rộng thế giới quan lại trở thành công cụ làm thu hẹp thế giới quan và giá trị quan, đẩy con người rơi vào tình trạng hẹp tầm nhìn.\n（Theo “Tuân thủ doanh nghiệp — Điều kiện của kiểm soát nội bộ” của Ito Makoto）",
+    "questions": [
+      {
+        "id": "n1-023-1",
+        "prompt": "この文章で、筆者はインターネットをどのようにとらえているか。",
+        "choices": [
+          "広い視野を失わずに使用すれば、より深い情報を得ることができる。",
+          "限られた情報や、個人の興味のあるものを得るには便利な道具である。",
+          "便利なものだが、使い方に気をつけないと限られた世界で生きることになる。",
+          "意識して使用しなければ、自分の価値観に合った情報が得られないことになる。"
+        ],
+        "answer": "便利なものだが、使い方に気をつけないと限られた世界で生きることになる。",
+        "explanation": "Internet kết nối được khắp thế giới nhưng nếu không có ý thức khi sử dụng thì sẽ chỉ thu thập thông tin theo giá trị quan hạn hẹp và tự thu hẹp tầm nhìn của mình (lựa chọn 3)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1-024",
+    "passages": [
+      {
+        "text": "この社会にはどこかに中心があって、自分はその中心から遠く離れたところに押しやられていると感じている人は多い。しかし、私は私自身の「生きる意味」を創造し、私の生きる世界に意味を与える存在なのであり、世界の中心は私自身にあるのだ。しかし、それは「自己チュー」の世界ではない。なぜなら、私自身が意味を生み出す中心であることを認めるとき、私たちの周りには私だけでなくたくさんの中心があることが分かってくるからだ。"
+      }
+    ],
+    "translation": "Nhiều người cảm thấy xã hội này có một trung tâm ở đâu đó và bản thân mình đang bị đẩy ra xa khỏi trung tâm ấy. Tuy nhiên, tôi là thực thể sáng tạo ra “ý nghĩa sống” của chính mình và ban cho thế giới tôi sống một ý nghĩa, nên trung tâm của thế giới nằm ở chính bản thân tôi. Dù vậy, đó không phải là thế giới “ích kỷ chỉ biết mình”. Bởi vì khi thừa nhận bản thân mình là trung tâm tạo ra ý nghĩa, ta sẽ nhận ra xung quanh chúng ta không chỉ có mình tôi mà còn có rất nhiều trung tâm khác nữa.",
+    "questions": [
+      {
+        "id": "n1-024-1",
+        "prompt": "筆者の考えを最もよく表しているのはどれか。",
+        "choices": [
+          "誰もが社会の中心から遠く離れた存在だ。",
+          "誰もが他人の存在を認めることが大切だ。",
+          "一人一人が生きる意味を持っている大切な存在だ。",
+          "一人一人が自分の生きる世界を見つけることが大切だ。"
+        ],
+        "answer": "一人一人が生きる意味を持っている大切な存在だ。",
+        "explanation": "Tác giả khẳng định bản thân mỗi người đều sáng tạo ra ý nghĩa sống và là trung tâm của thế giới mình sống, đồng thời xung quanh cũng có rất nhiều trung tâm như vậy — tức mỗi người đều là một tồn tại quan trọng mang ý nghĩa sống riêng (lựa chọn 3)."
+      }
+    ],
+    "level": "N1"
+  }
+]
