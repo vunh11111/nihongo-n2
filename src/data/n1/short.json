@@ -575,5 +575,773 @@
       }
     ],
     "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m8_46",
+    "passages": [
+      {
+        "text": "現代、恋愛は、通常は部分でしか他者とかかわり合いをもたない個人にとって、例外的に全人格と全人格とのぶつかりあいを経験する、特別な関係なのであろうか。それとも、「全人格的」というのは幻想で、恋愛もまた互いに自己のある一面を見せあう、部分的関係の一例か。これはもちろん、そのどちらなのか、という問題ではなく、個々の恋愛はこの振幅のどこかにあるということになるだろう。だが、趨勢（注）としては後者の方へと振れてきているのではないだろうか。\n（草柳千早「AERA Mook」1999年7月10日号による）\n（注）趨勢：傾向"
+      }
+    ],
+    "translation": "Trong thời đại ngày nay, đối với những cá nhân vốn dĩ thường chỉ giao tiếp với người khác ở một phần con người mình, liệu tình yêu có phải là một mối quan hệ đặc biệt mang lại trải nghiệm va chạm giữa toàn bộ nhân cách với toàn bộ nhân cách hay không? Hay là cái gọi là 'toàn bộ nhân cách' chỉ là ảo tưởng, và tình yêu rốt cuộc cũng chỉ là một ví dụ của mối quan hệ bộ phận nơi hai bên chỉ cho nhau thấy một khía cạnh nào đó của bản thân? Đương nhiên đây không phải là vấn đề chọn một trong hai, mà mỗi mối tình sẽ nằm ở đâu đó trong biên độ dao động này. Tuy nhiên, xét về xu hướng thì chẳng phải nó đang nghiêng dần về phía vế sau hay sao?",
+    "questions": [
+      {
+        "id": "n1_2013_07_m8_46-1",
+        "prompt": "筆者は、現代の恋愛はどうなってきていると考えているか。",
+        "choices": [
+          "全人格でぶつかりあう関係が一般的になってきた。",
+          "全人格でぶつかりあう関係は現実には存在しなくなった。",
+          "自己の一部しか見せあわない関係は敬遠されてきている。",
+          "お互いに自己の一部しか見せあわないようになってきている。"
+        ],
+        "answer": "お互いに自己の一部しか見せあわないようになってきている。",
+        "explanation": "Tác giả nhận định xu hướng hiện nay đang nghiêng về 'vế sau' (後者), tức là '互いに自己のある一面を見せあう、部分的関係' (mối quan hệ bộ phận nơi hai bên chỉ cho nhau thấy một khía cạnh của bản thân) -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m8_47",
+    "passages": [
+      {
+        "text": "これから起こる社会の変化を読みとるのは難しい。しかし、その変化を見極めて将来に対する指針をもたなければ、激しく変化する社会のなかで自分を見失ってしまう。歴史学は、この時代の変化を長い時間のなかにおいて見据え、社会の進む方向を教えてくれる学問である。けっして、過ぎ去った過去を記憶したり、なぞったりする学問ではない。ゆるやかに流れる時代にあっても激動する時代にあっても、歴史学は私たちの行く手（注1）を照らす一条（注2）の光なのだと思う。\n（高山博『歴史学 未来へのまなざし―中世シチリアからグローバル・ヒストリーへ』による）\n（注1）行く手：行く先\n（注2）一条：一筋"
+      }
+    ],
+    "translation": "Việc nắm bắt những biến đổi xã hội sắp xảy ra là điều rất khó. Tuy nhiên, nếu không nhìn thấu sự biến đổi đó để có kim chỉ nam cho tương lai, ta sẽ đánh mất chính mình trong một xã hội biến động dữ dội. Sử học là ngành học đặt sự biến đổi của thời đại này vào trong dòng chảy thời gian dài để nhìn nhận và chỉ cho ta biết phương hướng phát triển của xã hội. Tuyệt đối không phải là môn học chỉ để ghi nhớ hay lần theo dấu vết quá khứ đã qua. Dù ở thời đại trôi chảy êm đềm hay thời đại biến động dữ dội, tôi nghĩ sử học vẫn là một tia sáng soi rọi con đường phía trước của chúng ta.",
+    "questions": [
+      {
+        "id": "n1_2013_07_m8_47-1",
+        "prompt": "歴史学について、筆者はどのように考えているか。",
+        "choices": [
+          "社会の流れを読みとり、将来のために記録しておくものである。",
+          "現代社会や人々の活動の変化を、過去の時代と比較するものである。",
+          "社会の変化を時間の流れのなかに位置づけて、進む道を示すものである。",
+          "社会の変化や流れを振り返り、これまでの出来事を検証するものである。"
+        ],
+        "answer": "社会の変化を時間の流れのなかに位置づけて、進む道を示すものである。",
+        "explanation": "Bài viết nêu rõ: '歴史学は、この時代の変化を長い時間のなかにおいて見据え、社会の進む方向を教えてくれる学問である' (Sử học là ngành học nhìn nhận biến đổi thời đại trong dòng thời gian dài và chỉ ra hướng đi của xã hội) -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m8_48",
+    "passages": [
+      {
+        "text": "昔も今も、才覚というのは一定の軌道から飛び出してゆく能力のことで、みんなにそんな例外的な能力が備わっていたら、そもそも大地にはりつく農業も、分業で成り立つ産業社会もあり得ない。いつの世も、才覚のある者が新しいビジネスを起こしてゆくのは事実だが、それをビジネスとして成立させるのは社員の労働と献身であるし、それがなければ起業者の才覚が活きることもない。\n（高村薫『裏人生――平成雑記帳2007―2009』による）"
+      }
+    ],
+    "translation": "Xưa cũng như nay, tài năng (saikaku) là năng lực bứt phá ra khỏi quỹ đạo cố định; nếu ai cũng sở hữu năng lực ngoại lệ như thế thì vốn dĩ nền nông nghiệp gắn liền với đất đai hay xã hội công nghiệp vận hành bằng phân công lao động đã không thể tồn tại. Thời nào cũng vậy, đúng là những người có tài năng sẽ khởi xướng nên các mô hình kinh doanh mới, nhưng thứ biến nó thành một doanh nghiệp thực thụ chính là sự lao động và cống hiến của nhân viên, và nếu không có điều đó thì tài năng của người khởi nghiệp cũng chẳng thể phát huy được.",
+    "questions": [
+      {
+        "id": "n1_2013_07_m8_48-1",
+        "prompt": "才覚のある人について、この文章ではどのように述べられているか。",
+        "choices": [
+          "優秀な能力を使って、社員を率いてゆく責任がある。",
+          "人並み外れた能力をビジネスに活かすことが必要である。",
+          "誰の助けを借りることもなく、企業を成功に導くことができる。",
+          "他者の支えによって初めて能力をビジネスに活用することができる。"
+        ],
+        "answer": "他者の支えによって初めて能力をビジネスに活用することができる。",
+        "explanation": "Câu cuối khẳng định việc biến ý tưởng thành kinh doanh thực thụ là nhờ '社員の労働と献身' (lao động và cống hiến của nhân viên), không có sự hỗ trợ đó thì tài năng của người khởi nghiệp không thể phát huy -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m8_49",
+    "passages": [
+      {
+        "text": "今の世には明るいものは余りに少なく、暗いものは余りに多く見えるが、両者は別個のばらばらではない。絶望と見える対象を嫌ったり恐れたりして目をつぶって、そこを去れば、もう希望とは決して会えない。絶望すべき対象にはしっかと（注1）絶望し、それを克服するために努力し続ければ、それが希望に転化（注2）してゆくのだ。そうだ、希望は絶望の真ん中の、そのどん底に実在しているのだ。\n（むのたけじ『希望は絶望のど真ん中に』による）\n（注1）しっかと：しっかり\n（注2）転化：変化"
+      }
+    ],
+    "translation": "Trong thế giới ngày nay, những điều tươi sáng dường như quá ít ỏi còn những điều tăm tối lại quá nhiều, nhưng cả hai không phải là những thứ tách biệt rời rạc nhau. Nếu ta ghét bỏ hay sợ hãi đối tượng trông có vẻ tuyệt vọng rồi nhắm mắt bỏ đi khỏi đó, ta sẽ không bao giờ gặp được hy vọng nữa. Với những gì đáng tuyệt vọng, hãy đối diện tuyệt vọng một cách trọn vẹn, và nếu tiếp tục nỗ lực để vượt qua nó, điều đó sẽ chuyển hóa thành hy vọng. Đúng vậy, hy vọng tồn tại ngay giữa lòng tuyệt vọng, ở tận đáy sâu của nó.",
+    "questions": [
+      {
+        "id": "n1_2013_07_m8_49-1",
+        "prompt": "この文章で筆者が言いたいことは何か。",
+        "choices": [
+          "絶望を希望に変える方法を模索しなければならない。",
+          "絶望していては希望にたどり着くことはできない。",
+          "絶望に立ち向かってゆけばその先に希望がある。",
+          "絶望から目をそらすと希望が見えてくる。"
+        ],
+        "answer": "絶望に立ち向かってゆけばその先に希望がある。",
+        "explanation": "Tác giả nhấn mạnh không được nhắm mắt trốn tránh tuyệt vọng, mà phải đối mặt với nó và nỗ lực vượt qua thì sẽ chuyển hóa thành hy vọng -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m8_46",
+    "passages": [
+      {
+        "text": "何かを学ぶということは、もちろん問題に答える知識や技術を身につけるという意味もあるけれど、それは実は学ぶことの本質ではない。ぼくらは本や学校で、これまでひとが見出してきたさまざまな秩序、筋道を学ぶ。だけどそうやってさまざまな「型」を学ぶことによって今まで見えていなかった、あるいはぼんやりとしか見えていなかった「型やぶり」なものが見えてくるようになる。つまりは、学べば、学ぶほど、見えてくる問題は増えるというわけだ。\n（野矢茂樹『はじめて考えるときのように―「わかる」ための哲学的道案内』による）"
+      }
+    ],
+    "translation": "Việc học một điều gì đó dĩ nhiên cũng có ý nghĩa là trau dồi kiến thức và kỹ năng để giải quyết vấn đề, nhưng thực ra đó không phải là bản chất của việc học. Chúng ta học ở sách vở và trường lớp nhiều trật tự, quy luật mà người đi trước đã tìm ra. Thế nhưng chính nhờ học những 'khuôn mẫu' đa dạng như vậy, ta mới bắt đầu nhìn thấy những điều 'phá vỡ khuôn mẫu' mà trước nay chưa từng thấy hoặc chỉ thấy mờ nhạt. Nói cách khác, càng học nhiều thì những vấn đề nhìn thấy được lại càng tăng lên.",
+    "questions": [
+      {
+        "id": "n1_2013_12_m8_46-1",
+        "prompt": "筆者は、学ぶことの本質とは、どのようなことだと考えているか。",
+        "choices": [
+          "「型」を学ぶことで、気づいていなかった問題を認識できるようになること。",
+          "知識や技術を身につけて、さまざまな秩序や筋道が見えるようになること。",
+          "既存の「型」に固執せず、常に「型やぶり」なことに挑むこと。",
+          "他人が見出したことを学ぶのではなく、自分自身で考えること。"
+        ],
+        "answer": "「型」を学ぶことで、気づいていなかった問題を認識できるようになること。",
+        "explanation": "Đoạn văn nêu rõ việc học kiến thức/kỹ năng không phải bản chất, mà thông qua học các 'khuôn mẫu' (型), ta nhìn thấy được những điều trước đây chưa thấy và nhận ra nhiều vấn đề hơn -> lựa chọn 1."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m8_47",
+    "passages": [
+      {
+        "text": "以下は、ある旅館に届いたメールである。\n横西旅館\nご担当者様\n11月30日に、貴旅館のホームページから宿泊の予約をした者です。\n予約ページによりますと、宿泊の可否についてはメールでご連絡いただけるとのことですが、いまだメールをいただいておりません。\n出発の日時が迫っておりますので、早急にご確認いただけますでしょうか。\n予約番号は、131130172で、予約した内容は、以下のとおりです。\n宿泊希望日：2013年12月21－23日（2泊）\n人数：3名（大人2名、子供1名）\n部屋：1室（禁煙ルーム）\nなお、予約時には夕食の時間は19時にお願いしていましたが、18時に変更してください。よろしくお願いいたします。\n上田真由美"
+      }
+    ],
+    "translation": "Dưới đây là email gửi đến một lữ quán.\nLữ quán Yokonishi\nKính gửi Người phụ trách\nTôi là người đã đặt phòng nghỉ qua trang chủ của quý lữ quán vào ngày 30 tháng 11.\nTheo trang đặt phòng thì quý lữ quán sẽ liên lạc qua email về việc có nhận đặt phòng được hay không, nhưng đến nay tôi vẫn chưa nhận được email.\nVì ngày giờ khởi hành đã cận kề, xin quý vị vui lòng kiểm tra gấp giúp tôi được không ạ?\nMã đặt phòng là 131130172, nội dung đã đặt như sau.\nNgày muốn lưu trú: 21-23 tháng 12 năm 2013 (2 đêm)\nSố người: 3 người (2 người lớn, 1 trẻ em)\nPhòng: 1 phòng (phòng không hút thuốc)\nNgoài ra, khi đặt phòng tôi có xin ăn tối lúc 19 giờ, nhưng xin hãy đổi sang 18 giờ giúp tôi. Xin chân thành cảm ơn.\nUeda Mayumi",
+    "questions": [
+      {
+        "id": "n1_2013_12_m8_47-1",
+        "prompt": "このメールがもっとも伝えたいことは何か。",
+        "choices": [
+          "予約は成立しているか知らせてほしい。",
+          "予約内容に間違いがないか、確認してほしい。",
+          "予約ページに不具合がないか、調べてほしい。",
+          "予約時に希望した夕食時間を遅らせてほしい。"
+        ],
+        "answer": "予約は成立しているか知らせてほしい。",
+        "explanation": "Người gửi cho biết vẫn chưa nhận được email thông báo '宿泊の可否' (có đặt được phòng hay không) trong khi ngày đi đã cận kề nên yêu cầu kiểm tra gấp -> lựa chọn 1."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m8_48",
+    "passages": [
+      {
+        "text": "医者、ナース（注）と患者との間の意味のズレやスレ違いは、患者の身体的症状に対する専門的な医学的認識と、患者自身の意味づけとの間に生まれている。医療関係者の課題の一つは、患者自身の身勝手な解釈とそれに基づいた治療行動を再考させて、医学的に求められる治療活動だけに目を向けさせることであろう。つまり、患者の内面にある認識構造の再構成というむずかしい問題にぶつかるのである。\n（梶田正巳『勉強力をつける―認識心理学からの発想』による）\n（注）ナース：看護師"
+      }
+    ],
+    "translation": "Sự lệch pha và hiểu nhầm về ý nghĩa giữa bác sĩ, y tá với bệnh nhân nảy sinh giữa nhận thức y học chuyên môn đối với triệu chứng cơ thể của bệnh nhân và cách tự lý giải của chính bệnh nhân. Một trong những nhiệm vụ của nhân viên y tế có lẽ là khiến bệnh nhân suy nghĩ lại về cách diễn giải chủ quan của bản thân cùng hành vi điều trị dựa trên đó, để hướng sự chú ý của họ chỉ vào hoạt động điều trị được yêu cầu về mặt y học. Nói cách khác, họ vấp phải bài toán khó là tái cấu trúc hệ thống nhận thức bên trong của bệnh nhân.",
+    "questions": [
+      {
+        "id": "n1_2013_12_m8_48-1",
+        "prompt": "筆者によると、医療関係者に求められていることは、何か。",
+        "choices": [
+          "患者の希望を聞いて治療方法を再考すること",
+          "患者が納得できる医学的な見解を示すこと",
+          "患者の目を最新の治療方法に向けさせること",
+          "患者を医学的な認識に導くこと"
+        ],
+        "answer": "患者を医学的な認識に導くこと",
+        "explanation": "Nhiệm vụ của nhân viên y tế được nêu là khiến bệnh nhân xem xét lại cách hiểu chủ quan của mình và hướng họ tới hoạt động điều trị chuẩn y học ('医学的に求められる治療活動だけに目を向けさせる') -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m8_49",
+    "passages": [
+      {
+        "text": "日記とは限りなく私的な記録であり、読者が存在しないどころか、他人には読まれたくない秘密の表現であるともいえる。\nただ一人だけ奇妙な読者が存在する。いつでも自由に日記を読むことのできる日記の筆者である。その読者は筆者とは異なる場に立って様々な配慮を動かす。万が一、日記が盗み読まれたり（注）、死後に他人の目に曝されるような事態が発生した場合、こんなことが書かれているのはまずいのではあるまいか、等々と。しかし、これは限りなく私的な記録である筈の日記にとっては矛盾である。\n（注）盗み読む：こっそり読む"
+      }
+    ],
+    "translation": "Nhật ký là một bản ghi chép riêng tư tuyệt đối, chẳng những không có độc giả mà thậm chí còn có thể nói là sự biểu đạt những bí mật không muốn cho người khác đọc.\nChỉ tồn tại duy nhất một độc giả kỳ lạ. Đó chính là người viết nhật ký, kẻ có thể tự do đọc nhật ký bất cứ lúc nào. Độc giả ấy đứng ở một vị trí khác với người viết và vận hành đủ thứ cân nhắc. Chẳng hạn như lỡ chẳng may nhật ký bị đọc trộm, hoặc sau khi chết bị phơi bày trước mắt người khác, thì liệu viết những điều thế này có ổn không... Thế nhưng, đối với nhật ký – thứ vốn dĩ phải là bản ghi chép riêng tư tuyệt đối – thì đây lại là một sự mâu thuẫn.",
+    "questions": [
+      {
+        "id": "n1_2013_12_m8_49-1",
+        "prompt": "矛盾であるとあるが、何が矛盾か。",
+        "choices": [
+          "他人に読まれる可能性のある日記に秘密を書き残すこと。",
+          "日記の筆者が他人に読まれることを想定すること。",
+          "日記は筆者しか読まないのに、他人にも読みやすく書くこと。",
+          "日記は私的なものなのに、他人に自由に読まれるかもしれないこと。"
+        ],
+        "answer": "日記の筆者が他人に読まれることを想定すること。",
+        "explanation": "Nhật ký vốn là ghi chép riêng tư tuyệt đối không có độc giả, vậy mà người viết lại tự đóng vai độc giả để lo lắng, giả định trường hợp người khác đọc được nó -> sự mâu thuẫn nằm ở việc người viết giả định có người khác đọc -> lựa chọn 2."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m8_46",
+    "passages": [
+      {
+        "text": "以下は、ある法律相談会に申し込んだ人に送られてきたメールである。\n北原健二様\nRST法律事務所の田中良平と申します。\n昨日、当事務所の「無料法律相談会」にメールにてお申し込みいただきましたが、ご予約は電話のみとさせていただいております。お手数をおかけいたしますが、再度お電話にてお申し込みくださいますようお願いいたします。その際、ご相談内容についての簡単な質問をさせていただきますのでご了承ください。\nなお、平日夜の時間帯は大変込み合いますので、お早めにお申し込みくださいますようお願いいたします。\nRST法律事務所 田中良平\n電話：031―234―5544（平日10～17時）\nメールアドレス：rtanaka@rst-houritsu.co.jp\nホームページ：http://www.rst-houritsu.net/consult/html"
+      }
+    ],
+    "translation": "Dưới đây là email được gửi tới người đã đăng ký tham gia một buổi tư vấn pháp luật.\nKính gửi ông Kitahara Kenji\nTôi tên là Tanaka Ryohei thuộc Văn phòng Luật RST.\nHôm qua quý ông đã đăng ký 'Buổi tư vấn pháp luật miễn phí' của văn phòng chúng tôi qua email, nhưng việc đặt lịch hẹn chúng tôi chỉ tiếp nhận qua điện thoại. Xin lỗi vì làm phiền, kính mong quý ông vui lòng đăng ký lại bằng điện thoại. Khi đó chúng tôi sẽ hỏi một vài câu hỏi ngắn về nội dung cần tư vấn nên xin quý ông thông cảm.\nNgoài ra, khung giờ buổi tối các ngày trong tuần rất đông nên kính mong quý ông đăng ký sớm.\nVăn phòng Luật RST Tanaka Ryohei\nĐiện thoại: 031-234-5544 (Ngày thường 10~17 giờ)\nEmail: rtanaka@rst-houritsu.co.jp\nTrang chủ: http://www.rst-houritsu.net/consult/html",
+    "questions": [
+      {
+        "id": "n1_2014_07_m8_46-1",
+        "prompt": "このメールで最も伝えたいことは何か。",
+        "choices": [
+          "申し込みに必要な情報が不足しているので、電話で知らせてほしい。",
+          "申し込み方法が間違っているので、改めて申し込みをしてほしい。",
+          "電話での申し込み時に相談内容を聞くので、準備しておいてほしい。",
+          "平日夜の時間帯は特に込み合うので、早めに予約してほしい。"
+        ],
+        "answer": "申し込み方法が間違っているので、改めて申し込みをしてほしい。",
+        "explanation": "Email thông báo đặt lịch chỉ nhận qua điện thoại chứ không nhận qua email, nên yêu cầu người nhận đăng ký lại qua điện thoại -> lựa chọn 2."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m8_47",
+    "passages": [
+      {
+        "text": "井上ひさし（注1）さんが、「エッセイとはすなわち、自慢話である」といったことを書いていらしたのを、以前読んだことがありますが、私はその文を一読した瞬間、「ああっ！」と叫んで赤面した（注2）のでした。\nエッセイ＝自慢、とはまさにその通り。エッセイを書く仕事をしている私は、心のどこかでそのことを感じつつ、気付かない努力をしていた気がする。\nしかしそのようにズバリ言われると、「私は今まで、自慢話によって、口を糊して（注3）きたのだなぁ」ということが、明確に理解できるのです。\n（酒井順子『黒いマナー』による）\n（注1）井上ひさし：日本の小説家\n（注2）赤面する：顔が赤くなる\n（注3）口を糊する：ここでは、生計を立てる"
+      }
+    ],
+    "translation": "Trước đây tôi từng đọc thấy ông Inoue Hisashi viết đại ý rằng 'Tiểu luận (essay) thực chất chính là chuyện khoe khoang', và ngay khoảnh khắc đọc câu văn đó, tôi đã thốt lên 'Á!' rồi đỏ bừng cả mặt.\nTiểu luận = khoe khoang, quả đúng là như vậy. Là người làm nghề viết tiểu luận, ở một góc nào đó trong lòng tôi cũng mơ hồ cảm nhận được điều ấy nhưng dường như đã cố gắng lờ đi không chịu nhận ra.\nThế nhưng khi bị nói thẳng thừng như vậy, tôi bỗng hiểu rõ mồn một rằng 'À hóa ra từ trước tới nay mình toàn kiếm sống bằng chuyện khoe khoang đấy chứ'.",
+    "questions": [
+      {
+        "id": "n1_2014_07_m8_47-1",
+        "prompt": "筆者が「ああっ！」と叫んだのはなぜか。",
+        "choices": [
+          "前々から抱いていた自身の思いを先に言われたから",
+          "だれかに言いたかった自身の気持ちを見抜かれたから",
+          "意識しないようにしていた自身の思いを指摘されたから",
+          "言葉にできないでいた自身の気持ちをズバリ言われたから"
+        ],
+        "answer": "意識しないようにしていた自身の思いを指摘されたから",
+        "explanation": "Tác giả viết '心のどこかでそのことを感じつつ、気付かない努力をしていた' (trong lòng mơ hồ cảm thấy điều đó nhưng cố gắng không nhận ra), nên khi bị nói trúng tim đen thì thốt lên và đỏ mặt -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m8_48",
+    "passages": [
+      {
+        "text": "人間の社会的な日常生活は、無数の暗黙の約束を相互に共有することで成り立っています。暗黙というのは、そうした約束が明瞭に意識されたり、どこかにはっきり書かれているわけではないということです。習慣化し、なかば無意識的に守られている社会的な約束事の海に、共に浸かっているから、われわれはこの世界の中に安心して毎日生きていられるのであり、これから何が起きるのか、自分はどう行動したらよいのか、一々思い悩まずにいられるわけです。\n（著者代表森亘『異文化への理解』による）"
+      }
+    ],
+    "translation": "Đời sống xã hội thường nhật của con người được thiết lập dựa trên việc cùng nhau chia sẻ vô số những quy ước ngầm. 'Ngầm' có nghĩa là những quy ước đó không được ý thức một cách rõ ràng hay được viết ra giấy trắng mực đen ở đâu cả. Chính vì cùng đắm mình trong biển quy ước xã hội đã trở thành thói quen và được tuân thủ một cách bán vô thức ấy, chúng ta mới có thể an tâm sống mỗi ngày trong thế giới này, và không phải bận tâm lo nghĩ từng chút một xem sắp tới chuyện gì sẽ xảy ra hay bản thân nên hành động thế nào.",
+    "questions": [
+      {
+        "id": "n1_2014_07_m8_48-1",
+        "prompt": "思い悩まずにいられるとあるが、なぜか。",
+        "choices": [
+          "習慣化された社会共通の約束事があるから",
+          "社会的な約束事は日常生活で教えられるから",
+          "社会でお互いの約束事が意識的に守られているから",
+          "習慣や行動に関する約束事を共有する場が持てるから"
+        ],
+        "answer": "習慣化された社会共通の約束事があるから",
+        "explanation": "Bài viết giải thích trực tiếp: '習慣化し、なかば無意識的に守られている社会的な約束事の海に、共に浸かっているから' (vì cùng đắm mình trong những quy ước xã hội đã thành thói quen) -> lựa chọn 1."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m8_49",
+    "passages": [
+      {
+        "text": "白色度というのは物理的な指標であって感受性の指標ではない。したがって白色度が高いというだけでは白は印象づけられないのである。咲き乱れる花々の印象は真っ白でも、その背後にコピー用紙程度の紙を置いてみると、花そのものの白さは紙の白さほどではないことに気が付く。花弁（注1）は淡い色を含み水分をたたえた（注2）重たい白である。しかし咲き誇る花々が僕らの心に届けてくる白は鮮烈に白い。\n（原研哉『白（しろ）』による）\n（注1）花弁：花びら\n（注2）たたえる：ここでは、含む"
+      }
+    ],
+    "translation": "Độ trắng là chỉ số vật lý chứ không phải chỉ số cảm thụ. Do đó, chỉ riêng việc độ trắng cao thôi thì chưa đủ để tạo ấn tượng về màu trắng. Dù ấn tượng về những bông hoa nở rộ là trắng muốt, nhưng khi thử đặt một tờ giấy cỡ giấy in phía sau chúng, ta sẽ nhận ra bản thân màu trắng của hoa không trắng bằng màu trắng của tờ giấy. Cánh hoa mang một sắc trắng trầm nặng, pha lẫn sắc nhạt và ngậm nước. Thế nhưng, sắc trắng mà những bông hoa đang nở rộ truyền tới trái tim chúng ta lại trắng một cách rực rỡ, chói lòa.",
+    "questions": [
+      {
+        "id": "n1_2014_07_m8_49-1",
+        "prompt": "筆者の考えを表しているのはどれか。",
+        "choices": [
+          "花そのものの白さは物理的な指標で示せない。",
+          "花そのものの白さは他のものとの比較によって決まる。",
+          "花の白さの印象は白色度では説明できない。",
+          "花びらより咲き誇る花々のほうが白色度が高い。"
+        ],
+        "answer": "花の白さの印象は白色度では説明できない。",
+        "explanation": "Mở đầu tác giả khẳng định độ trắng (白色度) là chỉ số vật lý chứ không phải chỉ số cảm thụ, và thực tế hoa không trắng bằng giấy nhưng lại mang lại ấn tượng trắng rực rỡ -> ấn tượng về màu trắng của hoa không thể giải thích bằng độ trắng vật lý -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m8_46",
+    "passages": [
+      {
+        "text": "失敗はすべて、こどもがその後の人生を大過（注）なく生きるための血となり、肉となる。そう思えば、失敗する前に手を出すことがいかに愚かな教育か、わかろうというものです。\nただし、親は常に子どもをそばでしっかり見守っていなければなりません。手は出さないけれど、いつでも危険から救ってやれるよう、待機するのです。そうして、もし子供が転んでケガをしたら、「ほら、痛いでしょう。ぶつからないように注意するのよ」と教えてやる。そういう姿勢が親に求められるのです。\n（大宅映子『親の常識』による）\n（注）大過：大きな過ち"
+      }
+    ],
+    "translation": "Mọi thất bại đều trở thành máu thịt giúp đứa trẻ sống quãng đời sau này mà không mắc phải sai lầm lớn. Nghĩ vậy thì sẽ hiểu ngay việc can thiệp trước khi trẻ thất bại là cách giáo dục ngu ngốc đến nhường nào.\nTuy nhiên, cha mẹ phải luôn ở bên cạnh dõi theo con thật kỹ. Không ra tay giúp nhưng luôn ở tư thế sẵn sàng để có thể cứu con khỏi nguy hiểm bất cứ lúc nào. Rồi nếu trẻ bị ngã trầy xước, lúc đó mới dạy con rằng: 'Đấy, đau đúng không nào. Phải chú ý kẻo va vào đấy nhé'. Đó chính là thái độ được đòi hỏi ở bậc làm cha mẹ.",
+    "questions": [
+      {
+        "id": "n1_2014_12_m8_46-1",
+        "prompt": "筆者が親に対して言いたいことは何か。",
+        "choices": [
+          "子どもが失敗しなくなるまであきらめずに教えることが大切だ。",
+          "子どもが失敗しないようあらかじめ教えることが大切だ。",
+          "子どもが失敗するまでは何も言わずに見守ることが大切だ。",
+          "子どもが失敗したとしてもそのまま見守ることが大切だ。"
+        ],
+        "answer": "子どもが失敗するまでは何も言わずに見守ることが大切だ。",
+        "explanation": "Cha mẹ không được can thiệp trước khi con thất bại mà phải dõi theo sát sao, chỉ khi con ngã bị thương rồi mới dạy bảo -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m8_47",
+    "passages": [
+      {
+        "text": "＜ミスヌマ健康食品株式会社＞ニュース\n2014年10.14 健康食品［ビタミン生活Ｖ］に関するお知らせ\nお客様各位\n平素は弊社商品にご愛顧を賜り、厚く御礼申し上げます。\nさて、2014年9月8日より通販および弊社直営店舗での販売を開始いたしました［ビタミン生活Ｖ］は、情報番組での紹介もあって、当初の販売計画を大幅に上回り、生産が追いつかない状況となっております。そのため、すでに通販の受注を停止しておりますが、店舗販売も在庫がなくなり次第、一時中止せざるを得なくなりました。\n今後は生産体制を整え、11月17日に店舗販売のみ再開を予定しております。\nお客様にご迷惑をかけしますことを、深くお詫び申し上げます。\nミスヌマ健康食品株式会社\nお客様担当係 0120-333-4455\n[受付時間 10：00－18：00 土日祝休み]"
+      }
+    ],
+    "translation": "<Công ty Cổ phần Thực phẩm Sức khỏe Misunuma> Tin tức\n14/10/2014 Thông báo về thực phẩm chức năng [Vitamin Seikatsu V]\nKính gửi Quý khách hàng\nXin chân thành cảm ơn quý khách đã luôn tin dùng sản phẩm của công ty chúng tôi.\nSản phẩm [Vitamin Seikatsu V] bắt đầu mở bán qua đặt hàng trực tuyến và tại các cửa hàng trực thuộc công ty từ ngày 8/9/2014, một phần nhờ được giới thiệu trên chương trình thông tin, nên lượng tiêu thụ đã vượt xa kế hoạch bán hàng ban đầu và dẫn đến tình trạng sản xuất không kịp đáp ứng. Vì vậy, chúng tôi đã ngừng nhận đơn đặt hàng trực tuyến, và việc bán tại cửa hàng cũng buộc phải tạm dừng ngay khi hết hàng tồn kho.\nTrong thời gian tới, chúng tôi sẽ kiện toàn hệ thống sản xuất và dự kiến sẽ chỉ mở bán lại tại cửa hàng vào ngày 17/11.\nChúng tôi xin thành thật cáo lỗi vì sự bất tiện này đối với quý khách.\nCông ty Cổ phần Thực phẩm Sức khỏe Misunuma\nBộ phận chăm sóc khách hàng 0120-333-4455\n[Giờ tiếp nhận 10:00-18:00, nghỉ Thứ Bảy, Chủ Nhật, ngày lễ]",
+    "questions": [
+      {
+        "id": "n1_2014_12_m8_47-1",
+        "prompt": "［ビタミン生活Ｖ］について、この文書は何を知らせているか。",
+        "choices": [
+          "通販を一時中止して、しばらくの間店舗販売のみ行う。",
+          "生産体制が整い次第、通販に加え店舗販売も再開する。",
+          "在庫不足のため、現在は通販および店舗販売を中止している。",
+          "販売は一時すべて中止になるが、後日店舗販売のみ再開する。"
+        ],
+        "answer": "販売は一時すべて中止になるが、後日店舗販売のみ再開する。",
+        "explanation": "Đặt hàng trực tuyến đã dừng, bán tại cửa hàng cũng sắp tạm dừng khi hết hàng tồn (tạm dừng toàn bộ), và dự kiến ngày 17/11 sẽ chỉ mở bán lại tại cửa hàng -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m8_48",
+    "passages": [
+      {
+        "text": "以下は、諦めについて書かれた文章である。\n人が自分の能力以上のことに憧れ、それがどうしても出来ないというのに、なお執着を持っているとしたら、登れない壁の下で、徒らにじたばたしているようなもので、気の毒でもありますが、滑稽でもあります。この場合は諦めが必要です。ただそれは、その次の、自分の能力に合った憧れなり、道なりを求めるためにのみ必要であって、諦めの中に憩ってしまうことは少し見当が外れていることになるかもしれません。\n（串田孫一『考える葦』による）"
+      }
+    ],
+    "translation": "Dưới đây là bài viết về sự từ bỏ.\nNếu một người khao khát điều vượt quá năng lực của bản thân, và dù thế nào cũng không làm được nhưng vẫn cứ cố chấp bám víu, thì chẳng khác nào vùng vẫy vô ích dưới chân bức tường không thể trèo qua, vừa đáng thương mà cũng vừa nực cười. Trong trường hợp này, sự từ bỏ là cần thiết. Chỉ có điều, sự từ bỏ đó chỉ cần thiết để hướng tới mục tiêu tiếp theo là tìm kiếm một khát vọng hay con đường phù hợp với năng lực của mình, chứ nếu cứ yên vị nghỉ ngơi trong sự từ bỏ thì có lẽ hơi lệch hướng mất rồi.",
+    "questions": [
+      {
+        "id": "n1_2014_12_m8_48-1",
+        "prompt": "筆者の考えに合うのはどれか。",
+        "choices": [
+          "前へ進みたいなら、無理なことに執着せずに諦めることも必要だ。",
+          "前へ進めない理由がわからないなら、諦めることが必要だ。",
+          "能力を超えていると思っても、すぐに諦めてしまっては前へ進めない。",
+          "能力に合った憧れや道を求めるなら、何事も諦めてはいけない。"
+        ],
+        "answer": "前へ進みたいなら、無理なことに執着せずに諦めることも必要だ。",
+        "explanation": "Tác giả cho rằng khi gặp điều vượt quá năng lực thì cần từ bỏ để tìm kiếm con đường tiếp theo phù hợp với năng lực của mình -> lựa chọn 1."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m8_49",
+    "passages": [
+      {
+        "text": "わたしが35歳になったころ、「このごろは、少年時代に経験したような、ものすごい雷雨がなくなった」と口にしたことがあります。ところが、60歳ぐらいになったとき、35歳ぐらいの人から同じ言葉を聞いたのです。つまり、わたしが強い雷雨はなくなったと感じたとき、その人はまだ少年時代で、強い雷雨を経験していたことになります。この場合は、なくなったのは、少年時代特有の自然から受ける鮮烈な印象、驚き、恐れでしょう。\n（倉嶋厚『日和見の事典―倉嶋厚の人文気象学ノート』による）"
+      }
+    ],
+    "translation": "Khoảng năm 35 tuổi, tôi từng buột miệng nói: 'Dạo này chẳng còn những trận mưa giông khủng khiếp như hồi thời niên thiếu tôi từng trải qua nữa'. Thế nhưng khi khoảng 60 tuổi, tôi lại nghe chính câu nói đó từ một người tầm 35 tuổi. Nghĩa là vào lúc tôi cảm thấy không còn mưa giông dữ dội nữa thì người kia vẫn đang ở tuổi thiếu niên và đang trải nghiệm những trận mưa giông dữ dội. Trong trường hợp này, thứ đã biến mất hẳn là ấn tượng mãnh liệt, sự kinh ngạc và nỗi sợ hãi trước thiên nhiên vốn chỉ có ở thời niên thiếu.",
+    "questions": [
+      {
+        "id": "n1_2014_12_m8_49-1",
+        "prompt": "筆者の考えに合うのはどれか。",
+        "choices": [
+          "少年時代に経験した雷雨の記憶は、人によって異なる。",
+          "同じ雷雨でも、今の人は昔の人と同じような印象は受けない。",
+          "大人になると、子供時代に経験した雷雨の記憶は薄れてしまう。",
+          "昔も今も雷雨はあるが、大人になると子供のときほど強い印象は受けない。"
+        ],
+        "answer": "昔も今も雷雨はあるが、大人になると子供のときほど強い印象は受けない。",
+        "explanation": "Mưa giông dữ dội vẫn tồn tại ở mọi thời đại, nhưng thứ mất đi khi trưởng thành là cảm giác kinh ngạc, ấn tượng mãnh liệt đặc trưng của tuổi thiếu niên -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m8_46",
+    "passages": [
+      {
+        "text": "「できる人のモノサシ」は、ごく一部であるエリートにしか通用しません。でも大多数に属している平凡な自分がもつ「ふつうのモノサシ」は、世の中の多くの人に通用するモノサシです。その「ふつうのモノサシ」からこそ、多くの人に共感されるヒット商品が生み出せると思うのです。\n自分は平凡だとか、つまらない人間だと思っている人にこそ、「売れる発想」がわき、「売れるシナリオ」が組み立てられ、「売れる商品」を作れるのではないか。私はそんなふうに考えています。\n（吉川美樹『半径1メートルの「売れる」発想術』による）"
+      }
+    ],
+    "translation": "'Thước đo của người giỏi' chỉ áp dụng được cho một bộ phận nhỏ giới tinh hoa. Nhưng 'thước đo bình thường' của một người bình dị thuộc số đông như chính mình lại là thước đo thông dụng với đại đa số mọi người trên đời. Tôi nghĩ chính từ 'thước đo bình thường' ấy mới có thể tạo ra những sản phẩm bán chạy được nhiều người đồng cảm.\nChính những người tự thấy mình bình thường hay nhạt nhẽo mới có thể nảy ra 'ý tưởng bán được hàng', xây dựng 'kịch bản bán được hàng' và làm ra 'sản phẩm bán được hàng'. Tôi suy nghĩ như vậy đấy.",
+    "questions": [
+      {
+        "id": "n1_2015_07_m8_46-1",
+        "prompt": "「売れる商品」を作れるとあるが、なぜか。",
+        "choices": [
+          "平凡な人は自身のモノサシを大多数の人に合わせて変えられるから",
+          "平凡な人は自身のモノサシが世の中に通用すると理解しているから",
+          "平凡な人はエリートより独創的なモノサシをもっているから",
+          "平凡な人は大多数の人に受け入れられるモノサシをもっているから"
+        ],
+        "answer": "平凡な人は大多数の人に受け入れられるモノサシをもっているから",
+        "explanation": "Người bình thường sở hữu 'thước đo bình thường' thông dụng với số đông trong xã hội ('世の中の多くの人に通用するモノサシ'), từ đó tạo ra sản phẩm được nhiều người đồng cảm -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m8_47",
+    "passages": [
+      {
+        "text": "グーテンベルクの活版印刷革命から約500年、今世紀、デジタル技術による情報爆発の時代が始まった。だれもが発信者になるインターネット世界で、すでに情報は飽和している。すると、「いかに蓄積された情報を統合的に再利用するか」がキー（注）になる。大量に蓄積された情報の中から重要なものを発掘して新たな創造に結びつけていく技術。それは古代から書物を大量に蓄積し、索引検索によって利用できるようにしてきた図書館の基本システムそのものだ。図書館は、私たちが思っているよりはるかに未来的なものだ。\n（朝日新聞グローブ 2013年8月18日付による）\n（注）キー：ここでは、重要な点"
+      }
+    ],
+    "translation": "Khoảng 500 năm sau cuộc cách mạng in ấn chữ rời của Gutenberg, thế kỷ này kỷ nguyên bùng nổ thông tin nhờ công nghệ kỹ thuật số đã bắt đầu. Trong thế giới Internet nơi ai cũng là người phát tán thông tin, thông tin đã bão hòa. Khi đó, 'làm thế nào để tái sử dụng một cách tổng hợp các thông tin đã tích lũy' trở thành điểm mấu chốt. Kỹ thuật khai phá những thông tin quan trọng từ kho thông tin tích lũy khổng lồ để kết nối tới sự sáng tạo mới. Đó chính là hệ thống cơ bản của thư viện – nơi từ thời cổ đại đã tích lũy lượng lớn sách vở và giúp người dùng khai thác thông qua tra cứu mục lục. Thư viện mang tính tương lai hơn nhiều so với những gì chúng ta vẫn nghĩ.",
+    "questions": [
+      {
+        "id": "n1_2015_07_m8_47-1",
+        "prompt": "未来的とあるが、どのような点が未来的なのか。",
+        "choices": [
+          "インターネット世界よりも情報を検索する仕組みが優れている点",
+          "インターネット世界と同様に情報の蓄積と検索の仕組みがある点",
+          "インターネット世界と同様にだれもが自由自在に情報を検索できる点",
+          "インターネット世界では見られない古代からの情報を蓄積している点"
+        ],
+        "answer": "インターネット世界と同様に情報の蓄積と検索の仕組みがある点",
+        "explanation": "Điểm mấu chốt của thời đại thông tin số hiện nay là tích lũy và tìm kiếm khai thác lại thông tin, mà hệ thống cơ bản của thư viện từ cổ đại đã có sẵn cơ chế tích lũy và tra cứu mục lục giống như vậy -> lựa chọn 2."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m8_48",
+    "passages": [
+      {
+        "text": "職業として芸術家や学者、あるいは創造にかかわるひとびとは生涯コドモとしての部分がその作品をつくる。その部分の水分が蒸発せぬよう心がけねばならないが、このことは生活人のすべてに通じることである。万人にとって感動のある人生を送るためには、自分のなかのコドモを蒸発させてはならない。じつをいうと、この世のたいていの職業は、オトナの部分で成立している。とくに法律や経理のビジネスの分野はそうである。ところが、うれしいことに、そういう職業人のなかに豊潤な鑑賞家や趣味人が多い。\n（司馬遼太郎『風塵抄』による）"
+      }
+    ],
+    "translation": "Những người làm nghề nghệ sĩ, học giả hay những người gắn bó với sáng tạo suốt đời đều nhờ phần 'trẻ con' trong mình mà tạo nên tác phẩm. Họ phải lưu tâm không để phần hơi nước ấy bay hơi mất, và điều này đúng với tất cả mọi người trong cuộc sống. Để sống một cuộc đời đầy rung cảm cho mọi người, không được để đứa trẻ trong mình bay hơi. Thực ra, hầu hết các nghề nghiệp trên đời này đều vận hành bằng phần 'người lớn'. Đặc biệt là trong lĩnh vực kinh doanh như luật pháp hay kế toán. Thế nhưng, thật đáng mừng là trong số những người làm các nghề đó lại có rất nhiều người thưởng thức nghệ thuật và người chơi thú vui tinh thần phong phú.",
+    "questions": [
+      {
+        "id": "n1_2015_07_m8_48-1",
+        "prompt": "うれしいことにとあるが、何がうれしいのか。",
+        "choices": [
+          "この世のたいていの職業は、コドモの部分も必要としていること",
+          "コドモの部分で成立している職業の人は、感動のある人生を送れること",
+          "コドモの部分を持っていれば、オトナの部分で成立している職業に就けること",
+          "オトナの部分で成立している職業の人でも、コドモの部分を持ち続けていること"
+        ],
+        "answer": "オトナの部分で成立している職業の人でも、コドモの部分を持ち続けていること",
+        "explanation": "Dù hầu hết nghề nghiệp vận hành bằng phần 'người lớn' (オトナの部分), nhưng trong số họ vẫn có nhiều người thưởng thức và giữ thú vui phong phú (tức vẫn giữ được phần 'trẻ con' trong mình) -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m8_49",
+    "passages": [
+      {
+        "text": "我々は裸の眼でものを見ているように思っているが、実際そうではない。我々は、常識という色眼鏡でものを見ている。そして、常識を作ったのは、過去の偉大な人間であり、その偉大な人間はある学問や芸術を創り出し、そして、新しく世界を見る眼を我々に教えた。その眼が歴史的に我々に伝承され、我々はその眼でもって、ものを見、しかも裸の眼でものを見ていると思っている。しかし、一つの眼である限り、それは世界を歪んで見ているのである。その眼からはどうしても見えない何かがあるのである。\n（梅原猛『饗宴―梅原猛随想と対話』による）"
+      }
+    ],
+    "translation": "Chúng ta cứ ngỡ mình đang nhìn sự vật bằng đôi mắt trần, nhưng thực tế không phải vậy. Chúng ta đang nhìn qua lăng kính màu mang tên 'lẽ thường'. Và người tạo ra lẽ thường chính là những vĩ nhân trong quá khứ; những vĩ nhân đó đã sáng tạo ra một ngành học hay nghệ thuật nào đó và dạy cho chúng ta một đôi mắt mới để nhìn thế giới. Đôi mắt đó được truyền thừa qua lịch sử cho chúng ta, ta nhìn mọi thứ bằng đôi mắt ấy mà lại cứ ngỡ mình đang nhìn bằng mắt trần. Tuy nhiên, chừng nào còn là một đôi mắt cố định, nó vẫn nhìn thế giới một cách méo mó. Sẽ luôn có điều gì đó không thể nào nhìn thấy được từ đôi mắt ấy.",
+    "questions": [
+      {
+        "id": "n1_2015_07_m8_49-1",
+        "prompt": "この文章で筆者が述べていることは何か。",
+        "choices": [
+          "我々は裸の眼でものを見ている限り、世界のすべてを見ることはできない。",
+          "我々は過去の偉大な人間と同じ見方で世界を見ていると思い込んでいる。",
+          "我々は常識に縛られているために、見えるものが限られている。",
+          "我々は常識という色眼鏡を外して裸の眼で世界を見るべきだ。"
+        ],
+        "answer": "我々は常識に縛られているために、見えるものが限られている。",
+        "explanation": "Chúng ta nhìn thế giới qua 'lăng kính màu mang tên lẽ thường' (常識という色眼鏡), và từ đôi mắt đó luôn có những thứ không thể nhìn thấy được -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m8_46",
+    "passages": [
+      {
+        "text": "無駄なものを早めに見極め、優先度をつけ、いかにスピーディーに仕事をこなしていくか。それが賢く成果を出す方法だ。目の前の先輩たちも、そうやって働いている人も多いのではないかと思う。\nでも、そうした人たちの問題点は、仕事の判断軸が自分になるということです。結局自分が効率的に働けるか、自分が求められている仕事量を時間内にこなせるかが最大の判断軸になっていくのです。\nすると、できる範囲のこと、無理のないことに収まっていってしまうのです。\n（高橋克徳『「上司がさっぱりわかってくれない」と思っているあなたへ』による）"
+      }
+    ],
+    "translation": "Sớm nhận diện những thứ thừa thãi, sắp xếp thứ tự ưu tiên và xử lý công việc nhanh chóng ra sao. Đó là cách tạo ra thành quả một cách khôn ngoan. Tôi nghĩ nhiều tiền bối trước mắt chúng ta cũng đang làm việc như vậy.\nNhưng vấn đề của những người như thế là trục phán đoán công việc sẽ quay về bản thân họ. Rốt cuộc việc bản thân có làm việc hiệu quả hay không, có hoàn thành khối lượng công việc được giao trong thời gian quy định hay không sẽ trở thành tiêu chuẩn lớn nhất.\nKhi đó, họ sẽ chỉ thu mình lại trong phạm vi những việc làm được, những việc vừa sức không quá tải mà thôi.",
+    "questions": [
+      {
+        "id": "n1_2015_12_m8_46-1",
+        "prompt": "この文章で筆者が言いたいことは何か。",
+        "choices": [
+          "無駄を見極められなければ、自分に求められている仕事をこなせなくなる。",
+          "成果を出すことばかりを考えていると、自分の基準を人にも求めるようになる。",
+          "効率性を重視しすぎると、自分が求められている仕事がわからなくなる。",
+          "効率的に働くことばかりを考えていると、自分にできる仕事しかしなくなる。"
+        ],
+        "answer": "効率的に働くことばかりを考えていると、自分にできる仕事しかしなくなる。",
+        "explanation": "Khi lấy việc làm việc hiệu quả làm tiêu chuẩn tối thượng, kết cục người ta sẽ thu mình lại trong 'できる範囲のこと、無理のないこと' (những việc trong khả năng, không quá sức) -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m8_47",
+    "passages": [
+      {
+        "text": "以下は、ある会社で回覧された文書である。\n2015年12月1日\n社員各位\n年末年始休業に伴う出張経費精算書類の提出について\n出張経費精算書類の12月の受付は月末ではなく25日（金）までとなります。25日までに受理した書類については、1月末日に各人の個人口座に振り込みます。25日を過ぎたものについては、2月末日の振り込みとなりますのでご了承ください。領収書の添付漏れや記載ミスへの対応も業務再開後となりますので併せてご了承ください。\nなお、出張経費精算書類の1月の受付は年末年始休業明けから再開し、締め切りは通常通り月末となります。\n以上"
+      }
+    ],
+    "translation": "Dưới đây là văn bản được lưu hành trong một công ty.\nNgày 1 tháng 12 năm 2015\nKính gửi Toàn thể nhân viên\nVề việc nộp chứng từ thanh toán chi phí công tác nhân dịp nghỉ lễ cuối năm và đầu năm mới\nThời gian tiếp nhận chứng từ thanh toán chi phí công tác trong tháng 12 sẽ kết thúc vào ngày 25 (Thứ Sáu) chứ không phải cuối tháng. Đối với chứng từ được tiếp nhận trước ngày 25, tiền sẽ được chuyển vào tài khoản cá nhân của từng người vào ngày cuối cùng của tháng 1. Những chứng từ nộp sau ngày 25 sẽ được chuyển vào ngày cuối cùng của tháng 2, xin vui lòng thông cảm. Việc xử lý các trường hợp thiếu hóa đơn đính kèm hoặc sai sót ghi chép cũng sẽ thực hiện sau khi hoạt động trở lại, xin vui lòng lưu ý.\nNgoài ra, việc tiếp nhận chứng từ tháng 1 sẽ mở lại sau kỳ nghỉ lễ cuối năm và đầu năm mới, hạn chót vẫn là cuối tháng như thường lệ.\nHết",
+    "questions": [
+      {
+        "id": "n1_2015_12_m8_47-1",
+        "prompt": "出張経費精算書類について、この文書で最も伝えたいことは何か。",
+        "choices": [
+          "12月受付分の振り込みは2月末日になること",
+          "12月の受付の締め切りが他の月より早いこと",
+          "12月受付書類の不備への対応は12月中にはできないこと",
+          "12月25日までに年内出張分を提出しなければならないこと"
+        ],
+        "answer": "12月の受付の締め切りが他の月より早いこと",
+        "explanation": "Thông báo nhấn mạnh hạn tiếp nhận chứng từ tháng 12 không phải cuối tháng như các tháng khác (tháng 1 lại về cuối tháng) mà là ngày 25 -> lựa chọn 2."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m8_48",
+    "passages": [
+      {
+        "text": "コンピューター化の進行によって、計算力、記憶力のみならず、情報整理力も、脳の雑用を電脳（注）に任せるようになり、人間は精神労働の負荷から解放され、創造的な仕事に振り向ける気力や基礎体力が残るだろう。と思われがちだが、どうだろう。脳の基礎体力となるのは、実はそうした脳の雑用そのものではないだろうか。\n（米原万里『「心臓に毛が生えている」理由』による）\n（注）電脳：コンピュータ"
+      }
+    ],
+    "translation": "Nhờ sự tiến triển của tin học hóa, con người dần giao phó những việc vặt của não bộ như năng lực tính toán, trí nhớ và cả năng lực sắp xếp thông tin cho máy tính, nên người ta thường nghĩ rằng con người sẽ được giải phóng khỏi gánh nặng lao động trí óc, từ đó giữ lại được khí lực và thể lực nền tảng để dành cho công việc sáng tạo. Nhưng liệu có đúng thế không? Thứ tạo nên thể lực nền tảng của não bộ thực chất chẳng phải chính là những việc vặt của não bộ đó hay sao?",
+    "questions": [
+      {
+        "id": "n1_2015_12_m8_48-1",
+        "prompt": "この文章で筆者が最も言いたいことは何か。",
+        "choices": [
+          "コンピュータ化の進行が、人間を肉体労働から解放する。",
+          "コンピュータ化の進行とともに、脳の基礎体力を失うことになる。",
+          "コンピュータに任せている脳の雑用こそが、創造力の土台になる。",
+          "コンピュータによる精神労働からの解放が、人間を創造的にする。"
+        ],
+        "answer": "コンピュータに任せている脳の雑用こそが、創造力の土台になる。",
+        "explanation": "Tác giả phản biện lại quan điểm thông thường và đặt câu hỏi tu từ nhấn mạnh rằng chính những 'việc vặt của não bộ' đang giao cho máy tính mới là nền tảng thể lực của não cho sự sáng tạo -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m8_49",
+    "passages": [
+      {
+        "text": "誰にとっても、感情とどうつきあうかということはなかなか厄介な問題である。感情とうまくつきあうということは、単に社会的場面での感情表現をうまくコントロールするということではない。むしろ、感情の豊かさや複雑さを通して、またしばしば測りがたく統御（注）しがたい感情の動きを通して、生きることを味わい、人生を活性化しながら、しかも感情の力に支配されないということであろう。\n（井上俊・船津衛編『自己と他者の社会学』による）\n（注）統御する：思いどおりに扱う"
+      }
+    ],
+    "translation": "Đối với bất kỳ ai, việc ứng xử với cảm xúc thế nào cũng là một vấn đề khá rắc rối. Việc ứng xử khéo léo với cảm xúc không đơn thuần là kiểm soát tốt cách biểu đạt cảm xúc trong các tình huống xã hội. Mà đúng hơn, đó là việc thông qua sự phong phú, phức tạp và những chuyển động khó lường, khó kiểm soát của cảm xúc để cảm nhận hương vị cuộc sống, làm cuộc đời thêm sinh động, nhưng đồng thời vẫn không bị sức mạnh của cảm xúc chi phối.",
+    "questions": [
+      {
+        "id": "n1_2015_12_m8_49-1",
+        "prompt": "感情とのつきあい方について、筆者はどうすればよいと述べているか。",
+        "choices": [
+          "感情と深くかかわりながらも、感情に縛られないようにする。",
+          "感情を無理にコントロールせずに、感情に任せるようにする。",
+          "感情をコントロールして、感情に流されないようにする。",
+          "感情を隠すことも、強く表現することもないようにする。"
+        ],
+        "answer": "感情と深くかかわりながらも、感情に縛られないようにする。",
+        "explanation": "Tác giả nêu cần tận hưởng cuộc sống thông qua sự phong phú của cảm xúc ('生きることを味わい、人生を活性化しながら'), nhưng không bị cảm xúc chi phối ('感情の力に支配されない') -> lựa chọn 1."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m8_46",
+    "passages": [
+      {
+        "text": "以下は、ある会社の海外駐在員が受け取ったメールである。\nムンバイ工場 主任\n高城洋二様\nお世話になっております。本社秘書課の横山です。\n来月の副社長出張のスケジュールに関して、以下変更のご連絡です。\n8月8日(月)にムンバイ工場視察の予定でしたが、本社にて会議が入り、副社長のムンバイ到着は9日(火)22時となる見込みです。お手数をおかけしますが、視察日程の調整を翌日以降でお願いいたします。また視察後に予定していた、ムンバイ日本商工会会長の竹内様との面談の調整もお願いいたします。なお、ムンバイ出発は8月12日(金)で変更ありません。\n以上、よろしくお願いいたします。\n秘書課\n横山陽一"
+      }
+    ],
+    "translation": "Dưới đây là email mà một nhân viên công tác nước ngoài của một công ty nhận được.\nKính gửi anh Takagi Yoji\nTrưởng bộ phận Nhà máy Mumbai\nCảm ơn anh vì sự hỗ trợ thời gian qua. Tôi là Yokoyama ở Phòng Thư ký Trụ sở chính.\nLiên quan đến lịch trình công tác tháng tới của Phó Chủ tịch, xin thông báo thay đổi như sau.\nDự kiến ngày 8/8 (Thứ Hai) sẽ thị sát Nhà máy Mumbai, nhưng do có cuộc họp phát sinh ở trụ sở chính nên dự kiến Phó Chủ tịch sẽ đến Mumbai vào lúc 22 giờ ngày 9 (Thứ Ba). Xin làm phiền anh điều chỉnh lịch thị sát sang từ ngày hôm sau trở đi giúp tôi. Ngoài ra, xin anh cũng điều chỉnh luôn lịch gặp mặt với ông Takeuchi, Chủ tịch Hiệp hội Thương mại Nhật Bản tại Mumbai, vốn dự kiến diễn ra sau buổi thị sát. Lưu ý rằng ngày rời Mumbai vẫn là 12/8 (Thứ Sáu) không thay đổi.\nXin trân trọng cảm ơn.\nPhòng Thư ký\nYokoyama Yoichi",
+    "questions": [
+      {
+        "id": "n1_2016_07_m8_46-1",
+        "prompt": "このメールを受け取った人がしなければならないことは何か。",
+        "choices": [
+          "副社長の工場視察を8月9日に変更し、竹内さんとの面談日程も調整する。",
+          "副社長の工場視察と竹内さんとの面談を8月10日以降で再調整する。",
+          "副社長の工場視察の日程と帰国日が変更になったことを竹内さんに連絡する。",
+          "副社長の工場視察後の面談がキャンセルになったことを竹内さんに連絡する。"
+        ],
+        "answer": "副社長の工場視察と竹内さんとの面談を8月10日以降で再調整する。",
+        "explanation": "Phó Chủ tịch đến Mumbai lúc 22h ngày 9/8, nên lịch thị sát và cuộc gặp mặt với ông Takeuchi sau đó phải điều chỉnh sang 'ngày hôm sau trở đi' (翌日以降 = từ ngày 10/8 trở đi) -> lựa chọn 2."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m8_47",
+    "passages": [
+      {
+        "text": "「自分は間違ってない」と思うことから始まる怒りは、妥当な怒りです。少しも後ろめたくありません。\nむしろ、「間違ってない」と思いながら怒りをごまかしてしまったときのほうが後味は悪いのです。「なんで怒らなかったんだろう」という後悔は、惨めな気持ちになって長く続きます。\n怒りを抑えてばかりいると、この惨めな気持ちにも慣れてしまいます。敗北感に慣らされてしまうのです。わたしはこれがいちばん怖いと思っています。\n（和田秀樹『腹が立ったら怒りなさい』による）"
+      }
+    ],
+    "translation": "Cơn giận bắt đầu từ suy nghĩ 'Mình không sai' là cơn giận chính đáng. Chẳng có gì phải áy náy cả.\nTrái lại, khi nghĩ 'Mình không sai' mà lại lấp liếm kìm nén cơn giận thì dư vị để lại còn tệ hơn nhiều. Sự hối hận kiểu 'Tại sao lúc đó mình lại không nổi giận nhỉ' sẽ biến thành cảm giác thảm hại kéo dài dai dẳng.\nNếu cứ kìm nén cơn giận mãi, ta sẽ quen dần với cảm giác thảm hại này. Ta sẽ bị tập quen với cảm giác thất bại. Tôi cho rằng điều này mới là đáng sợ nhất.",
+    "questions": [
+      {
+        "id": "n1_2016_07_m8_47-1",
+        "prompt": "筆者の考えに合うものはどれか。",
+        "choices": [
+          "怒りの原因を明らかにしたいなら、怒りをごまかさないほうがいい。",
+          "怒りを抑えていると、ますます怒りが増してしまう。",
+          "自分が間違っていないと思うなら、怒りを抑えなくていい。",
+          "自分が間違っていると気づけば、怒りは長く続かない。"
+        ],
+        "answer": "自分が間違っていないと思うなら、怒りを抑えなくていい。",
+        "explanation": "Cơn giận khi nghĩ mình không sai là chính đáng, còn kìm nén nó sẽ dẫn đến cảm giác thảm hại và quen với sự thất bại -> không cần phải kìm nén cơn giận -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m8_48",
+    "passages": [
+      {
+        "text": "引っ越しというのは、誰にとっても面倒だが、いい面もあるだろう。すなわち、これまでの生活を振り返り、今後望むような生活を思い描きながら、そのために不要なものをどんどん処分する機会である、と。そういう意味では、引っ越しは日常生活を更生させるよいきっかけでもあるはずだ。\n私はいつもそのきっかけを活かしたいと思いながらも、なかなか実行するに至らない。むしろ何十年も、まるで亀のごとく重い物を背負いながら転々としてきたわけである。\n（マイク・モラスキー 日本経済新聞 2014年3月25日付夕刊による）"
+      }
+    ],
+    "translation": "Chuyển nhà đối với ai cũng phiền phức, nhưng hẳn cũng có mặt tốt. Tức là, đó là cơ hội để nhìn lại cuộc sống trước đây, hình dung ra cuộc sống mong muốn trong tương lai và nhân đó mạnh tay vứt bỏ những đồ đạc không cần thiết. Theo nghĩa đó, chuyển nhà hẳn cũng là một dịp tốt để làm mới lại đời sống thường nhật.\nTôi lúc nào cũng muốn tận dụng cơ hội đó, nhưng mãi mà vẫn chẳng thực hiện được. Trái lại, suốt mấy chục năm qua, tôi cứ như con rùa vác theo đống đồ nặng trịch trên lưng mà nay đây mai đó.",
+    "questions": [
+      {
+        "id": "n1_2016_07_m8_48-1",
+        "prompt": "引っ越しについて、筆者はどのように述べているか。",
+        "choices": [
+          "不要なものを捨てる機会であり、自分もそのための引っ越しを何度もしている。",
+          "望むような生活をするためであり、自分もいい場所があれば引っ越しをしたい。",
+          "生活を一新する機会だが、自分は引っ越しをしてもそれを活かせていない。",
+          "いい面もあるが、自分は面倒であまり引っ越しをしていない。"
+        ],
+        "answer": "生活を一新する機会だが、自分は引っ越しをしてもそれを活かせていない。",
+        "explanation": "Chuyển nhà là dịp tốt để làm mới cuộc sống ('日常生活を更生させるよいきっかけ'), nhưng bản thân tác giả dù chuyển nhà nhiều lần suốt mấy chục năm vẫn không tận dụng được cơ hội đó mà cứ vác đồ nặng theo mãi -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m8_49",
+    "passages": [
+      {
+        "text": "いま人間の欲望がいろいろと問題になっているのは、それが余りにも脹みすぎて、欲望の充足それ自体が目的と化し、本来の意味、つまり私たちの必要を満たし、私たちに心身の安定とやすらぎ(幸福)をもたらす範囲を遥かに逸脱してしまったことにある。\n私たちの多くはこの過度に肥大した欲望ゆえに、日々を楽しく過せるどころか、絶えざる欲求不満に苛まれるという不幸な状態に陥っている。\n（鈴木孝夫『人にはどれだけの物が必要か―ミニマム生活のすすめ』による）"
+      }
+    ],
+    "translation": "Việc ham muốn của con người hiện nay đang trở thành đủ thứ vấn đề là do nó đã phình to quá mức, khiến bản thân việc thỏa mãn ham muốn biến thành mục đích, vượt xa khỏi phạm vi ý nghĩa vốn có – tức là đáp ứng nhu cầu và mang lại sự ổn định, thanh thản cả về thể chất lẫn tinh thần (hạnh phúc) cho chúng ta.\nPhần lớn chúng ta chính vì ham muốn phình đại quá mức này mà chẳng những không thể sống vui vẻ mỗi ngày, lại còn rơi vào trạng thái bất hạnh là luôn bị dằn vặt bởi sự bất mãn không dứt.",
+    "questions": [
+      {
+        "id": "n1_2016_07_m8_49-1",
+        "prompt": "欲望について、筆者はどのように述べているか。",
+        "choices": [
+          "欲望が満たされたため、本当に必要なものがわからなくなっている。",
+          "欲望が簡単に満たされるために、日々の楽しみが失われている。",
+          "欲望が脹みすぎて、欲望を満たすことをあきらめるようになっている。",
+          "欲望が脹みすぎたため、幸福が感じられなくなっている。"
+        ],
+        "answer": "欲望が脹みすぎたため、幸福が感じられなくなっている。",
+        "explanation": "Vì ham muốn phình to quá mức, vượt khỏi giới hạn mang lại hạnh phúc nên con người không thể tận hưởng cuộc sống mà rơi vào trạng thái bất hạnh ('不幸な状態に陥っている') -> lựa chọn 4."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m8_46",
+    "passages": [
+      {
+        "text": "教師＝話す人、生徒＝聞く人という構造が知らず知らずのうちに教室空間にできあがり、そして固定化してしまうのは恐ろしいことではないかと思う。教師が先取りしてしまうことで、生徒が自分自身で考え、解決しようとする芽をつみとってしまう場合がある。\nいつも話し続けるのがコミュニケーションでない。教師側が沈黙し、「待つ」という行為も時には大切であろう。もう少し話したい、と思うところで一歩ひいてみる（注）ことで、相手が言おうとすることを引き出すことができるのである。\n（徳井厚子『日本語教師の「衣」再考―多文化共生への課題』による）\n（注）一歩ひいてみる：ここでは、話すのをやめてみる"
+      }
+    ],
+    "translation": "Tôi nghĩ thật đáng sợ khi cấu trúc 'giáo viên = người nói, học sinh = người nghe' vô tình hình thành rồi cố định hóa trong không gian lớp học. Việc giáo viên nói trước mất phần đôi khi sẽ bóp nghẹt mầm mống tự suy nghĩ và tự giải quyết của học sinh.\nKhông phải cứ nói liên tục mới là giao tiếp. Đôi khi hành động giữ im lặng và 'chờ đợi' từ phía giáo viên cũng rất quan trọng. Ở khoảnh khắc muốn nói thêm chút nữa mà thử lùi lại một bước (ngừng nói), ta mới có thể khơi gợi ra được điều đối phương định nói.",
+    "questions": [
+      {
+        "id": "n1_2016_12_m8_46-1",
+        "prompt": "筆者の考えに合うのはどれか。",
+        "choices": [
+          "教師と生徒が自由に発言し合うことも必要だ。",
+          "教師は生徒の考えを想像するべきだ。",
+          "教師は生徒の発言を待つことも必要だ。",
+          "教師は生徒に沈黙の時間を与えないようにすべきだ。"
+        ],
+        "answer": "教師は生徒の発言を待つことも必要だ。",
+        "explanation": "Tác giả nhấn mạnh hành động giáo viên giữ im lặng và 'chờ đợi' ('「待つ」という行為も時には大切') để khơi gợi điều học sinh muốn nói -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m8_47",
+    "passages": [
+      {
+        "text": "以下は、ある市役所のホームページに掲載されたお知らせである。\n2016年11月1日\nスポーツ課\n市民運動場の予約は、これまで管理事務所窓口で受け付けておりましたが、2017年2月1日よりインターネット上の予約システムでも行うことができるようになります。予約システムの利用は平日、土日祝日を問わず24時間可能で、予約は、窓口での予約と同様に、使用日の一か月前から受け付けます。\n予約システムの利用に際しては、事前に利用者登録が必要となりますので、身分を証明できるものを持って管理事務所窓口にお越しください。\n市民運動場管理事務所 〒002－3833 南松市中央町3－2 中央公園内\n（受付時間：月曜日～金曜日 9：00～17：00）"
+      }
+    ],
+    "translation": "Dưới đây là thông báo được đăng trên trang chủ của một ủy ban thành phố.\nNgày 1 tháng 11 năm 2016\nPhòng Thể thao\nViệc đặt lịch sử dụng Sân vận động công dân từ trước đến nay được tiếp nhận tại quầy văn phòng quản lý, nhưng từ ngày 1 tháng 2 năm 2017 sẽ có thể thực hiện cả trên hệ thống đặt lịch qua Internet. Hệ thống đặt lịch có thể sử dụng 24/24 bất kể ngày thường hay cuối tuần, ngày lễ, và việc đặt lịch cũng tiếp nhận từ 1 tháng trước ngày sử dụng tương tự như đặt tại quầy.\nKhi sử dụng hệ thống đặt lịch cần đăng ký người dùng trước, vì vậy vui lòng mang theo giấy tờ tùy thân đến quầy văn phòng quản lý.\nVăn phòng quản lý Sân vận động công dân 〒002-3833 3-2 Chuo-cho, thành phố Minamimatsu (trong Công viên Chuo)\n(Giờ tiếp nhận: Thứ Hai ~ Thứ Sáu 9:00 ~ 17:00)",
+    "questions": [
+      {
+        "id": "n1_2016_12_m8_47-1",
+        "prompt": "市民運動場の予約について、このお知らせは何を知らせているか。",
+        "choices": [
+          "管理事務所窓口の予約受付時間が変更になること",
+          "管理事務所窓口で利用者登録をすれば、インターネット上で予約ができるようになること",
+          "インターネット上での予約受付時間がこれまでより長くなること",
+          "インターネット上の予約システムの導入により、管理事務所窓口での予約ができなくなること"
+        ],
+        "answer": "管理事務所窓口で利用者登録をすれば、インターネット上で予約ができるようになること",
+        "explanation": "Thông báo cho biết từ 1/2/2017 có thể đặt qua mạng, và để dùng hệ thống đó cần đến quầy văn phòng quản lý đăng ký người dùng trước -> lựa chọn 2."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m8_48",
+    "passages": [
+      {
+        "text": "異文化間での対話を議論するときに、必ずといってよいくらい出てくるのが、価値観の理解と共有である。他者と対話を通して、人間関係を樹立していくには、自己の価値観を保存したままで、他者の価値観を理解するという方略だけでは十分ではない。相互的な働きかけを通じて、何か新たな価値を共有することが要求されるのである。すなわち、自らの価値観を相対化し、新たな価値を対話という共同作業を通して創り上げ、それを共有していく態度が必要なのだ。\n（ARCLE編集委員会・田中茂範・アレン玉井光江・根岸雅史・吉田研作編著『幼児から成人まで一貫した英語教育のための枠組み―ECF - English Curriculum Framework』による）"
+      }
+    ],
+    "translation": "Khi bàn luận về đối thoại liên văn hóa, điều hầu như chắc chắn được nhắc đến là sự thấu hiểu và chia sẻ hệ giá trị. Để thiết lập quan hệ con người thông qua đối thoại với người khác, chỉ riêng chiến lược giữ nguyên hệ giá trị của bản thân rồi thấu hiểu hệ giá trị của người khác là chưa đủ. Điều được đòi hỏi là thông qua tác động qua lại lẫn nhau, hai bên cùng chia sẻ một giá trị mới mẻ nào đó. Nói cách khác, cần có thái độ tương đối hóa hệ giá trị của chính mình, cùng kiến tạo nên giá trị mới thông qua công việc chung mang tên đối thoại, và cùng chia sẻ giá trị đó.",
+    "questions": [
+      {
+        "id": "n1_2016_12_m8_48-1",
+        "prompt": "筆者によると、異文化間で対話を通して人間関係を築く上で最も大切なことは何か。",
+        "choices": [
+          "自己の価値観を理解してもらおうとする態度",
+          "自己の価値観を保ちながら、他者の価値観を理解する態度",
+          "他者と自己の共通の価値観を創り上げていく態度",
+          "他者の価値観の中に自己の価値観との共通点を見つける態度"
+        ],
+        "answer": "他者と自己の共通の価値観を創り上げていく態度",
+        "explanation": "Tác giả khẳng định cần thái độ '新たな価値を対話という共同作業を通して創り上げ、それを共有していく' (cùng tạo dựng giá trị mới qua đối thoại và chia sẻ nó) -> lựa chọn 3."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m8_49",
+    "passages": [
+      {
+        "text": "以下は、劇を作ることを仕事にしている人が書いた文章である。\n僕は「変な人」です。そうでなければ、こんな仕事はしてません。そして僕は「普通の人」です。だからこそこの仕事が成立しています。\n「特別なもの」を生み出そうとするとき、それがどんなふうに特別なのかを「普通」という視点から見極める必要があります。「特別」と「普通」、定規を何度も持ち替えるのです。そのために自分の中の普通さを死守するのです。\n（小林賢太郎『僕がコントや演劇のために考えていること』による）"
+      }
+    ],
+    "translation": "Dưới đây là bài viết của một người làm nghề dàn dựng kịch.\nTôi là một 'người kỳ lạ'. Nếu không thì tôi đã chẳng làm công việc này. Và tôi cũng là một 'người bình thường'. Chính vì thế mà công việc này mới thành hình được.\nKhi muốn tạo ra 'thứ đặc biệt', ta cần phải nhận định xem nó đặc biệt theo cách nào từ góc nhìn 'bình thường'. 'Đặc biệt' và 'bình thường' – ta phải đổi qua đổi lại hai cây thước đo đó nhiều lần. Chính vì thế mà tôi luôn giữ chặt lấy sự bình thường bên trong con người mình.",
+    "questions": [
+      {
+        "id": "n1_2016_12_m8_49-1",
+        "prompt": "この文章で筆者が述べていることは何か。",
+        "choices": [
+          "「普通」という視点がないと、「特別なもの」は作れない。",
+          "「普通の人」が普通のものを作ると、「特別なもの」になる。",
+          "「変な人」が普通のものを作ると、「特別なもの」になる。",
+          "「変な人」の視点でしか、「特別なもの」は作れない。"
+        ],
+        "answer": "「普通」という視点がないと、「特別なもの」は作れない。",
+        "explanation": "Tác giả nhấn mạnh để tạo ra thứ đặc biệt thì cần nhìn nhận nó từ góc nhìn 'bình thường' ('「普通」という視点から見極める必要があります') -> lựa chọn 1."
+      }
+    ],
+    "level": "N1"
   }
 ]

@@ -1258,5 +1258,1685 @@
       "といいましょうか": "nói thế nào nhỉ / có thể ví là ~ chăng."
     },
     "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_26",
+    "sentence": "乗客の減少が続いていた竹山鉄道が、今年の3月31日[ ]廃止された。",
+    "answer": "をもって",
+    "choices": [
+      "を受けて",
+      "を皮切りに",
+      "をピークに",
+      "をもって"
+    ],
+    "grammar": "～をもって",
+    "meaning": "Tuyến đường sắt Takeyama vốn liên tục sụt giảm lượng hành khách đã chính thức bị bãi bỏ vào ngày 31 tháng 3 năm nay.",
+    "explanation": "～をもって: dùng để chỉ mốc thời gian kết thúc hoặc bắt đầu một sự việc mang tính trang trọng, chính thức (như khai mạc, bế mạc, chấm dứt hoạt động).",
+    "choice_meanings": {
+      "を受けて": "tiếp nhận, hưởng ứng theo (tình hình, kết quả).",
+      "を皮切りに": "mở đầu bằng ~ rồi lan rộng ra hàng loạt sự việc tiếp theo.",
+      "をピークに": "lấy ~ làm đỉnh điểm rồi giảm dần.",
+      "をもって": "kể từ (mốc thời gian chính thức kết thúc/bắt đầu)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_27",
+    "sentence": "（ニュースで）\n北川動物園では、連日の猛暑で元気のないペンギンに、せめて気分[ ]南極を感じてもらおうと氷の塊がプレゼントされました。",
+    "answer": "だけでも",
+    "choices": [
+      "のみも",
+      "だけでも",
+      "ですらも",
+      "くらいも"
+    ],
+    "grammar": "せめて～だけでも",
+    "meaning": "(Trong bản tin) Tại sở thú Kitagawa, những tảng băng đã được tặng cho các chú chim cánh cụt đang mệt mỏi vì nắng nóng kéo dài với mong muốn giúp chúng ít nhất cũng cảm nhận được không khí Nam Cực.",
+    "explanation": "せめて～だけでも: \"ít nhất thì cũng chỉ cần ~ thôi cũng được\", thường đi với せめて để thể hiện mức độ tối thiểu mong muốn.",
+    "choice_meanings": {
+      "のみも": "sai cách kết hợp trợ từ (のみ không đi với も như vậy).",
+      "だけでも": "ít nhất là chỉ cần ~ thôi cũng.",
+      "ですらも": "ngay cả ~ cũng (không hợp với せめて).",
+      "くらいも": "sai cách kết hợp tự nhiên trong ngữ cảnh này."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_28",
+    "sentence": "近年、子どもの読書離れが指摘されているが、[ ]子どもの読書量は本当に減っているのだろうか。",
+    "answer": "はたして",
+    "choices": [
+      "かりに",
+      "どうやら",
+      "おそらく",
+      "はたして"
+    ],
+    "grammar": "はたして～だろうか",
+    "meaning": "Gần đây việc trẻ em rời xa sách vở đang bị chỉ ra, nhưng liệu lượng đọc sách của trẻ em có thực sự đang giảm hay không?",
+    "explanation": "はたして: \"liệu rằng, thực sự thì...\", thường đi với câu nghi vấn (～だろうか) để bày tỏ sự hoài nghi hoặc kiểm chứng lại một nhận định.",
+    "choice_meanings": {
+      "かりに": "giả sử như.",
+      "どうやら": "dường như, có vẻ như.",
+      "おそらく": "có lẽ, chắc hẳn.",
+      "はたして": "liệu rằng, thực sự có đúng là."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_29",
+    "sentence": "（メールの終わりに）\nそれでは以上の件につき、引き続きご検討いただければ幸いに[ ]。どうかよろしくお願い申し上げます。",
+    "answer": "存じます",
+    "choices": [
+      "存じます",
+      "あずかります",
+      "頂戴します",
+      "うけたまわります"
+    ],
+    "grammar": "幸いに存じます",
+    "meaning": "(Cuối email) Vậy về vấn đề trên, nếu quý vị tiếp tục xem xét giúp thì tôi lấy làm vinh hạnh lắm. Kính mong quý vị giúp đỡ.",
+    "explanation": "幸いに存じます: cụm kính ngữ (khiêm nhường ngữ của 思います), mang nghĩa \"tôi thấy rất lấy làm may mắn/hân hạnh\".",
+    "choice_meanings": {
+      "存じます": "khiêm nhường ngữ của 思います (nghĩ, cảm thấy).",
+      "あずかります": "giữ hộ, trông nom, đảm nhận.",
+      "頂戴します": "khiêm nhường ngữ của もらいます (nhận).",
+      "うけたまわります": "khiêm nhường ngữ của 聞きます/引き受けます (nghe, tiếp nhận)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_30",
+    "sentence": "（会社で）\nA「あ、その資料はあしたまた使うから、捨てないで[ ]。」\nB「わかった。じゃあ、ファイルに保管するね。」",
+    "answer": "取っといて",
+    "choices": [
+      "取れるって",
+      "取っといて",
+      "取っちゃわないって",
+      "取っとけなくて"
+    ],
+    "grammar": "～ておく（～とく）",
+    "meaning": "(Ở công ty) A: 'À, tài liệu đó ngày mai lại dùng nữa nên đừng vứt mà hãy giữ lại nhé.' B: 'Hiểu rồi. Vậy mình cất vào tập hồ sơ nhé.'",
+    "explanation": "取っといて là dạng nói tắt trong văn nói của 取っておいて (từ động từ 取っておく: giữ lại, để dành sẵn).",
+    "choice_meanings": {
+      "取れるって": "nghe nói là lấy được, sai nghĩa.",
+      "取っといて": "hãy giữ lại sẵn nhé (dạng rút gọn của 取っておいて).",
+      "取っちゃわないって": "sai cấu trúc và nghĩa.",
+      "取っとけなくて": "không thể giữ sẵn được, sai nghĩa."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_31",
+    "sentence": "本サービスを利用される方は、利用規約を[ ]、お申し込みください。",
+    "answer": "ご覧になった上で",
+    "choices": [
+      "ご覧の結果",
+      "ご覧になった結果",
+      "ご覧になった上で",
+      "ご覧くださった上に"
+    ],
+    "grammar": "～た上で",
+    "meaning": "Quý khách sử dụng dịch vụ này vui lòng đăng ký sau khi đã xem qua điều khoản sử dụng.",
+    "explanation": "～た上で: \"sau khi đã làm A thì làm B\" (A là bước chuẩn bị/điều kiện cần trước khi thực hiện B).",
+    "choice_meanings": {
+      "ご覧の結果": "kết quả của việc xem, không hợp ngữ pháp.",
+      "ご覧になった結果": "kết quả sau khi xem (không dùng cho câu mệnh lệnh/đề nghị).",
+      "ご覧になった上で": "sau khi đã xem xong (tôn kính ngữ của 見た上で).",
+      "ご覧くださった上に": "hơn nữa lại còn xem giúp (～上に mang nghĩa cộng thêm, sai ngữ cảnh)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_32",
+    "sentence": "私は映画監督になる夢をかなえるために、一生懸命映像の勉強をしている。絶対に、[ ]終わらせない。",
+    "answer": "夢を夢で",
+    "choices": [
+      "夢に夢を",
+      "夢なら夢と",
+      "夢が夢なら",
+      "夢を夢で"
+    ],
+    "grammar": "NをNで終わらせない",
+    "meaning": "Tôi đang dốc sức học về hình ảnh để biến ước mơ trở thành đạo diễn phim thành hiện thực. Tuyệt đối không để ước mơ chỉ mãi là ước mơ.",
+    "explanation": "夢を夢で終わらせない: cấu trúc \"không để ước mơ kết thúc chỉ với tư cách là một giấc mơ\", trong đó で chỉ trạng thái/phạm vi.",
+    "choice_meanings": {
+      "夢に夢を": "sai trợ từ.",
+      "夢なら夢と": "nếu là mơ thì..., không hợp động từ 終わらせない.",
+      "夢が夢なら": "nếu ước mơ là ước mơ thì..., sai nghĩa.",
+      "夢を夢で": "để ước mơ chỉ dừng lại ở mức là ước mơ."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_33",
+    "sentence": "（会社で）\n田中「ねえ、中村くん。もう遅いし、今日はここまでにしようよ。」\n中村「そうだね。じゃあ、残りはあした[ ]。」\n田中「うん。またあしたがんばろう。」",
+    "answer": "やるとするか",
+    "choices": [
+      "やるとするか",
+      "やりはするから",
+      "やろうとしているか",
+      "やってはいるから"
+    ],
+    "grammar": "～とするか",
+    "meaning": "(Ở công ty) Tanaka: 'Này Nakamura, muộn rồi đấy, hôm nay dừng ở đây thôi.' Nakamura: 'Ừ nhỉ. Vậy phần còn lại để mai làm vậy.' Tanaka: 'Ừ, mai lại cố gắng nhé.'",
+    "explanation": "～とするか: dùng khi người nói tự nhủ hoặc đề xuất nhẹ nhàng một quyết định \"thôi thì làm ~ vậy / quyết định ~ nhé\".",
+    "choice_meanings": {
+      "やるとするか": "thôi thì để mai làm vậy / quyết định mai làm nhé.",
+      "やりはするから": "tuy là có làm nhưng mà..., không hợp.",
+      "やろうとしているか": "đang định làm hay sao, sai nghĩa.",
+      "やってはいるから": "vì đang làm nên, sai nghĩa."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_34",
+    "sentence": "この曲は、失恋で落ち込んで泣いていた私に、また新しい恋をしようと[ ]曲です。",
+    "answer": "思わせてくれた",
+    "choices": [
+      "思われていた",
+      "思わせてくれた",
+      "思わせられた",
+      "思われてならなかった"
+    ],
+    "grammar": "～させてくれる",
+    "meaning": "Bài hát này là bài hát đã khiến cho một người từng suy sụp và khóc vì thất tình như tôi có suy nghĩ sẽ bắt đầu một tình yêu mới.",
+    "explanation": "思わせてくれた (thể sai khiến + てくれる): mang ý nghĩa biết ơn vì điều gì đó đã khiến/giúp cho bản thân nảy sinh suy nghĩ tích cực.",
+    "choice_meanings": {
+      "思われていた": "đã bị nghĩ là (bị động), sai nghĩa.",
+      "思わせてくれた": "đã khiến cho tôi nghĩ rằng (sai khiến mang ơn).",
+      "思わせられた": "bị ép phải nghĩ (sai khiến bị động), không hợp ngữ cảnh tích cực.",
+      "思われてならなかった": "tự nhiên cảm thấy không thể ngừng nghĩ, không đi với 私に."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m5_35",
+    "sentence": "中村「山田さんは本当に猫が好きなんだね。今日のバッグも猫の絵柄だし。」\n山田「うん。でも、あんまり持ち物が猫柄ばかりなんで、家族から『猫好き[ ]だろう。』って言われたりする。」",
+    "answer": "にもほどがある",
+    "choices": [
+      "のかぎりではない",
+      "のことにかぎる",
+      "にもほどがある",
+      "にあるほどでもない"
+    ],
+    "grammar": "～にもほどがある",
+    "meaning": "Nakamura: 'Yamada thích mèo thật đấy nhỉ. Túi hôm nay cũng là họa tiết mèo.' Yamada: 'Ừ. Nhưng vì đồ đạc toàn hình mèo quá nên đôi khi bị gia đình nói là \"Thích mèo thì cũng vừa phải thôi chứ!\"'",
+    "explanation": "～にもほどがある: \"cái gì cũng có giới hạn/chừng mực của nó thôi chứ\", dùng để phê phán hoặc trêu đùa khi ai đó làm gì quá đà.",
+    "choice_meanings": {
+      "のかぎりではない": "không phải là tất cả / không giới hạn ở ~.",
+      "のことにかぎる": "chỉ giới hạn ở chuyện ~.",
+      "にもほどがある": "cũng có chừng mực thôi chứ (quá đà rồi).",
+      "にあるほどでもない": "không đến mức có ở ~."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_26",
+    "sentence": "夏休みに水族館に行ったら、時期[ ]時期だけに親子連れで混雑していた。",
+    "answer": "が",
+    "choices": [
+      "で",
+      "に",
+      "は",
+      "が"
+    ],
+    "grammar": "NがNだけに",
+    "meaning": "Kỳ nghỉ hè đi thủy cung, đúng vào đúng cái thời điểm (nhạy cảm/đông đúc) nên nơi đó chật kín các gia đình đưa con cái đi chơi.",
+    "explanation": "NがNだけに: \"chính vì là (thời điểm/tình huống/người) như thế nên đương nhiên là...\". Cụm 時期が時期だけに nghĩa là \"vì đúng vào cái thời điểm như thế này\".",
+    "choice_meanings": {
+      "で": "sai trợ từ.",
+      "に": "sai trợ từ.",
+      "は": "sai trợ từ.",
+      "が": "trợ từ bắt buộc trong cấu trúc NがNだけに."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_27",
+    "sentence": "北川市では、良好な景観形成を計画的[ ]具体的に進めるために、「北川市景観形成基本方針」を定めています。",
+    "answer": "かつ",
+    "choices": [
+      "かつ",
+      "むしろ",
+      "ついては",
+      "かえって"
+    ],
+    "grammar": "～かつ～",
+    "meaning": "Tại thành phố Kitagawa, để thúc đẩy việc hình thành cảnh quan tốt đẹp một cách có kế hoạch và cụ thể, thành phố đã ban hành 'Phương châm cơ bản về hình thành cảnh quan thành phố Kitagawa'.",
+    "explanation": "かつ: \"đồng thời, và\", dùng để nối hai tính từ/phó từ hoặc mệnh đề cùng chiều bổ sung cho nhau trong văn viết trang trọng.",
+    "choice_meanings": {
+      "かつ": "và, đồng thời (nối hai tính chất song song).",
+      "むしろ": "thà rằng, đúng hơn là.",
+      "ついては": "về việc đó, nhân đây.",
+      "かえって": "trái lại, ngược lại."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_28",
+    "sentence": "3000mを超える冬山に、十分な装備もなく単独で登るのは、[ ]極まりない行為だ。",
+    "answer": "危険",
+    "choices": [
+      "危険",
+      "危険の",
+      "危険な",
+      "危険に"
+    ],
+    "grammar": "Na（bỏ な）＋極まりない",
+    "meaning": "Việc leo ngọn núi mùa đông cao hơn 3000m một mình mà không có trang bị đầy đủ là một hành động vô cùng nguy hiểm.",
+    "explanation": "～極まりない: \"vô cùng, cực kỳ ~\". Đi sau tính từ đuôi な ở dạng gốc (bỏ な).",
+    "choice_meanings": {
+      "危険": "dạng đúng khi kết hợp với 極まりない.",
+      "危険の": "sai cách kết hợp.",
+      "危険な": "thừa な khi đứng trước 極まりない.",
+      "危険に": "sai cách kết hợp."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_29",
+    "sentence": "景気は徐々に回復してきていると言われるが、私には一時的な現象のように[ ]。",
+    "answer": "思われる",
+    "choices": [
+      "思う",
+      "思っている",
+      "思われる",
+      "思わせる"
+    ],
+    "grammar": "～ように思われる",
+    "meaning": "Người ta nói kinh tế đang dần phục hồi, nhưng đối với tôi thì có vẻ như đó chỉ là một hiện tượng nhất thời.",
+    "explanation": "私には～ように思われる: \"đối với tôi thì tự nhiên có cảm giác/nghĩ rằng ~\" (dùng thể tự phát 思われる đi với 私には).",
+    "choice_meanings": {
+      "思う": "chủ động nghĩ (không tự nhiên với 私には).",
+      "思っている": "đang nghĩ (không đi với 私には).",
+      "思われる": "cảm thấy như là (tự phát, phù hợp nhất với 私には).",
+      "思わせる": "khiến cho người khác nghĩ (sai khiến), sai nghĩa."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_30",
+    "sentence": "新幹線の新型車両が初めて一般に公開される[ ]、鉄道ファンの私としては、見に行かないわけにはいかない。",
+    "answer": "とあっては",
+    "choices": [
+      "にあってか",
+      "とあっては",
+      "になっては",
+      "となっては"
+    ],
+    "grammar": "～とあっては",
+    "meaning": "Vì là dịp đoàn tàu Shinkansen mẫu mới lần đầu tiên được công bố rộng rãi, nên với tư cách là một người hâm mộ đường sắt, tôi không thể không đi xem được.",
+    "explanation": "～とあっては: \"nếu là trường hợp đặc biệt như ~ thì (tất nhiên phải làm gì đó)\".",
+    "choice_meanings": {
+      "にあってか": "không có cấu trúc này.",
+      "とあっては": "nếu đã là dịp/tình huống ~ thì.",
+      "になっては": "khi đã trở thành ~ thì.",
+      "となっては": "khi đã đến nước/trở thành ~ thì (thường mang nghĩa tiêu cực/bất khả kháng)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_31",
+    "sentence": "自分ではそんなに短気ではないと思っているが、友達に[ ]、私はけっこう怒りっぽいらしい。",
+    "answer": "言わせると",
+    "choices": [
+      "言われれば",
+      "言われたら",
+      "言わせると",
+      "言わせて"
+    ],
+    "grammar": "Nに言わせると（言わせれば）",
+    "meaning": "Tự bản thân tôi thấy mình không nóng tính lắm đâu, nhưng theo lời bạn bè nói thì có vẻ tôi khá là dễ nổi cáu.",
+    "explanation": "Nに言わせると: \"theo như lời của N nói / đứng từ góc nhìn của N mà nói thì...\".",
+    "choice_meanings": {
+      "言われれば": "nếu bị nói thì (không hợp vế sau らしい).",
+      "言われたら": "nếu bị nói thì.",
+      "言わせると": "theo như lời ai đó nhận xét thì.",
+      "言わせて": "sai dạng kết hợp."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_32",
+    "sentence": "昨日行った蕎麦屋は、たくさん人が並んでいたので[ ]、意外にもすぐに席に案内された。",
+    "answer": "待たされるかと思いきや",
+    "choices": [
+      "待たされたかと思えば",
+      "待たされることと思い",
+      "待たされるかと思いきや",
+      "待たされたことと思うが"
+    ],
+    "grammar": "～かと思いきや",
+    "meaning": "Quán mì Soba tôi đến hôm qua có rất nhiều người xếp hàng nên cứ tưởng sẽ phải chờ lâu, ai ngờ lại được dẫn vào bàn ngay lập tức.",
+    "explanation": "～かと思いきや: \"cứ tưởng là ~ nhưng hóa ra lại hoàn toàn trái ngược với dự đoán\".",
+    "choice_meanings": {
+      "待たされたかと思えば": "vừa mới tưởng bị bắt chờ (không dùng cho nghĩa bất ngờ trái ngược như thế này).",
+      "待たされることと思い": "nghĩ rằng sẽ bị bắt chờ (không mang sắc thái bất ngờ mạnh).",
+      "待たされるかと思いきや": "cứ tưởng sẽ phải chờ nhưng ai ngờ.",
+      "待たされたことと思うが": "chắc là đã phải chờ nhưng (sai thì)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_33",
+    "sentence": "企画立案というのは苦しい作業だが、自分の案が採用された時のうれしさ[ ]。",
+    "answer": "といったらない",
+    "choices": [
+      "といったらない",
+      "にすぎない",
+      "ほどのことではない",
+      "ともかぎらない"
+    ],
+    "grammar": "～といったらない",
+    "meaning": "Việc lên kế hoạch là một công việc vất vả, nhưng niềm vui khi phương án của mình được thông qua thì thật không gì diễn tả nổi.",
+    "explanation": "～といったらない: \"không có gì sánh bằng / không thể diễn tả hết được\" (nhấn mạnh mức độ cảm xúc cực đại).",
+    "choice_meanings": {
+      "といったらない": "cực kỳ, không gì diễn tả nổi.",
+      "にすぎない": "chỉ là ~ mà thôi.",
+      "ほどのことではない": "không đến mức phải ~.",
+      "ともかぎらない": "chưa chắc đã là ~."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_34",
+    "sentence": "店員「アルバイトの太田さんのことなんですが、仕事中におしゃべりが多くて困っているんです。店長から一言[ ]。」\n店長「わかった。後で注意しておくよ。」",
+    "answer": "おっしゃってくださいませんか",
+    "choices": [
+      "伺いたいのですが",
+      "お聞きになるでしょうか",
+      "申し上げてもよろしいですか",
+      "おっしゃってくださいませんか"
+    ],
+    "grammar": "おっしゃってくださいませんか",
+    "meaning": "Nhân viên: 'Về chuyện của bạn Ota làm thêm, trong giờ làm việc bạn ấy nói chuyện nhiều quá khiến tụi em rất khó xử. Quản lý nói giúp một câu được không ạ?' Quản lý: 'Tôi hiểu rồi. Lát nữa tôi sẽ nhắc nhở.'",
+    "explanation": "おっしゃってくださいませんか: nhờ cấp trên nói hộ một lời (tôn kính ngữ của 言ってくれませんか).",
+    "choice_meanings": {
+      "伺いたいのですが": "tôi muốn hỏi thăm (khiêm nhường ngữ), không hợp.",
+      "お聞きになるでしょうか": "ngài sẽ nghe chứ (tôn kính ngữ), sai nghĩa.",
+      "申し上げてもよろしいですか": "tôi xin phép nói được không (khiêm nhường ngữ), sai người thực hiện.",
+      "おっしゃってくださいませんか": "ngài vui lòng nói giúp một lời được không ạ."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m5_35",
+    "sentence": "友達からコンサートのチケットをもらったが、仕事で忙しく、行けそうにないので、[ ]と悩んでいる。",
+    "answer": "どうしたものか",
+    "choices": [
+      "どうなったのか",
+      "どうしたものか",
+      "どうなっているか",
+      "どうしていることか"
+    ],
+    "grammar": "どうしたものか",
+    "meaning": "Tôi được bạn tặng vé xem hòa nhạc nhưng vì bận việc có vẻ không đi được, nên đang băn khoăn không biết phải làm sao đây.",
+    "explanation": "どうしたものか: \"biết làm sao bây giờ / nên xử lý thế nào đây\", biểu thị sự phân vân, lúng túng trước một vấn đề.",
+    "choice_meanings": {
+      "どうなったのか": "đã trở nên thế nào rồi.",
+      "どうしたものか": "nên làm thế nào bây giờ.",
+      "どうなっているか": "đang diễn ra thế nào.",
+      "どうしていることか": "không biết đang làm gì (thường lo lắng cho người ở xa)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_26",
+    "sentence": "父は仕事が生きがいで、定年後も[ ]かぎりは働きたいと言っている。",
+    "answer": "働ける",
+    "choices": [
+      "働けず",
+      "働いた",
+      "働こう",
+      "働ける"
+    ],
+    "grammar": "～かぎりは",
+    "meaning": "Bố tôi coi công việc là lẽ sống và nói rằng ngay cả sau khi nghỉ hưu, chừng nào còn có thể làm việc được thì bố vẫn muốn làm.",
+    "explanation": "働けるかぎりは: \"chừng nào còn có thể làm việc được thì...\". かぎりは đi với động từ khả năng hoặc trạng thái.",
+    "choice_meanings": {
+      "働けず": "không thể làm việc (không đi với かぎりは).",
+      "働いた": "đã làm việc (sai thì/nghĩa).",
+      "働こう": "thể ý chí (không đi với かぎりは).",
+      "働ける": "có thể làm việc."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_27",
+    "sentence": "周囲からどのような批判を[ ]、自らの考えを最後まで貫くべきだ。",
+    "answer": "浴びようとも",
+    "choices": [
+      "浴びたといえば",
+      "浴びたにもかかわらず",
+      "浴びようとも",
+      "浴びようにも"
+    ],
+    "grammar": "疑問詞＋Vようとも",
+    "meaning": "Dù có phải hứng chịu bất kỳ lời chỉ trích nào từ xung quanh đi chăng nữa, vẫn nên giữ vững suy nghĩ của bản thân đến cùng.",
+    "explanation": "どのような～ようとも: \"dù có ~ thế nào đi chăng nữa\".",
+    "choice_meanings": {
+      "浴びたといえば": "nếu nói là đã hứng chịu thì.",
+      "浴びたにもかかわらず": "mặc dù đã hứng chịu (không đi với どのような).",
+      "浴びようとも": "dù có hứng chịu đi chăng nữa.",
+      "浴びようにも": "muốn hứng chịu cũng không thể (～ようにも～ない)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_28",
+    "sentence": "テニスの木村健一選手は、おととしの全日本大会優勝[ ]、競技から離れていたが、昨日、正式に引退を表明した。",
+    "answer": "を最後に",
+    "choices": [
+      "を最後に",
+      "を皮切りに",
+      "にあたって",
+      "に沿って"
+    ],
+    "grammar": "～を最後に",
+    "meaning": "Tuyển thủ quần vợt Kenichi Kimura đã rời xa thi đấu kể từ sau lần vô địch giải toàn quốc năm kia, và hôm qua anh đã chính thức tuyên bố giải nghệ.",
+    "explanation": "～を最後に: \"lấy ~ làm lần cuối cùng rồi sau đó không còn nữa\".",
+    "choice_meanings": {
+      "を最後に": "lấy ~ làm lần cuối cùng.",
+      "を皮切りに": "mở đầu bằng ~ rồi tiếp nối liên tục.",
+      "にあたって": "nhân dịp, trước khi bước vào ~.",
+      "に沿って": "dọc theo, tuân theo."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_29",
+    "sentence": "部下「課長、W社から納期を一週間早めてほしいという連絡があったんですが。」\n課長「え、納期の日程を設定したのはあっちだろう。[ ]、納期まで2週間の今になって、早めろと言うなんて勝手過ぎる。どういうことなんだ。」",
+    "answer": "それを",
+    "choices": [
+      "実は",
+      "というのは",
+      "ただし",
+      "それを"
+    ],
+    "grammar": "それを",
+    "meaning": "Cấp dưới: 'Trưởng phòng, công ty W vừa liên hệ muốn đẩy sớm thời hạn giao hàng lên một tuần ạ.' Trưởng phòng: 'Hả, chính bên họ là người đặt ra lịch giao hàng mà. Vậy mà đến tận bây giờ chỉ còn 2 tuần nữa lại bảo đẩy sớm lên thì quá tùy tiện. Là sao chứ?'",
+    "explanation": "それを: liên từ mang nghĩa \"thế mà, ấy vậy mà\", thể hiện sự bất bình trước hành động trái ngược với sự việc trước đó.",
+    "choice_meanings": {
+      "実は": "thực ra là.",
+      "というのは": "lý do là bởi vì.",
+      "ただし": "tuy nhiên (nêu điều kiện ngoại lệ).",
+      "それを": "thế mà, vậy mà (nhấn mạnh sự vô lý)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_30",
+    "sentence": "母「たかし、宿題は終わったの？」\nたかし「まだ終わってない。今日の宿題、難しくて、全然[ ]。」",
+    "answer": "わかんないんだもん",
+    "choices": [
+      "わかんないんだもん",
+      "わかんないもんか",
+      "わかんないんだっけ",
+      "わかんないからって"
+    ],
+    "grammar": "～んだもん",
+    "meaning": "Mẹ: 'Takashi, con làm xong bài tập về nhà chưa?' Takashi: 'Chưa xong ạ. Bài tập hôm nay khó quá, con chẳng hiểu gì hết trơn á.'",
+    "explanation": "～んだもん (～のだもの): cách nói nũng nịu hoặc thanh minh lý do trong văn nói thân mật (thường dùng bởi trẻ em hoặc phụ nữ).",
+    "choice_meanings": {
+      "わかんないんだもん": "tại vì chẳng hiểu gì cả mà (giải thích lý do nũng nịu).",
+      "わかんないもんか": "làm gì có chuyện không hiểu (phủ định mạnh), sai nghĩa.",
+      "わかんないんだっけ": "hình như không hiểu phải không (hỏi xác nhận lại ký ức).",
+      "わかんないからって": "dẫu nói là không hiểu đi nữa thì (lửng câu, sai ngữ cảnh)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_31",
+    "sentence": "新市長に当選した上田氏は「選挙中に掲げた政策を、市長として私自らが先頭に立って実行して[ ]。」と決意を述べた。",
+    "answer": "まいります",
+    "choices": [
+      "まいります",
+      "願います",
+      "いたします",
+      "頂戴します"
+    ],
+    "grammar": "～てまいります",
+    "meaning": "Ông Ueda vừa đắc cử thị trưởng mới đã bày tỏ quyết tâm: 'Với tư cách là thị trưởng, chính tôi sẽ đi đầu thực hiện các chính sách đã đề ra trong suốt thời gian tranh cử.'",
+    "explanation": "実行してまいります: dạng khiêm nhường/lịch sự của 実行していきます, thể hiện quyết tâm tiếp tục làm gì đó từ hiện tại hướng về tương lai.",
+    "choice_meanings": {
+      "まいります": "khiêm nhường ngữ của いきます (tiếp tục hướng tới tương lai).",
+      "願います": "xin, mong muốn.",
+      "いたします": "khiêm nhường ngữ của します (không nối sau Vて).",
+      "頂戴します": "khiêm nhường ngữ của もらいます."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_32",
+    "sentence": "最先端の実験設備を持ったABC研究所の研究施設は、日本一[ ]だろう。",
+    "answer": "といっても過言ではない",
+    "choices": [
+      "の疑いがある",
+      "を余儀なくさせる",
+      "よりほかはない",
+      "といっても過言ではない"
+    ],
+    "grammar": "～といっても過言ではない",
+    "meaning": "Cơ sở nghiên cứu của Viện nghiên cứu ABC sở hữu trang thiết bị thí nghiệm tối tân nhất, có thể nói là số một Nhật Bản cũng không ngoa.",
+    "explanation": "～といっても過言ではない: \"dù có nói là ~ cũng không hề quá lời\".",
+    "choice_meanings": {
+      "の疑いがある": "có nghi ngờ là (thường dùng cho tội phạm, bệnh tật).",
+      "を余儀なくさせる": "buộc phải (làm điều không muốn).",
+      "よりほかはない": "chỉ còn cách ~ (đi sau động từ thể từ điển).",
+      "といっても過言ではない": "nói là ~ cũng không ngoa."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_33",
+    "sentence": "課題の締め切り前になると、もっと時間があればと思うが、[ ]、きっと遊んでしまうのだろうとも思う。",
+    "answer": "あったらあったで",
+    "choices": [
+      "あるにはあるが",
+      "あったらあったで",
+      "あるとないとでは",
+      "あったりなかったりで"
+    ],
+    "grammar": "～たら～たで",
+    "meaning": "Cứ đến trước hạn nộp bài tập là tôi lại ước gì có thêm thời gian, nhưng nghĩ lại thì nếu có thật rồi chắc tôi cũng lại mải chơi thôi.",
+    "explanation": "あったらあったで: \"nếu có thật đi chăng nữa thì (lại nảy sinh vấn đề/kết quả khác theo tình huống đó)\".",
+    "choice_meanings": {
+      "あるにはあるが": "có thì đúng là có nhưng mà.",
+      "あったらあったで": "nếu có thì chắc lại (chơi thôi).",
+      "あるとないとでは": "giữa việc có và không có thì.",
+      "あったりなかったりで": "lúc có lúc không."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_34",
+    "sentence": "子供サッカー教室に、プロサッカー選手の上田幸太が参加した。上田選手が来ることは参加者には[ ]突然の登場にみんな驚いていた。",
+    "answer": "知らされておらず",
+    "choices": [
+      "知られつつも",
+      "知らされておらず",
+      "知らされていないと",
+      "知られたためか"
+    ],
+    "grammar": "～ておらず",
+    "meaning": "Cầu thủ bóng đá chuyên nghiệp Kota Ueda đã tham gia lớp học bóng đá trẻ em. Vì các học viên không hề được thông báo trước về việc cầu thủ Ueda sẽ đến nên ai nấy đều ngạc nhiên trước sự xuất hiện đột ngột này.",
+    "explanation": "知らされておらず: dạng phủ định văn viết của 知らされていなくて (không được thông báo cho biết), nối nguyên nhân dẫn đến sự ngạc nhiên ở vế sau.",
+    "choice_meanings": {
+      "知られつつも": "mặc dù được biết đến nhưng.",
+      "知らされておらず": "không được thông báo cho biết nên.",
+      "知らされていないと": "nếu không được thông báo thì (sai nghĩa).",
+      "知られたためか": "có lẽ vì bị biết nên."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m5_35",
+    "sentence": "今回の最優秀作品に対して、審査員たちは、「こんな瞬間を写真に収めることができたなんて、まさに奇跡[ ]」と絶賛している。",
+    "answer": "としか言いようがない",
+    "choices": [
+      "とでも言えばいい",
+      "とすら言おうとしない",
+      "としか言いようがない",
+      "と言ってもしかたがない"
+    ],
+    "grammar": "～としか言いようがない",
+    "meaning": "Đối với tác phẩm xuất sắc nhất lần này, ban giám khảo hết lời khen ngợi: 'Có thể ghi lại khoảnh khắc như thế này vào bức ảnh, quả thực chỉ có thể nói là kỳ tích thôi.'",
+    "explanation": "～としか言いようがない: \"không còn cách nào diễn tả khác ngoài ~ / chỉ có thể nói là ~\".",
+    "choice_meanings": {
+      "とでも言えばいい": "cứ nói đại là ~ là được.",
+      "とすら言おうとしない": "thậm chí còn không định nói là ~.",
+      "としか言いようがない": "chỉ có thể nói là ~ (nhấn mạnh mức độ tuyệt đối).",
+      "と言ってもしかたがない": "có nói là ~ cũng chẳng ích gì."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_26",
+    "sentence": "この島では、春になると、花[ ]花が一斉に咲いて、島全体を埋め尽くします。",
+    "answer": "という",
+    "choices": [
+      "だの",
+      "との",
+      "なり",
+      "という"
+    ],
+    "grammar": "NというN",
+    "meaning": "Ở hòn đảo này, cứ đến mùa xuân là mọi loài hoa đều đồng loạt nở rộ, phủ kín cả hòn đảo.",
+    "explanation": "NというN: lặp lại cùng một danh từ để nhấn mạnh \"toàn bộ, tất cả mọi ~ không sót một thứ nào\" (花という花 = tất cả các loài hoa).",
+    "choice_meanings": {
+      "だの": "nào là ~ nào là ~.",
+      "との": "với ~.",
+      "なり": "hoặc là, ngay khi.",
+      "という": "nối hai danh từ giống nhau để chỉ toàn bộ (花という花)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_27",
+    "sentence": "うちの猫は、カメラを向けると逃げてしまう。[ ]カメラのレンズが怖いようだ。",
+    "answer": "どうやら",
+    "choices": [
+      "まさか",
+      "なんて",
+      "どうやら",
+      "かえって"
+    ],
+    "grammar": "どうやら～ようだ",
+    "meaning": "Con mèo nhà tôi hễ cứ hướng máy ảnh về phía nó là nó lại chạy mất. Có vẻ như nó sợ ống kính máy ảnh.",
+    "explanation": "どうやら～ようだ: \"dường như, có vẻ như là...\" (suy đoán dựa trên tình huống quan sát được).",
+    "choice_meanings": {
+      "まさか": "chẳng lẽ nào, không thể nào.",
+      "なんて": "sao mà, thật là.",
+      "どうやら": "dường như, có vẻ như.",
+      "かえって": "trái lại, ngược lại."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_28",
+    "sentence": "今年は、景気の回復傾向[ ]、大企業を中心に給与の支給額が増えると見込まれている。",
+    "answer": "を受けて",
+    "choices": [
+      "に限って",
+      "を受けて",
+      "にわたって",
+      "を含めて"
+    ],
+    "grammar": "～を受けて",
+    "meaning": "Năm nay, trước xu hướng phục hồi của nền kinh tế, mức chi trả lương dự kiến sẽ tăng lên chủ yếu tại các doanh nghiệp lớn.",
+    "explanation": "～を受けて: \"tiếp nhận / trước (tình hình, kết quả, chỉ thị...) mà có diễn biến tiếp theo\".",
+    "choice_meanings": {
+      "に限って": "chỉ riêng ~ là.",
+      "を受けて": "trước (xu hướng/tình hình đó), tiếp nhận.",
+      "にわたって": "trải dài suốt (thời gian, phạm vi).",
+      "を含めて": "bao gồm cả ~."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_29",
+    "sentence": "普段はLサイズを着ているのに、間違えてMサイズのTシャツを買ってしまった。でも、着てみたら、少しきついが、Mサイズも[ ]。",
+    "answer": "着られなくはなかった",
+    "choices": [
+      "着られなくはなかった",
+      "着られもしなかった",
+      "着られてはならなかった",
+      "着るに着られなかった"
+    ],
+    "grammar": "～なくはない",
+    "meaning": "Bình thường tôi mặc cỡ L nhưng lại lỡ mua nhầm áo phông cỡ M. Thế nhưng khi mặc thử thì dù hơi chật một chút nhưng cỡ M cũng không phải là không mặc được.",
+    "explanation": "着られなくはなかった (phủ định kép): \"không phải là không thể mặc được\" (tuy hơi chật nhưng vẫn mặc được).",
+    "choice_meanings": {
+      "着られなくはなかった": "không phải là không mặc được.",
+      "着られもしなかった": "đến mặc cũng không mặc được.",
+      "着られてはならなかった": "không được phép mặc.",
+      "着るに着られなかった": "muốn mặc cũng không sao mặc được."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_30",
+    "sentence": "（ホテルのホームページで）\nこのページでは、当ホテルにご宿泊いただいたお客様から[ ]ご意見、ご感想を掲載しております。",
+    "answer": "頂戴した",
+    "choices": [
+      "なさった",
+      "差し上げた",
+      "頂戴した",
+      "おいでくださった"
+    ],
+    "grammar": "頂戴する",
+    "meaning": "(Trên trang web của khách sạn) Tại trang này, chúng tôi đăng tải những ý kiến và cảm nhận mà chúng tôi đã nhận được từ quý khách lưu trú tại khách sạn.",
+    "explanation": "お客様から頂戴した: \"nhận được từ quý khách\" (頂戴する là khiêm nhường ngữ của もらう).",
+    "choice_meanings": {
+      "なさった": "tôn kính ngữ của した (làm).",
+      "差し上げた": "khiêm nhường ngữ của あげた (tặng cho).",
+      "頂戴した": "khiêm nhường ngữ của もらった (nhận được).",
+      "おいでくださった": "tôn kính ngữ của 来てくれた (đã đến)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_31",
+    "sentence": "悪いと思うなら素直に「ごめん」と[ ]、弟はそれができなくて、すぐ言い訳する。",
+    "answer": "謝ればいいものを",
+    "choices": [
+      "謝ろうとしないのだから",
+      "謝っているところに",
+      "謝ればいいものを",
+      "謝らないかぎりは"
+    ],
+    "grammar": "～ばいいものを",
+    "meaning": "Nếu thấy có lỗi thì cứ thành thật xin lỗi một câu 'em xin lỗi' là xong rồi, thế mà thằng em tôi chẳng làm được như vậy mà toàn biện minh ngay lập tức.",
+    "explanation": "～ばいいものを: \"lẽ ra chỉ cần làm ~ là được rồi, thế mà lại không làm...\" (bày tỏ sự trách móc, tiếc nuối).",
+    "choice_meanings": {
+      "謝ろうとしないのだから": "bởi vì không chịu xin lỗi nên.",
+      "謝っているところに": "đúng lúc đang xin lỗi thì.",
+      "謝ればいいものを": "lẽ ra xin lỗi là được rồi thế mà.",
+      "謝らないかぎりは": "chừng nào còn không xin lỗi thì."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_32",
+    "sentence": "私が小学校に[ ]のころ、父とどこか大きな川へ釣りに行った記憶がある。",
+    "answer": "入るか入らないか",
+    "choices": [
+      "入ろうが入るまいが",
+      "入るか入らないか",
+      "入っていてもいなくても",
+      "入るにしても入らないにしても"
+    ],
+    "grammar": "VるかVないかのころ",
+    "meaning": "Tôi nhớ hồi mình sắp sửa hoặc vừa mới vào tiểu học, tôi đã cùng bố đi câu cá ở một con sông lớn nào đó.",
+    "explanation": "入るか入らないかのころ: \"khoảng thời gian giáp ranh giữa việc đã vào hay chưa vào tiểu học\".",
+    "choice_meanings": {
+      "入ろうが入るまいが": "dù có vào hay không vào đi nữa.",
+      "入るか入らないか": "vừa mới/xấp xỉ thời điểm vào (giáp ranh).",
+      "入っていてもいなくても": "dù có đang vào hay không.",
+      "入るにしても入らないにしても": "cho dù là vào hay không vào."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_33",
+    "sentence": "バスの窓から大きな虹が見えたので写真を撮った。山道を走るバスに[ ]けっこう良く撮れていた。",
+    "answer": "揺られながらにしては",
+    "choices": [
+      "揺られながらにしては",
+      "揺られながらとなれば",
+      "揺られっぱなしなのか",
+      "揺られっぱなしだとは"
+    ],
+    "grammar": "～にしては",
+    "meaning": "Thấy cầu vồng lớn qua cửa sổ xe buýt nên tôi đã chụp ảnh. So với việc chụp trong lúc đang bị rung lắc trên xe buýt chạy đường núi thì bức ảnh chụp ra khá đẹp.",
+    "explanation": "～にしては: \"so với (điều kiện bất lợi/tiêu chuẩn đó) thì kết quả lại khác hẳn/tốt hơn mong đợi\".",
+    "choice_meanings": {
+      "揺られながらにしては": "so với việc vừa bị rung lắc trên xe thì.",
+      "揺られながらとなれば": "nếu trở thành tình huống vừa bị rung lắc thì.",
+      "揺られっぱなしなのか": "liệu có phải bị rung lắc suốt không.",
+      "揺られっぱなしだとは": "thật bất ngờ là bị rung lắc suốt."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_34",
+    "sentence": "試合後、木村選手は、「絶対に勝ちたい相手だっただけに、大事な場面でのミスが[ ]」とコメントした。",
+    "answer": "悔やまれてならない",
+    "choices": [
+      "悔やまないようにする",
+      "悔やんでばかりだ",
+      "悔やむべきではない",
+      "悔やまれてならない"
+    ],
+    "grammar": "～てならない",
+    "meaning": "Sau trận đấu, tuyển thủ Kimura bình luận: 'Chính vì đó là đối thủ mà tôi rất muốn thắng nên tôi vô cùng hối tiếc về sai lầm ở thời khắc quan trọng.'",
+    "explanation": "悔やまれてならない (từ động từ tự phát + てならない): \"vô cùng hối tiếc, cảm giác hối tiếc dâng trào không dứt\".",
+    "choice_meanings": {
+      "悔やまないようにする": "cố gắng không hối tiếc.",
+      "悔やんでばかりだ": "chỉ toàn hối tiếc thôi.",
+      "悔やむべきではない": "không nên hối tiếc.",
+      "悔やまれてならない": "vô cùng hối tiếc không nguôi."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m5_35",
+    "sentence": "夫「見て。実家から米が届いたよ。」\n妻「わあ、すごい。これだけたくさんあれば、私たち、当分お米は[ ]ね」",
+    "answer": "買わなくて済みそうだ",
+    "choices": [
+      "買ってきてはないんだ",
+      "買ったきりになってる",
+      "買わなくて済みそうだ",
+      "買うつもりじゃなかった"
+    ],
+    "grammar": "～なくて済む",
+    "meaning": "Chồng: 'Xem này. Gạo từ nhà bố mẹ gửi lên rồi đấy.' Vợ: 'Oa, tuyệt quá. Có nhiều thế này thì trong một thời gian dài chúng mình có vẻ không cần phải mua gạo nữa nhỉ.'",
+    "explanation": "買わなくて済みそうだ: \"có vẻ sẽ không cần phải mua mà vẫn ổn\" (～なくて済む = không phải làm việc gì đó).",
+    "choice_meanings": {
+      "買ってきてはないんだ": "sai ngữ pháp và nghĩa.",
+      "買ったきりになってる": "mua xong rồi để nguyên đó không dùng.",
+      "買わなくて済みそうだ": "có vẻ không cần phải mua nữa.",
+      "買うつもりじゃなかった": "đã không định mua."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_26",
+    "sentence": "世間はオリンピックの話題で盛り上がっているが、私はオリンピックには[ ]興味がない。",
+    "answer": "まるで",
+    "choices": [
+      "とうとう",
+      "まるで",
+      "二度と",
+      "たとえ"
+    ],
+    "grammar": "まるで～ない",
+    "meaning": "Xã hội đang sôi nổi với chủ đề Thế vận hội, nhưng tôi thì hoàn toàn không có chút hứng thú nào với Thế vận hội.",
+    "explanation": "まるで～ない: \"hoàn toàn không ~ chút nào\" (phó từ nhấn mạnh phủ định).",
+    "choice_meanings": {
+      "とうとう": "cuối cùng thì.",
+      "まるで": "hoàn toàn (khi đi với phủ định).",
+      "二度と": "không bao giờ ~ lần thứ hai nữa.",
+      "たとえ": "cho dù (đi với ～ても)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_27",
+    "sentence": "みんな「幸せになりたい。」と言うが、そもそも何[ ]幸せとするのだろうか。",
+    "answer": "をもって",
+    "choices": [
+      "にむけて",
+      "をめぐって",
+      "をもって",
+      "につれて"
+    ],
+    "grammar": "何をもって～とするか",
+    "meaning": "Mọi người đều nói 'Tôi muốn trở nên hạnh phúc', nhưng rốt cuộc thì lấy điều gì để coi là hạnh phúc đây?",
+    "explanation": "何をもって～とする: \"lấy cái gì làm cơ sở/tiêu chuẩn để coi là ~\".",
+    "choice_meanings": {
+      "にむけて": "hướng tới.",
+      "をめぐって": "xoay quanh (vấn đề tranh cãi).",
+      "をもって": "lấy ~ làm (cơ sở, phương tiện, tiêu chuẩn).",
+      "につれて": "càng ~ thì càng."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_28",
+    "sentence": "（女優に対するインタビューで）\nA「女優になろうと思われたきっかけは何だったんですか。」\nB「高校生のときに初めて見たお芝居に感動して、女優になろうと決めたんです。あのときあのお芝居を[ ]、女優になることはなかったと思います。」",
+    "answer": "見ていなければ",
+    "choices": [
+      "見たとしたら",
+      "見ようが",
+      "見なかったにしろ",
+      "見ていなければ"
+    ],
+    "grammar": "～ていなければ",
+    "meaning": "(Trong buổi phỏng vấn nữ diễn viên) A: 'Cơ duyên nào khiến chị nghĩ đến việc trở thành diễn viên vậy?' B: 'Hồi cấp ba, khi lần đầu tiên xem kịch tôi đã rất xúc động và quyết định trở thành diễn viên. Tôi nghĩ nếu lúc đó không xem vở kịch ấy thì đã không trở thành diễn viên rồi.'",
+    "explanation": "見ていなければ～なかったと思う: câu điều kiện giả định trái với sự thật trong quá khứ \"nếu lúc đó đã không xem thì đã không...\".",
+    "choice_meanings": {
+      "見たとしたら": "giả sử nếu đã xem thì.",
+      "見ようが": "dù có xem đi nữa.",
+      "見なかったにしろ": "cho dù là đã không xem đi nữa.",
+      "見ていなければ": "nếu lúc đó đã không xem thì."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_29",
+    "sentence": "調査の結果、南北川の水質汚染の原因はA社の工場にあることが明らかになったにもかかわらず、A社は決してそれを[ ]。",
+    "answer": "認めようとはしなかった",
+    "choices": [
+      "認めるほかはなかった",
+      "認めないでもなかった",
+      "認めようとはしなかった",
+      "認めねばならなかった"
+    ],
+    "grammar": "～ようとはしない",
+    "meaning": "Mặc dù kết quả điều tra đã làm rõ nguyên nhân ô nhiễm nguồn nước sông Nanboku là do nhà máy của công ty A, công ty A vẫn nhất quyết không chịu thừa nhận điều đó.",
+    "explanation": "決して～ようとはしなかった: \"nhất quyết không có ý định/không chịu thừa nhận\".",
+    "choice_meanings": {
+      "認めるほかはなかった": "chỉ còn cách thừa nhận (trái nghĩa với にかかわらず).",
+      "認めないでもなかった": "cũng không hẳn là không thừa nhận.",
+      "認めようとはしなかった": "nhất quyết không chịu thừa nhận.",
+      "認めねばならなかった": "đã phải thừa nhận."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_30",
+    "sentence": "学生時代によく通ったこの喫茶店に来ると、あのころのことが昨日のことのように[ ]。",
+    "answer": "思い出される",
+    "choices": [
+      "思い出される",
+      "思い出す",
+      "思い出すだろう",
+      "思い出させた"
+    ],
+    "grammar": "体自発 ～られる",
+    "meaning": "Hễ cứ đến quán cà phê mà thời sinh viên tôi hay lui tới này là những chuyện ngày ấy lại tự nhiên ùa về như mới ngày hôm qua.",
+    "explanation": "思い出される: thể tự phát (自発), diễn tả ký ức, cảm xúc tự nhiên nảy sinh trong lòng mà không cần cố gắng nhớ.",
+    "choice_meanings": {
+      "思い出される": "tự nhiên nhớ lại (thể tự phát).",
+      "思い出す": "chủ động nhớ lại (ít tự nhiên bằng 思い出される khi nói về hồi ức tự ùa về).",
+      "思い出すだろう": "chắc sẽ nhớ ra.",
+      "思い出させた": "đã bắt/khiến nhớ lại."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_31",
+    "sentence": "日本近海で海水の酸性化が認められたという。海の生態系に大きな影響が[ ]遅い。早急な対策が求められる。",
+    "answer": "出てからでは",
+    "choices": [
+      "出たせいなのかは",
+      "出てしまうかは",
+      "出たばかりでは",
+      "出てからでは"
+    ],
+    "grammar": "～てからでは遅い",
+    "meaning": "Nghe nói vùng biển gần Nhật Bản đã ghi nhận tình trạng axit hóa nước biển. Đợi đến sau khi ảnh hưởng lớn xuất hiện trên hệ sinh thái biển rồi thì mới hành động là quá muộn. Cần có biện pháp đối phó khẩn cấp.",
+    "explanation": "～てからでは遅い: \"sau khi sự việc xấu đã xảy ra rồi mới làm gì đó thì đã muộn\".",
+    "choice_meanings": {
+      "出たせいなのかは": "có phải tại đã xuất hiện không thì.",
+      "出てしまうかは": "liệu có xuất hiện mất không thì.",
+      "出たばかりでは": "nếu vừa mới xuất hiện thì.",
+      "出てからでは": "sau khi đã xuất hiện rồi thì (muộn)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_32",
+    "sentence": "高さ700メートルを超すこの超高層ビルは、高成長を続けるA国の象徴[ ]存在となっている。",
+    "answer": "ともいうべき",
+    "choices": [
+      "にするべく",
+      "ともいうべき",
+      "があるらしい",
+      "でもなるような"
+    ],
+    "grammar": "～ともいうべき",
+    "meaning": "Tòa nhà chọc trời cao hơn 700 mét này đã trở thành một sự tồn tại có thể gọi là biểu tượng cho sự tăng trưởng cao liên tục của nước A.",
+    "explanation": "～ともいうべき: \"có thể gọi là / xứng đáng gọi là ~\" (bổ nghĩa cho danh từ phía sau trong văn viết trang trọng).",
+    "choice_meanings": {
+      "にするべく": "để làm thành ~ (không bổ nghĩa trực tiếp cho 存在).",
+      "ともいうべき": "có thể gọi là ~.",
+      "があるらしい": "hình như có ~.",
+      "でもなるような": "sai ngữ pháp."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_33",
+    "sentence": "初めて自分でみそを作った。実際に作ってみて、時間はかかるが、意外と簡単に[ ]と思った。",
+    "answer": "作れるものだ",
+    "choices": [
+      "作るまでだ",
+      "作るに限る",
+      "作れるものだ",
+      "作っただけのことはある"
+    ],
+    "grammar": "～ものだ",
+    "meaning": "Lần đầu tiên tôi tự tay làm tương miso. Làm thử thực tế mới thấy tuy mất thời gian nhưng hóa ra lại có thể làm được một cách dễ dàng đến bất ngờ.",
+    "explanation": "作れるものだ: \"hóa ra lại làm được ~\" (ものだ bày tỏ sự cảm thán, ngạc nhiên khi nhận ra một chân lý hoặc sự thật từ trải nghiệm).",
+    "choice_meanings": {
+      "作るまでだ": "chỉ còn cách làm thôi.",
+      "作るに限る": "tốt nhất là nên làm.",
+      "作れるものだ": "hóa ra có thể làm được (cảm thán).",
+      "作っただけのことはある": "đáng công đã làm."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_34",
+    "sentence": "（レストランで）\n妻「ねえ、森さんは30分くらい遅れるんだって。」\n夫「じゃあ、先に食べ物、[ ]。お腹がすいててさ。」\n妻「そうだね。食べながら森さん待とう。」\n夫「うん。」",
+    "answer": "頼んじゃわないか",
+    "choices": [
+      "頼んどけないよ",
+      "頼んじゃわないか",
+      "頼んどかないで",
+      "頼んじゃうんじゃないよね"
+    ],
+    "grammar": "～ちゃう（～てしまう）",
+    "meaning": "(Ở nhà hàng) Vợ: 'Này, anh Mori bảo sẽ đến muộn khoảng 30 phút đấy.' Chồng: 'Vậy hay là mình gọi đồ ăn trước đi? Anh đói bụng quá rồi.' Vợ: 'Ừ nhỉ. Mình vừa ăn vừa đợi anh Mori nhé.' Chồng: 'Ừ.'",
+    "explanation": "頼んじゃわないか (từ 頼んでしまわないか): câu rủ rê thân mật \"hay là chúng ta gọi đồ ăn luôn đi?\".",
+    "choice_meanings": {
+      "頼んどけないよ": "không thể đặt trước được đâu.",
+      "頼んじゃわないか": "hay là gọi món trước luôn đi?",
+      "頼んどかないで": "đừng đặt trước nhé.",
+      "頼んじゃうんじゃないよね": "chắc không phải là gọi món mất rồi đấy chứ?"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m5_35",
+    "sentence": "田中「部長、先日提出した書類なんですが、あれで大丈夫でしょうか。」\n部長「あ、ごめん。まだ見てない。」\n田中「そうですか。すみませんが、なるべく早く[ ]。」",
+    "answer": "見ていただけると助かるんですが",
+    "choices": [
+      "見ていただけると助かるんですが",
+      "見ていただくんでしょうか",
+      "見ていただいたと思うんですが",
+      "見ていただいてはいかがでしょうか"
+    ],
+    "grammar": "～ていただけると助かるんですが",
+    "meaning": "Tanaka: 'Trưởng phòng, tài liệu tôi nộp hôm trước liệu có ổn không ạ?' Trưởng phòng: 'À, xin lỗi. Tôi vẫn chưa xem.' Tanaka: 'Vậy ạ. Xin lỗi sếp nhưng nếu sếp xem giúp em càng sớm càng tốt thì em rất cảm kích ạ.'",
+    "explanation": "見ていただけると助かるんですが: cách nhờ vả cấp trên một cách lịch sự, khéo léo.",
+    "choice_meanings": {
+      "見ていただけると助かるんですが": "nếu ngài xem giúp cho thì tốt quá ạ.",
+      "見ていただくんでしょうか": "liệu ngài có xem giúp không ạ (câu hỏi lạ, không dùng để nhờ).",
+      "見ていただいたと思うんですが": "tôi nghĩ ngài đã xem rồi chứ (mâu thuẫn với lời sếp).",
+      "見ていただいてはいかがでしょうか": "ngài thử xem giúp xem sao (cách nói đề xuất khuyên bảo, không dùng để nhờ vả)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_26",
+    "sentence": "宿題がない大人がうらやましいと子供に言われたが、[ ]大変なことがいろいろあるのだ。",
+    "answer": "大人は大人で",
+    "choices": [
+      "大人は大人で",
+      "大人が大人に",
+      "大人より大人で",
+      "大人から大人に"
+    ],
+    "grammar": "NはNで",
+    "meaning": "Bọn trẻ nói với tôi rằng chúng ghen tị với người lớn vì không có bài tập về nhà, nhưng người lớn cũng có đủ thứ vất vả riêng của người lớn chứ.",
+    "explanation": "NはNで: \"tuy nói vậy nhưng xét riêng ở khía cạnh N thì N cũng có nét/vấn đề đặc thù riêng của N\".",
+    "choice_meanings": {
+      "大人は大人で": "người lớn cũng có chuyện riêng của người lớn.",
+      "大人が大人に": "người lớn đối với người lớn.",
+      "大人より大人で": "hơn người lớn và là người lớn.",
+      "大人から大人に": "từ người lớn đến người lớn."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_27",
+    "sentence": "祖母は、昔、幼稚園の先生を[ ]、昔話や童話をたくさん知っている。",
+    "answer": "していただけあって",
+    "choices": [
+      "していたからには",
+      "していたとは",
+      "していたところ",
+      "していただけあって"
+    ],
+    "grammar": "～だけあって",
+    "meaning": "Bà tôi hồi xưa từng làm giáo viên mẫu giáo nên quả đúng như thế, bà biết rất nhiều truyện cổ tích và truyện đồng thoại.",
+    "explanation": "～だけあって: \"xứng đáng với / quả đúng như kỳ vọng vì có thân phận/kinh nghiệm ~\".",
+    "choice_meanings": {
+      "していたからには": "một khi đã làm thì (đi với ý chí, mệnh lệnh).",
+      "していたとは": "thật bất ngờ khi biết từng làm.",
+      "していたところ": "đúng lúc đang làm thì.",
+      "していただけあって": "xứng danh là từng làm ~ nên."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_28",
+    "sentence": "私の会社では、どんな理由があろうと、業務に関するデータや資料を社外に持ち出すことは、[ ]認められていない。",
+    "answer": "いっさい",
+    "choices": [
+      "いっさい",
+      "むしろ",
+      "かならず",
+      "どうしても"
+    ],
+    "grammar": "いっさい～ない",
+    "meaning": "Tại công ty tôi, dù có bất kỳ lý do gì đi nữa, việc mang dữ liệu hay tài liệu liên quan đến nghiệp vụ ra ngoài công ty là hoàn toàn không được phép.",
+    "explanation": "いっさい～ない: \"tuyệt đối không, hoàn toàn không\" (không có ngoại lệ).",
+    "choice_meanings": {
+      "いっさい": "hoàn toàn, tuyệt đối (đi với phủ định).",
+      "むしろ": "thà rằng, đúng hơn là.",
+      "かならず": "nhất định.",
+      "どうしても": "dù thế nào cũng / bằng mọi giá."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_29",
+    "sentence": "旅行先で、きれいな海に感動して写真を何枚も撮っていたら、地元の人に不思議そうな顔をされた。あんなにきれいな海も、地元の人[ ]日常の風景なのだろう。",
+    "answer": "にしてみれば",
+    "choices": [
+      "からして",
+      "といっても",
+      "にしてみれば",
+      "はともかくとして"
+    ],
+    "grammar": "Nにしてみれば",
+    "meaning": "Ở nơi đi du lịch, tôi xúc động trước biển đẹp và chụp biết bao nhiêu tấm ảnh thì bị người dân địa phương nhìn với vẻ mặt ngạc nhiên. Biển đẹp đến thế nhưng đứng từ góc nhìn của người dân địa phương thì có lẽ cũng chỉ là phong cảnh thường ngày thôi.",
+    "explanation": "～にしてみれば: \"nếu đứng trên lập trường/góc nhìn của ai đó mà xem xét thì...\".",
+    "choice_meanings": {
+      "からして": "ngay từ ~ đã.",
+      "といっても": "tuy nói là ~ nhưng.",
+      "にしてみれば": "đối với / đứng trên góc độ của ~ mà nói.",
+      "はともかくとして": "tạm gác ~ sang một bên."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_30",
+    "sentence": "（パーティーで）\n石川「あ、山下さんはX社にお勤めなんですね。今度、田中さんが社長になられるそうですね。」\n山下「え、石川さん、田中とお知り合いなんですか。」\n石川「ええ、前に仕事で大変お世話になったことがあって、よく[ ]よ。」",
+    "answer": "存じ上げています",
+    "choices": [
+      "知っていいただけます",
+      "存じ上げています",
+      "お目にかかれます",
+      "お会いになっています"
+    ],
+    "grammar": "存じ上げる",
+    "meaning": "(Tại bữa tiệc) Ishikawa: 'À, anh Yamashita làm việc ở công ty X nhỉ. Nghe nói sắp tới anh Tanaka sẽ lên làm giám đốc phải không?' Yamashita: 'Ơ, anh Ishikawa quen biết anh Tanaka ạ?' Ishikawa: 'Vâng, trước đây tôi từng được anh ấy giúp đỡ rất nhiều trong công việc nên tôi biết rất rõ về anh ấy đấy.'",
+    "explanation": "存じ上げています: khiêm nhường ngữ của 知っています khi đối tượng là con người (bậc trên hoặc người được tôn trọng).",
+    "choice_meanings": {
+      "知っていいただけます": "sai ngữ pháp và nghĩa.",
+      "存じ上げています": "tôi có biết về ngài ấy (khiêm nhường ngữ).",
+      "お目にかかれます": "có thể gặp được ngài ấy.",
+      "お会いになっています": "ngài ấy đang gặp (tôn kính ngữ), sai chủ ngữ."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_31",
+    "sentence": "来週、歯医者で歯を抜くことになった。[ ]そうしたいが、もうほかに方法がないらしい。",
+    "answer": "抜かずに済むものなら",
+    "choices": [
+      "抜かずにいると",
+      "抜かずにいることで",
+      "抜かずに済むのだから",
+      "抜かずに済むものなら"
+    ],
+    "grammar": "～ものなら",
+    "meaning": "Tuần tới tôi phải đi nha sĩ nhổ răng rồi. Nếu có thể không cần nhổ mà vẫn ổn thì tôi cũng muốn như thế lắm, nhưng có vẻ không còn cách nào khác nữa.",
+    "explanation": "～ものなら: \"nếu như có thể ~ thì...\" (giả định một điều khó hoặc không thể thực hiện được để bày tỏ mong muốn).",
+    "choice_meanings": {
+      "抜かずにいると": "nếu cứ để nguyên không nhổ thì.",
+      "抜かずにいることで": "bằng việc không nhổ.",
+      "抜かずに済むのだから": "vì không cần nhổ cũng xong nên.",
+      "抜かずに済むものなら": "nếu có thể không cần nhổ mà vẫn ổn thì."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_32",
+    "sentence": "彼は最近忙しいので、頼んでも、無理だと[ ]が、一度は頼んでみようと思う。",
+    "answer": "言われるに決まっている",
+    "choices": [
+      "言わせる始末だ",
+      "言わせるということだ",
+      "言われるに決まっている",
+      "言われるまでになる"
+    ],
+    "grammar": "～に決まっている",
+    "meaning": "Gần đây anh ấy bận nên dù có nhờ chắc chắn cũng sẽ bị từ chối là không được đâu, nhưng tôi định cứ thử nhờ một lần xem sao.",
+    "explanation": "～に決まっている: \"chắc chắn là ~, kiểu gì cũng ~\" (phỏng đoán chắc chắn của người nói).",
+    "choice_meanings": {
+      "言わせる始末だ": "đến nông nỗi bắt người khác phải nói.",
+      "言わせるということだ": "nghe nói là khiến người khác nói.",
+      "言われるに決まっている": "chắc chắn sẽ bị nói (từ chối) là.",
+      "言われるまでになる": "trở nên đến mức bị nói."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_33",
+    "sentence": "山田「ねえ、この料理、木村さんが作ったの？」\n木村「うん。」\n山田「とってもおいしい。今度作り方教えて。時間があるとき[ ]。」",
+    "answer": "でいいから",
+    "choices": [
+      "がいいし",
+      "でいいから",
+      "ならいいのに",
+      "でもいいけど"
+    ],
+    "grammar": "～でいいから",
+    "meaning": "Yamada: 'Này, món này do cậu nấu đấy à Kimura?' Kimura: 'Ừ.' Yamada: 'Ngon cực kỳ luôn. Hôm nào chỉ tớ cách làm với. Lúc nào rảnh cũng được mà.'",
+    "explanation": "時間があるときでいいから: \"khi nào rảnh cũng được nên (hãy chỉ tôi nhé)\", dùng để giảm nhẹ yêu cầu cho người nghe.",
+    "choice_meanings": {
+      "がいいし": "thì tốt và...",
+      "でいいから": "chỉ cần ~ cũng được nên (nhờ vả nhẹ nhàng).",
+      "ならいいのに": "nếu là ~ thì tốt biết mấy (tiếc nuối).",
+      "でもいいけど": "cũng được nhưng mà (thiếu tự nhiên khi kết câu nhờ vả ở đây)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_34",
+    "sentence": "A大学では昨年カリキュラム改定が行われたが、それによって、本当に教育の質が向上している[ ]。私はそうは思わない。",
+    "answer": "といえるだろうか",
+    "choices": [
+      "といえるだろうか",
+      "といえないではないか",
+      "べきではないだろうか",
+      "べきであるか否か"
+    ],
+    "grammar": "～といえるだろうか（いや、いえない）",
+    "meaning": "Tại trường đại học A năm ngoái đã tiến hành sửa đổi chương trình giảng dạy, nhưng nhờ đó liệu có thể nói rằng chất lượng giáo dục thực sự được nâng cao hay không? Tôi thì không nghĩ vậy.",
+    "explanation": "～といえるだろうか: câu hỏi tu từ mang hàm ý phủ định \"liệu có thể nói là ~ được không? (không thể)\", phù hợp với câu tiếp theo \"私はそうは思わない\".",
+    "choice_meanings": {
+      "といえるだろうか": "liệu có thể nói là ~ được không? (hàm ý phủ định).",
+      "といえないではないか": "chẳng phải là có thể nói như vậy sao (hàm ý khẳng định).",
+      "べきではないだろうか": "chẳng phải nên ~ hay sao.",
+      "べきであるか否か": "có nên hay không (cụm từ lửng, không kết thúc câu như vậy)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m5_35",
+    "sentence": "先月、自分のミスで試合に負けてしまい、落ち込んでしばらく練習に集中できなかった。だが、[ ]と思い、また練習を一生懸命やることにした。",
+    "answer": "落ち込んでばかりいても始まらない",
+    "choices": [
+      "落ち込みもしない",
+      "落ち込むわけではない",
+      "落ち込んでいたことは否めない",
+      "落ち込んでばかりいても始まらない"
+    ],
+    "grammar": "～てばかりいても始まらない",
+    "meaning": "Tháng trước vì sai lầm của bản thân mà tôi đã thua trận, suy sụp đến mức một thời gian không thể tập trung luyện tập được. Nhưng tôi nghĩ 'cứ mãi buồn bã thì cũng chẳng giải quyết được gì', nên đã quyết định tập luyện chăm chỉ trở lại.",
+    "explanation": "～ても始まらない: \"dù có làm ~ đi nữa thì cũng chẳng có ích gì / chẳng bắt đầu được gì\".",
+    "choice_meanings": {
+      "落ち込みもしない": "đến suy sụp cũng không.",
+      "落ち込むわけではない": "không hẳn là suy sụp.",
+      "落ち込んでいたことは否めない": "không thể phủ nhận việc đã suy sụp.",
+      "落ち込んでばかりいても始まらない": "cứ mãi suy sụp thì cũng chẳng giải quyết được gì."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_26",
+    "sentence": "アナウンサー「次の試合は優勝候補同士の対決です。[ ]どちらが勝つのでしょうか。」",
+    "answer": "果たして",
+    "choices": [
+      "ついに",
+      "まさか",
+      "どうやら",
+      "果たして"
+    ],
+    "grammar": "果たして～でしょうか",
+    "meaning": "Phát thanh viên: 'Trận đấu tiếp theo là màn đối đầu giữa hai ứng cử viên vô địch. Rốt cuộc thì bên nào sẽ giành chiến thắng đây?'",
+    "explanation": "果たして: \"rốt cuộc thì, liệu rằng\", thường dùng trong câu hỏi thể hiện sự tò mò, hồi hộp về kết quả sắp tới.",
+    "choice_meanings": {
+      "ついに": "cuối cùng thì.",
+      "まさか": "chẳng lẽ nào.",
+      "どうやら": "dường như, có vẻ như.",
+      "果たして": "rốt cuộc, liệu rằng."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_27",
+    "sentence": "相手の意見に対して、どんな反論を[ ]自由だが、自分の考えを一方的に押し付けるのはよくないと思う。",
+    "answer": "しようと",
+    "choices": [
+      "する以上",
+      "しつつも",
+      "しようと",
+      "している限りは"
+    ],
+    "grammar": "どんな～ようと",
+    "meaning": "Đối với ý kiến của đối phương, bạn muốn phản bác thế nào cũng là quyền tự do của bạn, nhưng tôi nghĩ việc áp đặt suy nghĩ của bản thân một cách đơn phương là không hay.",
+    "explanation": "どんな＋N＋を＋Vようと: \"dù có làm ~ thế nào đi nữa thì cũng...\".",
+    "choice_meanings": {
+      "する以上": "một khi đã làm thì.",
+      "しつつも": "tuy đang làm nhưng vẫn.",
+      "しようと": "dù có làm thế nào đi nữa.",
+      "している限りは": "chừng nào vẫn đang làm thì."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_28",
+    "sentence": "A公園ではバーベキューや釣りもできるので、親子で一日楽しめる。週末[ ]、いつも朝から家族連れでいっぱいだ。",
+    "answer": "ともなれば",
+    "choices": [
+      "につき",
+      "を機に",
+      "をもって",
+      "ともなれば"
+    ],
+    "grammar": "～ともなれば",
+    "meaning": "Ở công viên A có thể vừa nướng thịt ngoài trời vừa câu cá nên cha mẹ và con cái có thể vui chơi cả ngày. Hễ cứ đến cuối tuần là công viên lúc nào cũng chật kín các gia đình từ sáng sớm.",
+    "explanation": "～ともなれば (～ともなると): \"hễ đến dịp/giai đoạn ~ là tự nhiên sẽ có tình huống tương ứng xảy ra\".",
+    "choice_meanings": {
+      "につき": "vì lý do ~ / mỗi một ~.",
+      "を機に": "nhân cơ hội ~.",
+      "をもって": "bằng ~ / kể từ mốc ~.",
+      "ともなれば": "hễ cứ đến (dịp/lúc) ~ là."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_29",
+    "sentence": "「このプロジェクトが成功[ ]、リーダーの君にかかっている。」と課長に言われ、やる気が高まった。",
+    "answer": "するもしないも",
+    "choices": [
+      "するもしないも",
+      "するやらしないやら",
+      "するなりしないなり",
+      "するというかしないというか"
+    ],
+    "grammar": "VるもVないも～にかかっている",
+    "meaning": "Được trưởng phòng nói rằng: 'Dự án này có thành công hay không thành công đều phụ thuộc vào trưởng nhóm là cậu đấy', khiến động lực của tôi tăng vọt.",
+    "explanation": "VるもVないも～次第だ/にかかっている: \"việc có làm hay không làm (thành công hay thất bại) đều tùy thuộc vào...\".",
+    "choice_meanings": {
+      "するもしないも": "có thành công hay không cũng đều.",
+      "するやらしないやら": "chẳng biết có làm hay không.",
+      "するなりしないなり": "hoặc là làm hoặc là không làm.",
+      "するというかしないというか": "nói là làm hay không làm thì..."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_30",
+    "sentence": "昨日初めてハンバーグを作ったが、家族にあまりおいしくないと言われてしまった。今度は絶対おいしく[ ]。",
+    "answer": "作ってみせる",
+    "choices": [
+      "作るものか",
+      "作る始末だ",
+      "作ってみせる",
+      "作りつつある"
+    ],
+    "grammar": "～てみせる",
+    "meaning": "Hôm qua lần đầu tiên tôi làm món thịt băm viên Hamburg nhưng bị gia đình chê là không ngon lắm. Lần tới nhất định tôi sẽ làm thật ngon cho mọi người thấy.",
+    "explanation": "～てみせる: thể hiện quyết tâm mạnh mẽ của người nói \"nhất định sẽ làm được cho mọi người thấy\".",
+    "choice_meanings": {
+      "作るものか": "tuyệt đối không làm đâu (phủ định mạnh).",
+      "作る始末だ": "rơi vào kết cục tồi tệ là phải làm.",
+      "作ってみせる": "nhất định sẽ làm cho thấy (quyết tâm).",
+      "作りつつある": "đang dần dần làm."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_31",
+    "sentence": "このパソコンは新品だと10万円はするが、中古なら高くても4、5万円[ ]。",
+    "answer": "といったところだ",
+    "choices": [
+      "に上る",
+      "といったところだ",
+      "でもあるまい",
+      "どころではない"
+    ],
+    "grammar": "～といったところだ",
+    "meaning": "Chiếc máy tính này nếu mua mới thì phải đến 10 vạn yên, nhưng nếu là đồ cũ thì đắt lắm cũng chỉ tầm khoảng 4, 5 vạn yên thôi.",
+    "explanation": "～といったところだ: \"ước chừng khoảng, tối đa cũng chỉ tầm ~\", dùng để nêu ước lượng mức độ hoặc giá cả.",
+    "choice_meanings": {
+      "に上る": "lên tới (con số lớn).",
+      "といったところだ": "tầm khoảng, đại khái cỡ ~.",
+      "でもあるまい": "cũng đâu phải là ~.",
+      "どころではない": "không phải lúc ~ / còn lâu mới chỉ là ~."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_32",
+    "sentence": "数々の名曲を生み出し、天才作曲家と呼ばれる山川氏だが、天才[ ]苦悩もあったという。",
+    "answer": "であるがゆえの",
+    "choices": [
+      "とし得る",
+      "であるがごとき",
+      "とせざるを得ない",
+      "であるがゆえの"
+    ],
+    "grammar": "～であるがゆえの",
+    "meaning": "Ông Yamakawa là người đã tạo ra biết bao danh khúc và được gọi là nhà soạn nhạc thiên tài, nhưng nghe nói ông cũng có những nỗi khổ chính vì là một thiên tài.",
+    "explanation": "～であるがゆえのN: \"N chính bởi vì là ~ nên mới có\".",
+    "choice_meanings": {
+      "とし得る": "có thể coi là.",
+      "であるがごとき": "giống như là.",
+      "とせざるを得ない": "đành phải coi là.",
+      "であるがゆえの": "chính bởi vì là ~ nên có."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_33",
+    "sentence": "今回の市長選挙で、川西氏は、福祉や教育の充実を訴えて市民の心を[ ]、支持が得られず、落選に終わった。",
+    "answer": "つかもうとしたものの",
+    "choices": [
+      "つかもうとしたものの",
+      "つかみきれなかったものの",
+      "つかもうとしたからといって",
+      "つかみきれなかったからといって"
+    ],
+    "grammar": "～ものの",
+    "meaning": "Trong cuộc bầu cử thị trưởng lần này, ông Kawanishi đã kêu gọi hoàn thiện phúc lợi và giáo dục để cố gắng chiếm được cảm tình của người dân, thế nhưng không giành được sự ủng hộ và kết cục là thất cử.",
+    "explanation": "～ようとしたものの: \"tuy đã cố gắng làm ~ thế nhưng (kết quả lại không như ý)\".",
+    "choice_meanings": {
+      "つかもうとしたものの": "tuy đã cố gắng nắm lấy nhưng.",
+      "つかみきれなかったものの": "tuy không nắm hết được nhưng (mâu thuẫn với vế sau).",
+      "つかもうとしたからといって": "dẫu nói là đã cố nắm lấy đi nữa thì.",
+      "つかみきれなかったからといって": "dẫu nói là không nắm hết được đi nữa thì."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_34",
+    "sentence": "弟は就職活動がうまくいかず大変そうだが、私が代わることもできないので、自分の力で[ ]。",
+    "answer": "頑張ってもらうしかない",
+    "choices": [
+      "頑張れるに決まっている",
+      "頑張ってもらうしかない",
+      "頑張れないこともない",
+      "頑張ってしまうところがある"
+    ],
+    "grammar": "～てもらうしかない",
+    "meaning": "Em trai tôi tìm việc không suôn sẻ trông rất vất vả, nhưng vì tôi không thể làm thay cho nó được nên chỉ còn cách để nó tự nỗ lực bằng chính sức mình thôi.",
+    "explanation": "頑張ってもらうしかない: \"không còn cách nào khác ngoài việc nhờ/để đối phương tự cố gắng\".",
+    "choice_meanings": {
+      "頑張れるに決まっている": "chắc chắn có thể cố gắng.",
+      "頑張ってもらうしかない": "chỉ còn cách để em ấy tự cố gắng thôi.",
+      "頑張れないこともない": "không phải là không thể cố gắng.",
+      "頑張ってしまうところがある": "có điểm hay lỡ cố gắng quá."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m5_35",
+    "sentence": "（メールで）\n風邪の具合はいかがですか。今年の風邪は長引くみたいですから、どうぞお気をつけください。一日も早く回復[ ]。",
+    "answer": "されますように",
+    "choices": [
+      "されますように",
+      "願ってはどうですか",
+      "いたしたく思います",
+      "していらっしゃるでしょうか"
+    ],
+    "grammar": "～（ら）れますように",
+    "meaning": "(Trong email) Tình hình cảm cúm của anh/chị thế nào rồi ạ? Nghe nói cảm cúm năm nay kéo dài lâu nên xin hãy giữ gìn sức khỏe nhé. Chúc anh/chị sớm bình phục từng ngày.",
+    "explanation": "回復されますように: dùng tôn kính ngữ (回復される) kết hợp với ～ますように để chúc phúc, cầu mong điều tốt đẹp cho người khác.",
+    "choice_meanings": {
+      "されますように": "chúc ngài sớm (bình phục).",
+      "願ってはどうですか": "thử cầu nguyện xem sao.",
+      "いたしたく思います": "tôi muốn làm (khiêm nhường ngữ), sai chủ thể hành động.",
+      "していらっしゃるでしょうか": "liệu ngài có đang (bình phục) không ạ."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_26",
+    "sentence": "朝の満員電車。車内の混雑を[ ]、私の目の前に座っている学生風の男は、平然とノートパソコンを広げて、作業に没頭していた。",
+    "answer": "よそに",
+    "choices": [
+      "含めて",
+      "もとに",
+      "除いて",
+      "よそに"
+    ],
+    "grammar": "～をよそに",
+    "meaning": "Chuyến tàu điện đông nghẹt buổi sáng. Bất chấp sự đông đúc trong toa tàu, chàng trai trông như sinh viên ngồi ngay trước mặt tôi vẫn thản nhiên mở laptop và mải mê làm việc.",
+    "explanation": "～をよそに: \"bỏ ngoài tai, phớt lờ, không bận tâm đến (tình huống/ánh nhìn xung quanh) mà cứ làm việc của mình\".",
+    "choice_meanings": {
+      "含めて": "bao gồm cả.",
+      "もとに": "dựa trên.",
+      "除いて": "ngoại trừ.",
+      "よそに": "bất chấp, không màng tới."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_27",
+    "sentence": "私の父は、[ ]もしないで漫画を批判するから、本当に嫌になる。",
+    "answer": "読み",
+    "choices": [
+      "読まない",
+      "読み",
+      "読もう",
+      "読んで"
+    ],
+    "grammar": "Vます＋もしない",
+    "meaning": "Bố tôi đến đọc còn chẳng thèm đọc mà đã phê phán truyện tranh, thật sự làm tôi phát chán.",
+    "explanation": "Vます＋もしないで: \"thậm chí đến việc làm V cũng không thèm làm mà đã...\".",
+    "choice_meanings": {
+      "読まない": "sai kết hợp với もしないで.",
+      "読み": "dạng Vます dùng trong Vます＋もしないで.",
+      "読もう": "thể ý chí (không đi với もしないで).",
+      "読んで": "thể て (không đi với もしないで)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_28",
+    "sentence": "（卒業生へのインタビューで）\n聞き手「学生時代にやったことで、今の仕事に役立っていることは何でしょうか。」\n田中「ラグビー部での経験ですね。チームワークの大切さを痛感しました。[ ]、それは去年企画チームのリーダーになって初めて気づいたことですが。」",
+    "answer": "もっとも",
+    "choices": [
+      "要するに",
+      "あるいは",
+      "もっとも",
+      "ついては"
+    ],
+    "grammar": "もっとも",
+    "meaning": "(Trong buổi phỏng vấn cựu sinh viên) Người phỏng vấn: 'Trong những việc đã làm thời sinh viên, điều gì đang giúp ích cho công việc hiện tại của anh?' Tanaka: 'Là kinh nghiệm ở câu lạc bộ bóng bầu dục. Tôi thấm thía tầm quan trọng của tinh thần đồng đội. Tuy nhiên, điều đó thì mãi đến năm ngoái khi trở thành trưởng nhóm lập kế hoạch tôi mới nhận ra.'",
+    "explanation": "もっとも: \"tuy nhiên, nói vậy chứ...\" (bổ sung thông tin ngoại lệ hoặc hạn chế lại lời vừa nói ở câu trước).",
+    "choice_meanings": {
+      "要するに": "tóm lại là.",
+      "あるいは": "hoặc là.",
+      "もっとも": "tuy nhiên, nhưng mà (bổ sung lưu ý).",
+      "ついては": "về việc đó, nhân đây."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_29",
+    "sentence": "村の郷土史をまとめるにあたり、今年90歳になる元村長の東山さんにお話しを伺った。村に初めて汽車が走ったときのことを鮮明に覚えて[ ]、その記憶力に驚いた。",
+    "answer": "おいでになり",
+    "choices": [
+      "おいでになり",
+      "差し上げ",
+      "まいり",
+      "申し上げ"
+    ],
+    "grammar": "おいでになる",
+    "meaning": "Nhân dịp tổng hợp lịch sử địa phương của ngôi làng, tôi đã hỏi chuyện ông Higashiyama, cựu trưởng làng năm nay 90 tuổi. Ông vẫn nhớ rõ mồn một chuyện lần đầu tiên tàu hỏa chạy qua làng, khiến tôi hết sức ngạc nhiên trước trí nhớ của ông.",
+    "explanation": "おいでになり (tôn kính ngữ của いる, dùng cho 覚えている -> 覚えていらっしゃる / 覚えておいでになる).",
+    "choice_meanings": {
+      "おいでになり": "tôn kính ngữ của いて (ở, đang).",
+      "差し上げ": "khiêm nhường ngữ của あげ.",
+      "まいり": "khiêm nhường ngữ của いき/き.",
+      "申し上げ": "khiêm nhường ngữ của いい."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_30",
+    "sentence": "（求人サイトの「よくある質問」で）\nQ：インテリアに関する知識がないのですが、働けますか。\nA：研修があるので大丈夫です。知識はある[ ]が、それよりも人柄や仕事に取り組む姿勢を重視しています。",
+    "answer": "に越したことはありません",
+    "choices": [
+      "にすぎません",
+      "ことは否めません",
+      "に越したことはありません",
+      "といっても過言ではありません"
+    ],
+    "grammar": "～に越したことはない",
+    "meaning": "(Trong mục 'Câu hỏi thường gặp' trên trang tuyển dụng) Q: 'Tôi không có kiến thức về nội thất thì có làm việc được không?' A: 'Vì có đào tạo nên không sao đâu ạ. Có kiến thức thì đương nhiên là tốt nhất rồi, nhưng hơn thế nữa chúng tôi coi trọng nhân cách và thái độ đối với công việc.'",
+    "explanation": "～に越したことはない: \"không gì tốt bằng ~ / có ~ thì tốt hơn hết\".",
+    "choice_meanings": {
+      "にすぎません": "chỉ là ~ mà thôi.",
+      "ことは否めません": "không thể phủ nhận việc ~.",
+      "に越したことはありません": "có thì tốt hơn hết / không gì bằng.",
+      "といっても過言ではありません": "nói là ~ cũng không ngoa."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_31",
+    "sentence": "（お知らせで）\n水道管破裂による断水のため、8月12日まで市民プールの営業を休止します。復旧状況[ ]、営業再開が遅れる可能性がありますので、ご了承ください。",
+    "answer": "次第では",
+    "choices": [
+      "次第には",
+      "次第に",
+      "次第では",
+      "次第"
+    ],
+    "grammar": "N次第では",
+    "meaning": "(Trong thông báo) Do mất nước vì vỡ đường ống nước, hồ bơi thành phố sẽ tạm ngừng hoạt động đến ngày 12 tháng 8. Tùy thuộc vào tình hình khôi phục mà việc mở cửa trở lại có khả năng bị chậm trễ, mong quý vị thông cảm.",
+    "explanation": "N次第では: \"tùy theo N mà có khả năng dẫn đến kết quả khác nhau\".",
+    "choice_meanings": {
+      "次第には": "không có cấu trúc này.",
+      "次第に": "dần dần (phó từ).",
+      "次第では": "tùy theo ~ mà (có thể xảy ra kết quả nào đó).",
+      "次第": "tùy thuộc vào ~ (ở đây cần では để nối giả định)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_32",
+    "sentence": "クレジットカードの番号等、他人に[ ]困る情報は、電子メールには書かないほうがいいそうだ。",
+    "answer": "知られては",
+    "choices": [
+      "知っていても",
+      "知っていなくても",
+      "知らなくては",
+      "知られては"
+    ],
+    "grammar": "～ては困る",
+    "meaning": "Nghe nói những thông tin mà nếu bị người khác biết sẽ rắc rối như số thẻ tín dụng thì không nên viết vào email.",
+    "explanation": "他人に知られては困る: \"nếu bị người khác biết thì sẽ rắc rối\" (thể bị động 知られる + ては困る).",
+    "choice_meanings": {
+      "知っていても": "dù có biết đi nữa.",
+      "知っていなくても": "dù không biết đi nữa.",
+      "知らなくては": "nếu không biết thì.",
+      "知られては": "nếu bị biết thì."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_33",
+    "sentence": "仕事は、決められた時間内に、いかに成果を上げるかが大切であり、単に時間をかけて[ ]と私は思う。",
+    "answer": "がんばればいいというものではない",
+    "choices": [
+      "がんばることだといってもおかしくない",
+      "がんばればいいというものではない",
+      "がんばることでしかない",
+      "がんばりようがない"
+    ],
+    "grammar": "～ばいいというものではない",
+    "meaning": "Trong công việc, điều quan trọng là làm sao đạt được thành quả trong thời gian quy định, chứ tôi nghĩ không phải cứ bỏ thời gian ra cố gắng là được.",
+    "explanation": "～ばいいというものではない: \"không phải cứ làm ~ là xong / là tốt đâu\".",
+    "choice_meanings": {
+      "がんばることだといってもおかしくない": "nói là phải cố gắng cũng không có gì lạ.",
+      "がんばればいいというものではない": "không phải cứ cố gắng là được.",
+      "がんばることでしかない": "chỉ là việc cố gắng mà thôi.",
+      "がんばりようがない": "không có cách nào để cố gắng."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_34",
+    "sentence": "現在、潜水調査船を用いた調査研究が進展中であり、いずれ近いうちに海底のより詳細な地質構造が明らかに[ ]。",
+    "answer": "なるものと思われる",
+    "choices": [
+      "なるものと思われる",
+      "するという思いがある",
+      "なったかに思える",
+      "するだろうと思う"
+    ],
+    "grammar": "～ものと思われる",
+    "meaning": "Hiện nay công tác điều tra nghiên cứu sử dụng tàu ngầm khảo sát đang được tiến hành, và có lẽ chẳng bao lâu nữa cấu trúc địa chất chi tiết hơn của đáy biển sẽ được làm sáng tỏ.",
+    "explanation": "～ものと思われる: cách diễn đạt khách quan, trang trọng trong văn viết báo chí/học thuật mang nghĩa \"được cho là sẽ ~, dự đoán sẽ ~\".",
+    "choice_meanings": {
+      "なるものと思われる": "được cho là sẽ trở nên (rõ ràng).",
+      "するという思いがある": "có suy nghĩ muốn làm (sai tha động từ/tự động từ).",
+      "なったかに思える": "cảm giác như thể đã trở nên (sai thì).",
+      "するだろうと思う": "tôi nghĩ chắc sẽ làm (sai tha động từ する với が)."
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m5_35",
+    "sentence": "山下「あのう、西村先輩。私、今日でこのサークルを[ ]。」\n西村「ええ？辞める？急にどうして？」",
+    "answer": "辞めさせてもらおうかと思って",
+    "choices": [
+      "辞めてしまわれたのでしょうか",
+      "辞めてしまったのかと思って",
+      "辞めさせたらどうでしょうか",
+      "辞めさせてもらおうかと思って"
+    ],
+    "grammar": "～させてもらおうかと思って",
+    "meaning": "Yamashita: 'À, tiền bối Nishimura ơi. Em định xin phép được nghỉ câu lạc bộ kể từ hôm nay ạ.' Nishimura: 'Hả? Nghỉ á? Sao đột ngột vậy?'",
+    "explanation": "辞めさせてもらおうかと思って: cách xin phép một cách mềm mỏng, lịch sự \"tôi định xin phép được nghỉ ~\".",
+    "choice_meanings": {
+      "辞めてしまわれたのでしょうか": "liệu ngài ấy đã nghỉ mất rồi sao (tôn kính ngữ), sai nghĩa.",
+      "辞めてしまったのかと思って": "tôi cứ tưởng đã nghỉ mất rồi chứ, sai nghĩa.",
+      "辞めさせたらどうでしょうか": "cho nghỉ thì thế nào ạ, sai chủ thể.",
+      "辞めさせてもらおうかと思って": "em định xin phép được nghỉ ạ."
+    },
+    "level": "N1"
   }
 ]

@@ -880,5 +880,1181 @@
       "安らいで": "thong thả, bình yên"
     },
     "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m2_07",
+    "mondai": "問題2",
+    "sentence": "私はこの土地で定職に就き、生活の[ ]を築いた。",
+    "answer": "基盤",
+    "choices": [
+      "根拠",
+      "基盤",
+      "根源",
+      "基地"
+    ],
+    "meaning": "Tôi đã có được công việc ổn định ở mảnh đất này và xây dựng nền tảng cuộc sống.",
+    "explanation": "基盤: nền tảng, cơ sở (thường dùng trong cụm 生活の基盤を築く - xây dựng nền tảng cuộc sống).",
+    "choice_meanings": {
+      "根拠": "căn cứ, cơ sở (lý luận, chứng cứ)",
+      "基盤": "nền tảng, cơ sở",
+      "根源": "cội nguồn, căn nguyên",
+      "基地": "căn cứ (quân sự, thám hiểm)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m2_08",
+    "mondai": "問題2",
+    "sentence": "議論は難航すると思ったが、すぐに意見がまとまり、[ ]結論が出た。",
+    "answer": "すんなり",
+    "choices": [
+      "すんなり",
+      "うっとり",
+      "ふんわり",
+      "こっそり"
+    ],
+    "meaning": "Tôi cứ tưởng cuộc thảo luận sẽ gặp nhiều khó khăn, nhưng ý kiến đã nhanh chóng thống nhất và kết luận được đưa ra một cách suôn sẻ.",
+    "explanation": "すんなり: trôi chảy, suôn sẻ, dễ dàng không gặp trở ngại.",
+    "choice_meanings": {
+      "すんなり": "suôn sẻ, trôi chảy, dễ dàng",
+      "うっとり": "say mê, ngẩn ngơ",
+      "ふんわり": "mềm mại, bồng bềnh, nhẹ nhàng",
+      "こっそり": "lén lút, âm thầm"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m2_09",
+    "mondai": "問題2",
+    "sentence": "さっき駅前で佐藤さんを[ ]んですが、今、海外にいるはずなのに変です。",
+    "answer": "見かけた",
+    "choices": [
+      "見合わせた",
+      "見過ごした",
+      "見かけた",
+      "見違えた"
+    ],
+    "meaning": "Lúc nãy tôi tình cờ thấy anh Sato ở trước nhà ga, nhưng lạ thật, lẽ ra bây giờ anh ấy phải đang ở nước ngoài chứ.",
+    "explanation": "見かけた (見かける): tình cờ nhìn thấy, bắt gặp ai đó.",
+    "choice_meanings": {
+      "見合わせた": "hoãn lại, dừng lại (hoặc nhìn nhau)",
+      "見過ごした": "bỏ qua, làm ngơ, nhìn lướt qua",
+      "見かけた": "tình cờ nhìn thấy, bắt gặp",
+      "見違えた": "nhìn nhầm, khác đến mức không nhận ra"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m2_10",
+    "mondai": "問題2",
+    "sentence": "市長の責任ある行動が住民の不安を[ ]し、行政に対する期待が一気に高まった。",
+    "answer": "一掃",
+    "choices": [
+      "一掃",
+      "追放",
+      "削除",
+      "排出"
+    ],
+    "meaning": "Hành động có trách nhiệm của thị trưởng đã xóa tan nỗi bất an của người dân, khiến kỳ vọng đối với chính quyền tăng vọt ngay lập tức.",
+    "explanation": "一掃: quét sạch, xóa tan hoàn toàn (thường đi với cụm 不安を一掃する - xóa tan nỗi bất an).",
+    "choice_meanings": {
+      "一掃": "quét sạch, xóa tan hoàn toàn",
+      "追放": "trục xuất, đuổi đi",
+      "削除": "xóa bỏ (dữ liệu, văn bản)",
+      "排出": "thải ra, bài tiết, xả ra"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m2_11",
+    "mondai": "問題2",
+    "sentence": "十分に煮た野菜は味が[ ]柔らかく、とてもおいしかった。",
+    "answer": "染みて",
+    "choices": [
+      "溶けて",
+      "染みて",
+      "潤って",
+      "沈んで"
+    ],
+    "meaning": "Rau củ được ninh kỹ nên thấm đẫm gia vị và mềm, ăn rất ngon.",
+    "explanation": "染みて (染みる): thấm, ngấm vào (thường dùng trong 味が染みる - ngấm gia vị).",
+    "choice_meanings": {
+      "溶けて": "tan chảy, hòa tan",
+      "染みて": "thấm, ngấm vào",
+      "潤って": "ẩm ướt, dồi dào, sung túc",
+      "沈んで": "chìm xuống, lặn xuống"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m2_12",
+    "mondai": "問題2",
+    "sentence": "このテーブルは私が子どものころから使っているので[ ]があって捨てられない。",
+    "answer": "愛着",
+    "choices": [
+      "心情",
+      "好感",
+      "熱意",
+      "愛着"
+    ],
+    "meaning": "Chiếc bàn này tôi đã dùng từ hồi còn nhỏ nên có tình cảm gắn bó, không nỡ vứt đi.",
+    "explanation": "愛着: sự gắn bó, quyến luyến (cụm từ cố định 愛着がある - có tình cảm gắn bó).",
+    "choice_meanings": {
+      "心情": "tâm trạng, nỗi lòng",
+      "好感": "thiện cảm",
+      "熱意": "nhiệt huyết, lòng nhiệt tình",
+      "愛着": "sự gắn bó, quyến luyến"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m2_13",
+    "mondai": "問題2",
+    "sentence": "現社長は創立者から経営の[ ]を学んだ。",
+    "answer": "ノウハウ",
+    "choices": [
+      "データベース",
+      "ベテラン",
+      "ライフワーク",
+      "ノウハウ"
+    ],
+    "meaning": "Vị giám đốc hiện tại đã học hỏi bí quyết quản lý kinh doanh từ người sáng lập.",
+    "explanation": "ノウハウ: bí quyết, kinh nghiệm thực tiễn trong công việc hoặc quản lý (know-how).",
+    "choice_meanings": {
+      "データベース": "cơ sở dữ liệu",
+      "ベテラン": "người giàu kinh nghiệm, lão luyện",
+      "ライフワーク": "sự nghiệp cả đời",
+      "ノウハウ": "bí quyết, kinh nghiệm chuyên môn"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m2_07",
+    "mondai": "問題2",
+    "sentence": "コピー代は、後で払うので、とりあえず[ ]おいてもらえませんか。",
+    "answer": "立て替えて",
+    "choices": [
+      "積み立てて",
+      "引き落として",
+      "立て替えて",
+      "差し引いて"
+    ],
+    "meaning": "Tiền photo tôi sẽ trả sau, nên tạm thời bạn trả hộ trước giúp tôi được không?",
+    "explanation": "立て替えて (立て替える): trả hộ, ứng tiền trước giúp người khác rồi nhận lại sau.",
+    "choice_meanings": {
+      "積み立てて": "tích lũy, gửi tiết kiệm định kỳ",
+      "引き落として": "khấu trừ tự động (từ tài khoản)",
+      "立て替えて": "trả hộ, ứng tiền trước",
+      "差し引いて": "trừ đi, khấu trừ"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m2_08",
+    "mondai": "問題2",
+    "sentence": "この問題の最終的な対応は、社長に[ ]することに決まった。",
+    "answer": "一任",
+    "choices": [
+      "依存",
+      "一任",
+      "従属",
+      "委託"
+    ],
+    "meaning": "Cách xử lý cuối cùng cho vấn đề này đã được quyết định là giao phó hoàn toàn cho giám đốc.",
+    "explanation": "一任: giao phó toàn quyền quyết định cho ai đó.",
+    "choice_meanings": {
+      "依存": "phụ thuộc, lệ thuộc",
+      "一任": "giao phó hoàn toàn",
+      "従属": "trực thuộc, lệ thuộc",
+      "委託": "ủy thác (công việc, nhiệm vụ)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m2_09",
+    "mondai": "問題2",
+    "sentence": "疲れると、甘いものがなぜか[ ]食べたくなる。",
+    "answer": "むしょうに",
+    "choices": [
+      "ひたむきに",
+      "むしょうに",
+      "かたくなに",
+      "いちずに"
+    ],
+    "meaning": "Mỗi khi mệt mỏi, không hiểu sao tôi lại thèm ăn đồ ngọt một cách khó tả.",
+    "explanation": "むしょうに: vô cùng, cực kỳ, tự dưng muốn làm gì đó không kìm lại được.",
+    "choice_meanings": {
+      "ひたむきに": "hết lòng, chuyên tâm",
+      "むしょうに": "vô cùng, cực kỳ, tự dưng rất muốn",
+      "かたくなに": "ngoan cố, khăng khăng",
+      "いちずに": "một lòng một dạ"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m2_10",
+    "mondai": "問題2",
+    "sentence": "彼が自分の意見を[ ]主張したせいで、話し合いがちっとも進まなかった。",
+    "answer": "強硬に",
+    "choices": [
+      "強硬に",
+      "果敢に",
+      "無謀に",
+      "堅実に"
+    ],
+    "meaning": "Vì anh ta khăng khăng bảo vệ ý kiến của mình một cách cứng rắn nên cuộc thảo luận chẳng tiến triển chút nào.",
+    "explanation": "強硬に: một cách cứng rắn, kiên quyết không nhượng bộ.",
+    "choice_meanings": {
+      "強硬に": "cứng rắn, quyết liệt",
+      "果敢に": "quả cảm, mạnh dạn",
+      "無謀に": "liều lĩnh, thiếu suy nghĩ",
+      "堅実に": "vững chắc, chắc chắn"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m2_11",
+    "mondai": "問題2",
+    "sentence": "こんな大事な取り引きは、入社2年目の社員には[ ]が重いだろう。",
+    "answer": "荷",
+    "choices": [
+      "頭",
+      "肩",
+      "荷",
+      "職"
+    ],
+    "meaning": "Giao dịch quan trọng như thế này có lẽ sẽ quá sức đối với nhân viên mới vào làm năm thứ hai.",
+    "explanation": "荷が重い: thành ngữ mang nghĩa trách nhiệm quá nặng nề, quá sức đối với ai đó.",
+    "choice_meanings": {
+      "頭": "cái đầu",
+      "肩": "vai",
+      "荷": "gánh nặng (cụm 荷が重い)",
+      "職": "chức vụ, công việc"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m2_12",
+    "mondai": "問題2",
+    "sentence": "お気に[ ]ことを申し上げてしまったようで、申し訳ありません。",
+    "answer": "障る",
+    "choices": [
+      "障る",
+      "及ぶ",
+      "絡む",
+      "逆らう"
+    ],
+    "meaning": "Tôi thành thật xin lỗi vì dường như đã lỡ nói điều làm phật lòng ngài.",
+    "explanation": "気に障る: làm phật lòng, gây khó chịu cho người nghe.",
+    "choice_meanings": {
+      "障る": "đụng chạm, làm phật ý (気に障る)",
+      "及ぶ": "đạt tới, sánh bằng",
+      "絡む": "dính líu, quấn vào, gây sự",
+      "逆らう": "chống đối, làm trái"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m2_13",
+    "mondai": "問題2",
+    "sentence": "この数日ずっと雨で、窓も開けられないので、部屋が[ ]して気持ち悪い。",
+    "answer": "じめじめ",
+    "choices": [
+      "からっと",
+      "しっとり",
+      "じめじめ",
+      "がさがさ"
+    ],
+    "meaning": "Mấy ngày nay trời mưa suốt, cửa sổ cũng không mở được nên căn phòng ẩm thấp thật khó chịu.",
+    "explanation": "じめじめ: ẩm ướt, ẩm thấp gây cảm giác khó chịu.",
+    "choice_meanings": {
+      "からっと": "khô ráo, thoáng đãng",
+      "しっとり": "ẩm nhẹ, mềm mại",
+      "じめじめ": "ẩm ướt, ẩm thấp khó chịu",
+      "がさがさ": "khô ráp, sột soạt"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m2_07",
+    "mondai": "問題2",
+    "sentence": "問題の再発防止のために、何度も会議を開いて対策を[ ]。",
+    "answer": "練った",
+    "choices": [
+      "培った",
+      "築いた",
+      "練った",
+      "磨いた"
+    ],
+    "meaning": "Để ngăn chặn vấn đề tái diễn, chúng tôi đã tổ chức họp nhiều lần để vạch ra đối sách kỹ lưỡng.",
+    "explanation": "対策を練る: suy nghĩ, bàn bạc kỹ lưỡng để đưa ra kế hoạch hoặc đối sách.",
+    "choice_meanings": {
+      "培った": "bồi dưỡng, vun đắp",
+      "築いた": "xây dựng (nền tảng, quan hệ)",
+      "練った": "vạch ra, trau chuốt kỹ (kế hoạch, đối sách)",
+      "磨いた": "mài giũa, trau dồi (kỹ năng)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m2_08",
+    "mondai": "問題2",
+    "sentence": "私はスポーツなら何でも好きだが、[ ]サッカーが大好きだ。",
+    "answer": "とりわけ",
+    "choices": [
+      "いよいよ",
+      "まさしく",
+      "いっそう",
+      "とりわけ"
+    ],
+    "meaning": "Môn thể thao nào tôi cũng thích, nhưng đặc biệt là tôi rất thích bóng đá.",
+    "explanation": "とりわけ: đặc biệt là, nhất là (nổi bật hơn so với những thứ khác).",
+    "choice_meanings": {
+      "いよいよ": "cuối cùng thì, càng ngày càng",
+      "まさしく": "quả đúng là, đích thực",
+      "いっそう": "càng thêm, hơn nữa",
+      "とりわけ": "đặc biệt là, nhất là"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m2_09",
+    "mondai": "問題2",
+    "sentence": "職場の環境に満足していたので、その当時は転職など全く[ ]になかった。",
+    "answer": "念頭",
+    "choices": [
+      "念頭",
+      "本心",
+      "念願",
+      "内心"
+    ],
+    "meaning": "Vì hài lòng với môi trường làm việc nên lúc đó tôi hoàn toàn không nghĩ đến chuyện chuyển việc.",
+    "explanation": "念頭にない: hoàn toàn không nghĩ tới, không hề có trong tâm trí.",
+    "choice_meanings": {
+      "念頭": "trong đầu, tâm trí (念頭にある/ない)",
+      "本心": "thật lòng, bản tâm",
+      "念願": "ước nguyện, tâm nguyện",
+      "内心": "thâm tâm, trong lòng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m2_10",
+    "mondai": "問題2",
+    "sentence": "妹は今日が初めてのデートらしく、朝から[ ]して落ち着かない様子だ。",
+    "answer": "そわそわ",
+    "choices": [
+      "ぐらぐら",
+      "そわそわ",
+      "ぶらぶら",
+      "めそめそ"
+    ],
+    "meaning": "Em gái tôi hình như hôm nay có buổi hẹn hò đầu tiên, trông nó bồn chồn đứng ngồi không yên từ sáng.",
+    "explanation": "そわそわ: bồn chồn, hồi hộp, đứng ngồi không yên.",
+    "choice_meanings": {
+      "ぐらぐら": "lung lay, lắc lư",
+      "そわそわ": "bồn chồn, không yên",
+      "ぶらぶら": "đi lang thang, lủng lẳng",
+      "めそめそ": "sụt sùi, khóc thút thít"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m2_11",
+    "mondai": "問題2",
+    "sentence": "社長は、会社の将来を[ ]人材の育成に力を入れている。",
+    "answer": "になう",
+    "choices": [
+      "になう",
+      "いたわる",
+      "やしなう",
+      "かかげる"
+    ],
+    "meaning": "Giám đốc đang dồn sức đào tạo nguồn nhân lực gánh vác tương lai của công ty.",
+    "explanation": "になう (担う): gánh vác, đảm đương (thường dùng trong 将来を担う人材).",
+    "choice_meanings": {
+      "になう": "gánh vác, đảm đương",
+      "いたわる": "quan tâm, chăm sóc, an ủi",
+      "やしなう": "nuôi dưỡng, bồi dưỡng",
+      "かかげる": "giương cao, đề ra (mục tiêu)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m2_12",
+    "mondai": "問題2",
+    "sentence": "パーティーでは林さんが料理を作って、みんなにその[ ]を披露してくれた。",
+    "answer": "腕前",
+    "choices": [
+      "そぶり",
+      "しわざ",
+      "腕前",
+      "手間"
+    ],
+    "meaning": "Tại bữa tiệc, anh Hayashi đã tự tay nấu ăn và trổ tài nghệ của mình cho mọi người xem.",
+    "explanation": "腕前: tài nghệ, tay nghề (thường đi với 披露する hoặc 見せる).",
+    "choice_meanings": {
+      "そぶり": "cử chỉ, thái độ",
+      "しわざ": "hành động, việc làm (thường mang nghĩa xấu)",
+      "腕前": "tài nghệ, tay nghề",
+      "手間": "công sức, thời gian"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m2_13",
+    "mondai": "問題2",
+    "sentence": "自分の考えに自信がなくて発言するのを[ ]いるうちに、議論が先に進んでしまった。",
+    "answer": "ためらって",
+    "choices": [
+      "遠ざけて",
+      "ためらって",
+      "案じて",
+      "よけて"
+    ],
+    "meaning": "Trong lúc còn đang do dự không dám phát biểu vì thiếu tự tin vào suy nghĩ của bản thân, cuộc thảo luận đã trôi qua mất.",
+    "explanation": "ためらって (ためらう): do dự, lưỡng lự không dám làm.",
+    "choice_meanings": {
+      "遠ざけて": "tránh xa, lánh xa",
+      "ためらって": "do dự, lưỡng lự",
+      "案じて": "lo lắng, bận tâm",
+      "よけて": "né tránh, tránh ra"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m2_07",
+    "mondai": "問題2",
+    "sentence": "雨の降らない日がこれ以上続けば、農業に影響するだけでなく、日常生活にも[ ]を来すおそれがある。",
+    "answer": "支障",
+    "choices": [
+      "苦境",
+      "不況",
+      "支障",
+      "停滞"
+    ],
+    "meaning": "Nếu những ngày không mưa còn kéo dài hơn nữa, không chỉ ảnh hưởng đến nông nghiệp mà còn có nguy cơ gây trở ngại cho sinh hoạt hằng ngày.",
+    "explanation": "支障を来す: gây ra trở ngại, trục trặc cho việc gì đó.",
+    "choice_meanings": {
+      "苦境": "tình cảnh khó khăn",
+      "不況": "suy thoái kinh tế",
+      "支障": "trở ngại, trục trặc",
+      "停滞": "đình trệ, trì trệ"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m2_08",
+    "mondai": "問題2",
+    "sentence": "その空き地には、[ ]量のごみが捨てられて、山のようになっていた。",
+    "answer": "おびただしい",
+    "choices": [
+      "目まぐるしい",
+      "限りない",
+      "極まりない",
+      "おびただしい"
+    ],
+    "meaning": "Tại bãi đất trống đó, một lượng rác khổng lồ bị vứt bừa bãi, chất thành đống cao như núi.",
+    "explanation": "おびただしい: rất nhiều, vô số (miêu tả số lượng hoặc mức độ lớn đáng kinh ngạc).",
+    "choice_meanings": {
+      "目まぐるしい": "chóng mặt, thay đổi nhanh chóng",
+      "限りない": "vô hạn, không giới hạn",
+      "極まりない": "vô cùng, cực kỳ",
+      "おびただしい": "rất nhiều, vô số"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m2_09",
+    "mondai": "問題2",
+    "sentence": "この歌手は若者の間で[ ]な人気を誇っている。",
+    "answer": "絶大",
+    "choices": [
+      "絶大",
+      "膨大",
+      "偉大",
+      "強大"
+    ],
+    "meaning": "Ca sĩ này sở hữu sự nổi tiếng vô cùng to lớn trong giới trẻ.",
+    "explanation": "絶大な人気: sự nổi tiếng to lớn, vượt trội (thường kết hợp với 人気, 効果, 信頼).",
+    "choice_meanings": {
+      "絶大": "to lớn, tuyệt đối",
+      "膨大": "khổng lồ (dữ liệu, chi phí)",
+      "偉大": "vĩ đại",
+      "強大": "hùng mạnh, to lớn (quyền lực, quân sự)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m2_10",
+    "mondai": "問題2",
+    "sentence": "話し合いは平行線を[ ]、結局一致点を見いだせなかった。",
+    "answer": "たどり",
+    "choices": [
+      "あゆみ",
+      "たどり",
+      "なぞり",
+      "つたい"
+    ],
+    "meaning": "Cuộc thảo luận cứ đi theo hai đường thẳng song song, cuối cùng vẫn không tìm ra được điểm chung.",
+    "explanation": "平行線をたどる: cụm từ cố định chỉ cuộc bàn bạc không có điểm chung, không đi tới kết quả.",
+    "choice_meanings": {
+      "あゆみ": "bước đi",
+      "たどり": "lần theo, đi theo",
+      "なぞり": "tô theo, bắt chước theo",
+      "つたい": "men theo, dọc theo"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m2_11",
+    "mondai": "問題2",
+    "sentence": "弊社の採用試験では、筆記試験よりも面接に[ ]を置いています。",
+    "answer": "ウェイト",
+    "choices": [
+      "ウェイト",
+      "トップ",
+      "パワー",
+      "メイン"
+    ],
+    "meaning": "Trong kỳ thi tuyển dụng của công ty chúng tôi, phỏng vấn được đặt nặng trọng tâm hơn thi viết.",
+    "explanation": "ウェイトを置く: đặt trọng tâm, coi trọng phần nào đó.",
+    "choice_meanings": {
+      "ウェイト": "trọng lượng, trọng tâm",
+      "トップ": "đứng đầu, hàng đầu",
+      "パワー": "sức mạnh, năng lượng",
+      "メイン": "chính, chủ yếu"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m2_12",
+    "mondai": "問題2",
+    "sentence": "当選した林氏は取材に対して、今回の選挙は終盤まで[ ]を許さない厳しい戦いだったと語った。",
+    "answer": "予断",
+    "choices": [
+      "予期",
+      "見通し",
+      "見込み",
+      "予断"
+    ],
+    "meaning": "Trả lời phỏng vấn, ông Hayashi vừa trúng cử chia sẻ rằng cuộc bầu cử lần này là cuộc cạnh tranh khốc liệt không thể đoán trước kết quả cho đến tận chặng cuối.",
+    "explanation": "予断を許さない: không thể dự đoán trước được, tình huống căng thẳng đến phút chót.",
+    "choice_meanings": {
+      "予期": "dự đoán, lường trước",
+      "見通し": "triển vọng, dự đoán",
+      "見込み": "khả năng, triển vọng",
+      "予断": "phán đoán trước"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m2_13",
+    "mondai": "問題2",
+    "sentence": "田中さんはいつも手際よく[ ]仕事を進めている。",
+    "answer": "てきぱきと",
+    "choices": [
+      "めきめきと",
+      "さらさらと",
+      "てきぱきと",
+      "すくすくと"
+    ],
+    "meaning": "Anh Tanaka lúc nào cũng xử lý công việc một cách nhanh nhẹn và gọn gàng.",
+    "explanation": "てきぱきと: nhanh nhẹn, tháo vát, dứt khoát.",
+    "choice_meanings": {
+      "めきめきと": "tiến bộ rõ rệt, nhanh chóng",
+      "さらさらと": "trôi chảy, rì rào",
+      "てきぱきと": "nhanh nhẹn, gọn gàng",
+      "すくすくと": "lớn nhanh như thổi"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m2_07",
+    "mondai": "問題2",
+    "sentence": "議会に提出された条例は、賛成多数で[ ]された。",
+    "answer": "可決",
+    "choices": [
+      "判別",
+      "採取",
+      "選出",
+      "可決"
+    ],
+    "meaning": "Điều lệ được trình lên nghị viện đã được thông qua với đa số phiếu tán thành.",
+    "explanation": "可決: thông qua, phê chuẩn (dự luật, nghị quyết, điều lệ).",
+    "choice_meanings": {
+      "判別": "phân biệt",
+      "採取": "thu thập, lấy mẫu",
+      "選出": "bầu chọn, tuyển chọn",
+      "可決": "thông qua (luật, nghị quyết)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m2_08",
+    "mondai": "問題2",
+    "sentence": "この国に来たころは、言葉も通じず知人もいなくて、とても[ ]気持ちになったものだ。",
+    "answer": "心細い",
+    "choices": [
+      "かすかな",
+      "心細い",
+      "ひそかな",
+      "心無い"
+    ],
+    "meaning": "Hồi mới sang đất nước này, ngôn ngữ không thông mà người quen cũng chẳng có, tôi đã cảm thấy vô cùng cô đơn và bất an.",
+    "explanation": "心細い: cảm giác cô đơn, bất an, lẻ loi không có chỗ dựa.",
+    "choice_meanings": {
+      "かすかな": "thoang thoảng, mơ hồ",
+      "心細い": "cô đơn, bất an, lạc lõng",
+      "ひそかな": "thầm kín, lặng lẽ",
+      "心無い": "vô tâm, nhẫn tâm"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m2_09",
+    "mondai": "問題2",
+    "sentence": "A社は銀行からの支援によって経営の悪化を何とか[ ]ことができた。",
+    "answer": "食い止める",
+    "choices": [
+      "投げ出す",
+      "吸い上げる",
+      "打ち切る",
+      "食い止める"
+    ],
+    "meaning": "Nhờ sự hỗ trợ từ ngân hàng, công ty A đã có thể ngăn chặn được tình trạng kinh doanh xấu đi.",
+    "explanation": "食い止める: ngăn chặn, chặn đứng sự lan rộng hoặc suy giảm.",
+    "choice_meanings": {
+      "投げ出す": "bỏ dở, ném ra",
+      "吸い上げる": "hút lên, thu thập lên",
+      "打ち切る": "chấm dứt, ngừng lại",
+      "食い止める": "ngăn chặn, chặn đứng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m2_10",
+    "mondai": "問題2",
+    "sentence": "この会社の営業部では、社員一人一人に毎週厳しい[ ]が課されている。",
+    "answer": "ノルマ",
+    "choices": [
+      "キャリア",
+      "ノルマ",
+      "チーフ",
+      "コスト"
+    ],
+    "meaning": "Tại bộ phận kinh doanh của công ty này, mỗi nhân viên đều bị áp chỉ tiêu nghiêm ngặt hằng tuần.",
+    "explanation": "ノルマ: chỉ tiêu, định mức công việc được giao (cụm ノルマを課す).",
+    "choice_meanings": {
+      "キャリア": "sự nghiệp, kinh nghiệm",
+      "ノルマ": "chỉ tiêu, định mức",
+      "チーフ": "trưởng nhóm, người đứng đầu",
+      "コスト": "chi phí"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m2_11",
+    "mondai": "問題2",
+    "sentence": "今日の対談は、サッカー選手と物理学者という[ ]の組み合わせで行われる。",
+    "answer": "異色",
+    "choices": [
+      "異色",
+      "大差",
+      "変形",
+      "遠隔"
+    ],
+    "meaning": "Buổi đối thoại hôm nay được tổ chức với sự kết hợp đầy mới lạ giữa một cầu thủ bóng đá và một nhà vật lý học.",
+    "explanation": "異色: khác biệt, độc đáo, mới lạ so với thông thường.",
+    "choice_meanings": {
+      "異色": "độc đáo, khác lạ",
+      "大差": "chênh lệch lớn",
+      "変形": "biến dạng, biến hình",
+      "遠隔": "từ xa, khoảng cách xa"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m2_12",
+    "mondai": "問題2",
+    "sentence": "この美しい映像は、コンピュータの最新技術を[ ]して作られたものだ。",
+    "answer": "駆使",
+    "choices": [
+      "駆使",
+      "引用",
+      "充当",
+      "摂取"
+    ],
+    "meaning": "Những thước phim tuyệt đẹp này được tạo ra bằng cách vận dụng thành thạo công nghệ máy tính mới nhất.",
+    "explanation": "駆使: vận dụng thành thạo, khai thác tối đa công nghệ hoặc kỹ năng.",
+    "choice_meanings": {
+      "駆使": "vận dụng thành thạo",
+      "引用": "trích dẫn",
+      "充当": "phân bổ, sung vào",
+      "摂取": "hấp thụ, tiếp thu"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m2_13",
+    "mondai": "問題2",
+    "sentence": "この数年で数々の食品問題が発覚し、食の安全に対する信頼が[ ]はじめた。",
+    "answer": "揺らぎ",
+    "choices": [
+      "震え",
+      "浮かれ",
+      "揺らぎ",
+      "乱れ"
+    ],
+    "meaning": "Trong vài năm gần đây, hàng loạt vấn đề thực phẩm bị phanh phui khiến niềm tin đối với an toàn thực phẩm bắt đầu lung lay.",
+    "explanation": "揺らぐ: lung lay, dao động (thường dùng trong 信頼が揺らぐ).",
+    "choice_meanings": {
+      "震え": "run rẩy, rung động",
+      "浮かれ": "phấn khích, vui sướng",
+      "揺らぎ": "lung lay, dao động",
+      "乱れ": "rối loạn, hỗn loạn"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m2_07",
+    "mondai": "問題2",
+    "sentence": "現在、工場にあるすべての機械を24時間[ ]させて、生産量を増やしている。",
+    "answer": "稼働",
+    "choices": [
+      "展開",
+      "稼働",
+      "起動",
+      "運行"
+    ],
+    "meaning": "Hiện tại, nhà máy đang cho vận hành toàn bộ máy móc 24 giờ để tăng sản lượng.",
+    "explanation": "稼働: vận hành, hoạt động (máy móc, dây chuyền sản xuất, nhân công).",
+    "choice_meanings": {
+      "展開": "triển khai, mở rộng",
+      "稼働": "vận hành, hoạt động",
+      "起動": "khởi động (máy tính, thiết bị)",
+      "運行": "vận hành (tàu, xe buýt theo lịch)"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m2_08",
+    "mondai": "問題2",
+    "sentence": "世界中でインターネットの利用者数が[ ]勢いで伸びている。",
+    "answer": "すさまじい",
+    "choices": [
+      "慌ただしい",
+      "やかましい",
+      "勇ましい",
+      "すさまじい"
+    ],
+    "meaning": "Số lượng người dùng Internet trên toàn thế giới đang tăng trưởng với tốc độ kinh ngạc.",
+    "explanation": "すさまじい: mãnh liệt, khủng khiếp, đáng kinh ngạc.",
+    "choice_meanings": {
+      "慌ただしい": "vội vã, tất bật",
+      "やかましい": "ồn ào, khắt khe",
+      "勇ましい": "dũng mãnh, hùng dũng",
+      "すさまじい": "mãnh liệt, khủng khiếp"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m2_09",
+    "mondai": "問題2",
+    "sentence": "海外に赴任したときは、言葉や習慣の違いから様々な困難に[ ]した。",
+    "answer": "直面",
+    "choices": [
+      "隣接",
+      "直面",
+      "近接",
+      "対面"
+    ],
+    "meaning": "Khi được cử đi công tác ở nước ngoài, tôi đã phải đối mặt với nhiều khó khăn do khác biệt về ngôn ngữ và tập quán.",
+    "explanation": "直面: đối mặt, đương đầu (thường đi với 困難, 問題, 危機).",
+    "choice_meanings": {
+      "隣接": "tiếp giáp, liền kề",
+      "直面": "đối mặt, đương đầu",
+      "近接": "kề cận, gần gũi",
+      "対面": "đối diện, gặp mặt trực tiếp"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m2_10",
+    "mondai": "問題2",
+    "sentence": "失敗は誰にでもあるのだから、いつまでも[ ]していないで、元気を出してよ。",
+    "answer": "くよくよ",
+    "choices": [
+      "くよくよ",
+      "のろのろ",
+      "ひっそり",
+      "ふんわり"
+    ],
+    "meaning": "Ai mà chẳng có lúc thất bại, đừng cứ mãi ủ rũ buồn phiền nữa, hãy vui lên đi nào.",
+    "explanation": "くよくよ: buồn rầu, lo nghĩ vẩn vơ không dứt về chuyện đã qua.",
+    "choice_meanings": {
+      "くよくよ": "buồn rầu, lo nghĩ vẩn vơ",
+      "のろのろ": "chậm chạp, lề mề",
+      "ひっそり": "lặng lẽ, vắng vẻ",
+      "ふんわり": "mềm mại, nhẹ nhàng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m2_11",
+    "mondai": "問題2",
+    "sentence": "二つの発表は優劣をつけがたいが、[ ]選ぶなら後者のほうだ。",
+    "answer": "しいて",
+    "choices": [
+      "よほど",
+      "いっそう",
+      "しいて",
+      "いかにも"
+    ],
+    "meaning": "Hai bài thuyết trình khó phân thắng bại, nhưng nếu nhất định phải chọn thì sẽ chọn bài sau.",
+    "explanation": "しいて (強いて): cố, gượng, nếu bắt buộc phải làm điều gì đó.",
+    "choice_meanings": {
+      "よほど": "rất, lắm, đến mức",
+      "いっそう": "càng thêm, hơn nữa",
+      "しいて": "cố, gượng, nếu nhất định phải",
+      "いかにも": "quả thật là, đúng như vẻ ngoài"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m2_12",
+    "mondai": "問題2",
+    "sentence": "以下の条件に一つでも[ ]する人は、必ず事務室に申し出てください。",
+    "answer": "該当",
+    "choices": [
+      "該当",
+      "順応",
+      "相当",
+      "適応"
+    ],
+    "meaning": "Những ai đáp ứng dù chỉ một trong các điều kiện dưới đây, nhất định phải báo với văn phòng.",
+    "explanation": "該当: thuộc diện, phù hợp, khớp với điều kiện hoặc tiêu chuẩn nêu ra.",
+    "choice_meanings": {
+      "該当": "phù hợp, thuộc diện",
+      "順応": "thích nghi, thích ứng",
+      "相当": "tương đương, xứng đáng",
+      "適応": "thích ứng, phù hợp"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m2_13",
+    "mondai": "問題2",
+    "sentence": "机の上に置いたはずのレポートが見つからないが、ほかの書類や資料に[ ]しまったのだろうか。",
+    "answer": "紛れて",
+    "choices": [
+      "なじんで",
+      "絡んで",
+      "おさまって",
+      "紛れて"
+    ],
+    "meaning": "Bản báo cáo lẽ ra để trên bàn mà tìm mãi không thấy, phải chăng nó đã bị lẫn vào đống giấy tờ và tài liệu khác rồi?",
+    "explanation": "紛れて (紛れる): bị lẫn vào, hòa lẫn khiến khó tìm thấy.",
+    "choice_meanings": {
+      "なじんで": "quen thuộc, hòa nhập",
+      "絡んで": "quấn vào, liên quan",
+      "おさまって": "ổn định lại, nằm gọn",
+      "紛れて": "lẫn vào, trà trộn vào"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m2_07",
+    "mondai": "問題2",
+    "sentence": "何度も交渉した末に、ようやく両社は[ ]して、契約が成立した。",
+    "answer": "合意",
+    "choices": [
+      "合意",
+      "帰結",
+      "適用",
+      "順応"
+    ],
+    "meaning": "Sau nhiều lần đàm phán, cuối cùng hai công ty đã đạt được thỏa thuận và hợp đồng được ký kết.",
+    "explanation": "合意: đồng thuận, nhất trí ý kiến giữa các bên.",
+    "choice_meanings": {
+      "合意": "đồng thuận, nhất trí",
+      "帰結": "kết luận, kết cục",
+      "適用": "áp dụng",
+      "順応": "thích nghi, thích ứng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m2_08",
+    "mondai": "問題2",
+    "sentence": "鈴木選手の活躍は、テレビや新聞など、様々な[ ]で紹介された。",
+    "answer": "メディア",
+    "choices": [
+      "データベース",
+      "コミュニケーション",
+      "メディア",
+      "スクリーン"
+    ],
+    "meaning": "Màn thể hiện xuất sắc của vận động viên Suzuki đã được giới thiệu trên nhiều phương tiện truyền thông như tivi và báo chí.",
+    "explanation": "メディア: phương tiện truyền thông đại chúng.",
+    "choice_meanings": {
+      "データベース": "cơ sở dữ liệu",
+      "コミュニケーション": "giao tiếp",
+      "メディア": "phương tiện truyền thông",
+      "スクリーン": "màn hình, màn ảnh"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m2_09",
+    "mondai": "問題2",
+    "sentence": "来週の研修会への参加は、[ ]はしませんので、希望者のみ申し込んでください。",
+    "answer": "強制",
+    "choices": [
+      "強制",
+      "圧迫",
+      "束縛",
+      "固執"
+    ],
+    "meaning": "Việc tham gia buổi tập huấn tuần tới không bắt buộc nên chỉ những ai có nguyện vọng mới cần đăng ký.",
+    "explanation": "強制: ép buộc, bắt buộc phải làm.",
+    "choice_meanings": {
+      "強制": "ép buộc, bắt buộc",
+      "圧迫": "áp bức, chèn ép",
+      "束縛": "trói buộc, ràng buộc",
+      "固執": "cố chấp, khăng khăng"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m2_10",
+    "mondai": "問題2",
+    "sentence": "高橋さんは明るくて[ ]だから、そんな細かいことは気にしないと思うよ。",
+    "answer": "おおらか",
+    "choices": [
+      "あざやか",
+      "おおらか",
+      "すみやか",
+      "ささやか"
+    ],
+    "meaning": "Takahashi tính tình vui vẻ lại rộng lượng nên tôi nghĩ anh ấy sẽ không để bụng chuyện nhỏ nhặt như vậy đâu.",
+    "explanation": "おおらか: rộng lượng, cởi mở, phóng khoáng, không câu nệ.",
+    "choice_meanings": {
+      "あざやか": "rực rỡ, khéo léo, sắc nét",
+      "おおらか": "rộng lượng, phóng khoáng",
+      "すみやか": "nhanh chóng, mau lẹ",
+      "ささやか": "nhỏ bé, giản dị"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m2_11",
+    "mondai": "問題2",
+    "sentence": "この歌は、子供からお年寄りまで[ ]年齢層に親しまれている。",
+    "answer": "幅広い",
+    "choices": [
+      "分厚い",
+      "幅広い",
+      "広大な",
+      "重厚な"
+    ],
+    "meaning": "Bài hát này được nhiều lứa tuổi yêu thích, từ trẻ em cho đến người lớn tuổi.",
+    "explanation": "幅広い: rộng rãi, đa dạng (thường đi với 年齢層, 知識, 分野).",
+    "choice_meanings": {
+      "分厚い": "dày dặn, dày cộp",
+      "幅広い": "rộng rãi, đa dạng",
+      "広大な": "rộng lớn, bao la",
+      "重厚な": "trang trọng, sâu sắc"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m2_12",
+    "mondai": "問題2",
+    "sentence": "この小説の主人公は、非常に感情の[ ]が激しい人物だと思う。",
+    "answer": "起伏",
+    "choices": [
+      "高低",
+      "出没",
+      "明暗",
+      "起伏"
+    ],
+    "meaning": "Tôi nghĩ nhân vật chính của cuốn tiểu thuyết này là người có cảm xúc lên xuống rất thất thường.",
+    "explanation": "感情の起伏: sự thăng trầm, biến động lên xuống của cảm xúc.",
+    "choice_meanings": {
+      "高低": "cao thấp",
+      "出没": "xuất hiện rồi biến mất",
+      "明暗": "sáng tối, tương phản",
+      "起伏": "sự lên xuống, thăng trầm"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m2_13",
+    "mondai": "問題2",
+    "sentence": "森さんは、その話を聞いた時は動揺していたが、次第にいつもの冷静さを[ ]。",
+    "answer": "取り戻した",
+    "choices": [
+      "引き寄せた",
+      "呼び込んだ",
+      "取り戻した",
+      "受け入れた"
+    ],
+    "meaning": "Anh Mori lúc mới nghe chuyện thì có chút dao động, nhưng dần dần đã lấy lại được sự bình tĩnh như thường ngày.",
+    "explanation": "取り戻した (取り戻す): lấy lại, khôi phục lại trạng thái ban đầu.",
+    "choice_meanings": {
+      "引き寄せた": "kéo lại gần, thu hút",
+      "呼び込んだ": "gọi vào, mời vào",
+      "取り戻した": "lấy lại, khôi phục lại",
+      "受け入れた": "chấp nhận, tiếp nhận"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m2_07",
+    "mondai": "問題2",
+    "sentence": "今回の事故から得た[ ]をもとに、再発を防止するための対策を立てた。",
+    "answer": "教訓",
+    "choices": [
+      "触発",
+      "啓発",
+      "教養",
+      "教訓"
+    ],
+    "meaning": "Dựa trên bài học kinh nghiệm rút ra từ sự cố lần này, chúng tôi đã lập đối sách để phòng ngừa tái diễn.",
+    "explanation": "教訓: bài học kinh nghiệm rút ra từ thất bại hoặc sự cố.",
+    "choice_meanings": {
+      "触発": "khơi gợi, kích thích",
+      "啓発": "khai sáng, nâng cao nhận thức",
+      "教養": "giáo dưỡng, kiến thức văn hóa",
+      "教訓": "bài học kinh nghiệm"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m2_08",
+    "mondai": "問題2",
+    "sentence": "林さんは服の[ ]が抜群で、いつもすてきな服装をしている。",
+    "answer": "センス",
+    "choices": [
+      "センス",
+      "タイミング",
+      "ステップ",
+      "ニュアンス"
+    ],
+    "meaning": "Chị Hayashi có gu ăn mặc cực kỳ tinh tế, lúc nào cũng diện trang phục rất đẹp.",
+    "explanation": "センス: gu thẩm mỹ, khiếu, cảm quan (服のセンス).",
+    "choice_meanings": {
+      "センス": "gu thẩm mỹ, khiếu",
+      "タイミング": "thời điểm, nhịp điệu",
+      "ステップ": "bước, giai đoạn",
+      "ニュアンス": "sắc thái, hàm ý"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m2_09",
+    "mondai": "問題2",
+    "sentence": "A社は、開発した技術が[ ]するのを防ぐため、管理体制を強化した。",
+    "answer": "流出",
+    "choices": [
+      "展開",
+      "発散",
+      "流出",
+      "転向"
+    ],
+    "meaning": "Công ty A đã tăng cường hệ thống quản lý để ngăn chặn công nghệ do mình phát triển bị rò rỉ ra ngoài.",
+    "explanation": "流出: sự rò rỉ, tuồn ra ngoài (thông tin, công nghệ, nhân tài).",
+    "choice_meanings": {
+      "展開": "triển khai, mở rộng",
+      "発散": "phát tán, giải tỏa",
+      "流出": "rò rỉ, chảy ra ngoài",
+      "転向": "chuyển hướng, đổi lập trường"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m2_10",
+    "mondai": "問題2",
+    "sentence": "どんな苦難に直面しても、最善を[ ]よう努めている。",
+    "answer": "尽くす",
+    "choices": [
+      "遂げる",
+      "尽くす",
+      "果たす",
+      "極める"
+    ],
+    "meaning": "Dù phải đối mặt với gian nan nào đi nữa, tôi vẫn luôn cố gắng làm hết sức mình.",
+    "explanation": "最善を尽くす: dốc hết sức lực, làm tốt nhất có thể.",
+    "choice_meanings": {
+      "遂げる": "hoàn thành, đạt được",
+      "尽くす": "dốc hết, làm hết sức",
+      "果たす": "hoàn thành, thực hiện (trách nhiệm)",
+      "極める": "đạt đến tột đỉnh"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m2_11",
+    "mondai": "問題2",
+    "sentence": "駅から博物館まではバスが[ ]出ているので、ほとんど待たずに乗ることができる。",
+    "answer": "頻繁に",
+    "choices": [
+      "頻繁に",
+      "緊密に",
+      "活発に",
+      "円滑に"
+    ],
+    "meaning": "Từ nhà ga đến bảo tàng có xe buýt chạy liên tục nên hầu như không phải chờ đợi mà vẫn lên xe được.",
+    "explanation": "頻繁に: thường xuyên, liên tục với tần suất cao.",
+    "choice_meanings": {
+      "頻繁に": "thường xuyên, liên tục",
+      "緊密に": "chặt chẽ, mật thiết",
+      "活発に": "sôi nổi, tích cực",
+      "円滑に": "trôi chảy, suôn sẻ"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m2_12",
+    "mondai": "問題2",
+    "sentence": "一日中歩いて[ ]疲れたので、今夜はゆっくり休みたい。",
+    "answer": "へとへとに",
+    "choices": [
+      "すっかり",
+      "からからに",
+      "へとへとに",
+      "ぎっしり"
+    ],
+    "meaning": "Đi bộ suốt cả ngày khiến tôi mệt rã rời, tối nay chỉ muốn nghỉ ngơi thư giãn thôi.",
+    "explanation": "へとへとに: mệt lử, mệt rã rời, kiệt sức.",
+    "choice_meanings": {
+      "すっかり": "hoàn toàn, hẳn",
+      "からからに": "khô khốc, khô kiệt",
+      "へとへとに": "mệt rã rời, kiệt sức",
+      "ぎっしり": "chật ních, ken đặc"
+    },
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m2_13",
+    "mondai": "問題2",
+    "sentence": "母に相談したかったが、忙しそうだったので、なかなか話を[ ]ことができなかった。",
+    "answer": "切り出す",
+    "choices": [
+      "押し込む",
+      "切り出す",
+      "割り当てる",
+      "持ち上げる"
+    ],
+    "meaning": "Tôi muốn bàn bạc với mẹ nhưng thấy mẹ có vẻ bận nên mãi vẫn không mở lời được.",
+    "explanation": "話を切り出す: mở lời, bắt đầu gợi chuyện để nói về vấn đề gì đó.",
+    "choice_meanings": {
+      "押し込む": "nhét vào, đẩy vào",
+      "切り出す": "mở lời, khơi mào câu chuyện",
+      "割り当てる": "phân bổ, chỉ định",
+      "持ち上げる": "nhấc lên, tâng bốc"
+    },
+    "level": "N1"
   }
 ]

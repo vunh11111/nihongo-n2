@@ -610,5 +610,821 @@
     "meaning": "kỹ năng, sự khéo léo, tác phong",
     "level": "N1",
     "han_viet": "THỦ TẾ"
+  },
+  {
+    "id": "n1_2016_12_m1_01",
+    "mondai": "問題1",
+    "sentence": "社会活動に参加することで、[人脈]を広げることができた。",
+    "word": "人脈",
+    "reading": "じんみゃく",
+    "answer": "じんみゃく",
+    "choices": [
+      "じんみゃく",
+      "じんまく",
+      "にんみゃく",
+      "にんまく"
+    ],
+    "meaning": "mối quan hệ, mạng lưới quan hệ",
+    "level": "N1",
+    "han_viet": "NHÂN MẠCH"
+  },
+  {
+    "id": "n1_2016_12_m1_02",
+    "mondai": "問題1",
+    "sentence": "鈴木さんは指摘がいつも的確で、本当に[賢い]人だと思う。",
+    "word": "賢い",
+    "reading": "かしこい",
+    "answer": "かしこい",
+    "choices": [
+      "するどい",
+      "かしこい",
+      "すごい",
+      "えらい"
+    ],
+    "meaning": "thông minh, sáng suốt",
+    "level": "N1",
+    "han_viet": "HIỀN"
+  },
+  {
+    "id": "n1_2016_12_m1_03",
+    "mondai": "問題1",
+    "sentence": "文化の違いが食生活に[顕著]に表れている。",
+    "word": "顕著",
+    "reading": "けんちょ",
+    "answer": "けんちょ",
+    "choices": [
+      "げんちょ",
+      "けんしょ",
+      "けんちょ",
+      "げんしょ"
+    ],
+    "meaning": "rõ rệt, nổi bật",
+    "level": "N1",
+    "han_viet": "HIỂN TRỨ"
+  },
+  {
+    "id": "n1_2016_12_m1_04",
+    "mondai": "問題1",
+    "sentence": "相談の内容は[多岐]にわたった。",
+    "word": "多岐",
+    "reading": "たき",
+    "answer": "たき",
+    "choices": [
+      "たき",
+      "たじ",
+      "たぎ",
+      "たし"
+    ],
+    "meaning": "nhiều nhánh, đa dạng",
+    "level": "N1",
+    "han_viet": "ĐA KỲ"
+  },
+  {
+    "id": "n1_2016_12_m1_05",
+    "mondai": "問題1",
+    "sentence": "その風習は、今はもう[廃れて]しまった。",
+    "word": "廃れて",
+    "reading": "すたれて",
+    "answer": "すたれて",
+    "choices": [
+      "くずれて",
+      "かすれて",
+      "つぶれて",
+      "すたれて"
+    ],
+    "meaning": "mai một, lỗi thời",
+    "level": "N1",
+    "han_viet": "PHẾ"
+  },
+  {
+    "id": "n1_2016_12_m1_06",
+    "mondai": "問題1",
+    "sentence": "家賃の[相場]は地域によって違う。",
+    "word": "相場",
+    "reading": "そうば",
+    "answer": "そうば",
+    "choices": [
+      "あいば",
+      "そうば",
+      "あいじょう",
+      "そうじょう"
+    ],
+    "meaning": "giá thị trường, mức giá chung",
+    "level": "N1",
+    "han_viet": "TƯƠNG TRÀNG"
+  },
+  {
+    "id": "n1_2013_07_m1_01",
+    "mondai": "問題1",
+    "sentence": "それは[愚か]な行動だった。",
+    "word": "愚か",
+    "reading": "おろか",
+    "answer": "おろか",
+    "choices": [
+      "したたか",
+      "ひそか",
+      "すみやか",
+      "おろか"
+    ],
+    "meaning": "ngu ngốc, dại dột",
+    "level": "N1",
+    "han_viet": "NGU"
+  },
+  {
+    "id": "n1_2013_07_m1_02",
+    "mondai": "問題1",
+    "sentence": "相手チームの[巧妙]な作戦に引っかかってしまった。",
+    "word": "巧妙",
+    "reading": "こうみょう",
+    "answer": "こうみょう",
+    "choices": [
+      "こうしょう",
+      "こうみょう",
+      "きみょう",
+      "きしょう"
+    ],
+    "meaning": "khéo léo, tinh vi",
+    "level": "N1",
+    "han_viet": "XẢO DIỆU"
+  },
+  {
+    "id": "n1_2013_07_m1_03",
+    "mondai": "問題1",
+    "sentence": "町の公園は人々の[憩い]の場として親しまれている。",
+    "word": "憩い",
+    "reading": "いこい",
+    "answer": "いこい",
+    "choices": [
+      "うるおい",
+      "つどい",
+      "にぎわい",
+      "いこい"
+    ],
+    "meaning": "sự nghỉ ngơi, thư giãn",
+    "level": "N1",
+    "han_viet": "KHẾ"
+  },
+  {
+    "id": "n1_2013_07_m1_04",
+    "mondai": "問題1",
+    "sentence": "この製品は[需要]が高く、生産が追いつかない。",
+    "word": "需要",
+    "reading": "じゅよう",
+    "answer": "じゅよう",
+    "choices": [
+      "しゅよう",
+      "じゅうよう",
+      "じゅよう",
+      "しゅうよう"
+    ],
+    "meaning": "nhu cầu",
+    "level": "N1",
+    "han_viet": "NHU YẾU"
+  },
+  {
+    "id": "n1_2013_07_m1_05",
+    "mondai": "問題1",
+    "sentence": "道路の拡張工事によって、渋滞が[緩和]された。",
+    "word": "緩和",
+    "reading": "かんわ",
+    "answer": "かんわ",
+    "choices": [
+      "たんわ",
+      "がんわ",
+      "かんわ",
+      "だんわ"
+    ],
+    "meaning": "làm dịu, giảm nhẹ, nới lỏng",
+    "level": "N1",
+    "han_viet": "HOÃN HÒA"
+  },
+  {
+    "id": "n1_2013_07_m1_06",
+    "mondai": "問題1",
+    "sentence": "工場の[跡地]が公園になった。",
+    "word": "跡地",
+    "reading": "あとち",
+    "answer": "あとち",
+    "choices": [
+      "あとち",
+      "あとじ",
+      "せきち",
+      "せきじ"
+    ],
+    "meaning": "nền đất cũ, di chỉ",
+    "level": "N1",
+    "han_viet": "TÍCH ĐỊA"
+  },
+  {
+    "id": "n1_2013_12_m1_01",
+    "mondai": "問題1",
+    "sentence": "関係者から話を聞いて、ようやく現状が[把握]できた。",
+    "word": "把握",
+    "reading": "はあく",
+    "answer": "はあく",
+    "choices": [
+      "ばおく",
+      "はおく",
+      "ばあく",
+      "はあく"
+    ],
+    "meaning": "nắm bắt, hiểu rõ",
+    "level": "N1",
+    "han_viet": "BẢ ÁC"
+  },
+  {
+    "id": "n1_2013_12_m1_02",
+    "mondai": "問題1",
+    "sentence": "社長の発言に[憤り]を感じる。",
+    "word": "憤り",
+    "reading": "いきどおり",
+    "answer": "いきどおり",
+    "choices": [
+      "あせり",
+      "こだわり",
+      "いきどおり",
+      "いかり"
+    ],
+    "meaning": "sự phẫn nộ, tức giận",
+    "level": "N1",
+    "han_viet": "PHẪN"
+  },
+  {
+    "id": "n1_2013_12_m1_03",
+    "mondai": "問題1",
+    "sentence": "その話の[趣旨]がよくわからなかった。",
+    "word": "趣旨",
+    "reading": "しゅし",
+    "answer": "しゅし",
+    "choices": [
+      "しゅし",
+      "しゅじ",
+      "しゅうし",
+      "しゅうじ"
+    ],
+    "meaning": "mục đích, ý chính",
+    "level": "N1",
+    "han_viet": "THÚ CHỈ"
+  },
+  {
+    "id": "n1_2013_12_m1_04",
+    "mondai": "問題1",
+    "sentence": "兄は大学で[日夜]研究に励んでいる。",
+    "word": "日夜",
+    "reading": "にちや",
+    "answer": "にちや",
+    "choices": [
+      "にちよ",
+      "じつよ",
+      "にちや",
+      "じつや"
+    ],
+    "meaning": "ngày đêm",
+    "level": "N1",
+    "han_viet": "NHẬT DẠ"
+  },
+  {
+    "id": "n1_2013_12_m1_05",
+    "mondai": "問題1",
+    "sentence": "川田さんは最後まで自分の主張を[貫いた]。",
+    "word": "貫いた",
+    "reading": "つらぬいた",
+    "answer": "つらぬいた",
+    "choices": [
+      "つらぬいた",
+      "つらむいた",
+      "すらぬいた",
+      "すらむいた"
+    ],
+    "meaning": "giữ vững, theo đuổi đến cùng",
+    "level": "N1",
+    "han_viet": "QUÁN"
+  },
+  {
+    "id": "n1_2013_12_m1_06",
+    "mondai": "問題1",
+    "sentence": "この30年で、この国の[貧富]の差は縮まってきている。",
+    "word": "貧富",
+    "reading": "ひんぷ",
+    "answer": "ひんぷ",
+    "choices": [
+      "ひんふ",
+      "ひんぷ",
+      "びんふ",
+      "びんぷ"
+    ],
+    "meaning": "giàu nghèo",
+    "level": "N1",
+    "han_viet": "BẦN PHÚ"
+  },
+  {
+    "id": "n1_2014_07_m1_01",
+    "mondai": "問題1",
+    "sentence": "今回の大会では、若手の[躍進]が目立った。",
+    "word": "躍進",
+    "reading": "やくしん",
+    "answer": "やくしん",
+    "choices": [
+      "やくしん",
+      "ようしん",
+      "たくしん",
+      "とうしん"
+    ],
+    "meaning": "sự tiến bước nhảy vọt, phát triển mạnh mẽ",
+    "level": "N1",
+    "han_viet": "DƯỢC TIẾN"
+  },
+  {
+    "id": "n1_2014_07_m1_02",
+    "mondai": "問題1",
+    "sentence": "計画をきちんと[遂行]することが大切だ。",
+    "word": "遂行",
+    "reading": "すいこう",
+    "answer": "すいこう",
+    "choices": [
+      "しっこう",
+      "すいこう",
+      "すいぎょう",
+      "しつぎょう"
+    ],
+    "meaning": "thực hiện, hoàn thành",
+    "level": "N1",
+    "han_viet": "TOẠI HÀNH"
+  },
+  {
+    "id": "n1_2014_07_m1_03",
+    "mondai": "問題1",
+    "sentence": "作者の思いがこの一言に[凝縮]されている。",
+    "word": "凝縮",
+    "reading": "ぎょうしゅく",
+    "answer": "ぎょうしゅく",
+    "choices": [
+      "のしゅく",
+      "のうしゅく",
+      "ぎしゅく",
+      "ぎょうしゅく"
+    ],
+    "meaning": "cô đọng, ngưng tụ",
+    "level": "N1",
+    "han_viet": "NGƯNG SÚC"
+  },
+  {
+    "id": "n1_2014_07_m1_04",
+    "mondai": "問題1",
+    "sentence": "どの親もわが子が[健やか]に育つことを願っている。",
+    "word": "健やか",
+    "reading": "すこやか",
+    "answer": "すこやか",
+    "choices": [
+      "しとやか",
+      "おだやか",
+      "すこやか",
+      "さわやか"
+    ],
+    "meaning": "khỏe mạnh, lành mạnh",
+    "level": "N1",
+    "han_viet": "KIỆN"
+  },
+  {
+    "id": "n1_2014_07_m1_05",
+    "mondai": "問題1",
+    "sentence": "このセンターは、日本のがん研究の[中枢]を担っている。",
+    "word": "中枢",
+    "reading": "ちゅうすう",
+    "answer": "ちゅうすう",
+    "choices": [
+      "ちゅうかく",
+      "ちゅうすう",
+      "ちゅうしゅう",
+      "ちゅうきゃく"
+    ],
+    "meaning": "trung tâm, đầu não, nòng cốt",
+    "level": "N1",
+    "han_viet": "TRUNG XU"
+  },
+  {
+    "id": "n1_2014_07_m1_06",
+    "mondai": "問題1",
+    "sentence": "介護制度の整備が遅れているという事実は[否めない]だろう。",
+    "word": "否めない",
+    "reading": "いなめない",
+    "answer": "いなめない",
+    "choices": [
+      "いなめない",
+      "ひめない",
+      "こばめない",
+      "ゆがめない"
+    ],
+    "meaning": "không thể phủ nhận",
+    "level": "N1",
+    "han_viet": "PHỦ"
+  },
+  {
+    "id": "n1_2014_12_m1_01",
+    "mondai": "問題1",
+    "sentence": "これから[概略]をご説明します。",
+    "word": "概略",
+    "reading": "がいりゃく",
+    "answer": "がいりゃく",
+    "choices": [
+      "がいかく",
+      "きかく",
+      "がいりゃく",
+      "きりゃく"
+    ],
+    "meaning": "khái lược, tóm tắt",
+    "level": "N1",
+    "han_viet": "KHÁI LƯỢC"
+  },
+  {
+    "id": "n1_2014_12_m1_02",
+    "mondai": "問題1",
+    "sentence": "面接には、しっかりと準備をして[臨みたい]と思う。",
+    "word": "臨みたい",
+    "reading": "のぞみたい",
+    "answer": "のぞみたい",
+    "choices": [
+      "あからみたい",
+      "いどみたい",
+      "はげみたい",
+      "のぞみたい"
+    ],
+    "meaning": "đối mặt, tham dự",
+    "level": "N1",
+    "han_viet": "LÂM"
+  },
+  {
+    "id": "n1_2014_12_m1_03",
+    "mondai": "問題1",
+    "sentence": "昨日、[督促]の電話がかかってきた。",
+    "word": "督促",
+    "reading": "とくそく",
+    "answer": "とくそく",
+    "choices": [
+      "さいそく",
+      "とくそく",
+      "さいぞく",
+      "とくぞく"
+    ],
+    "meaning": "thúc giục, đôn đốc",
+    "level": "N1",
+    "han_viet": "ĐỐC XÚC"
+  },
+  {
+    "id": "n1_2014_12_m1_04",
+    "mondai": "問題1",
+    "sentence": "春になり、辺りには花の香りが[漂い]はじめた。",
+    "word": "漂い",
+    "reading": "ただよい",
+    "answer": "ただよい",
+    "choices": [
+      "さまよい",
+      "うるおい",
+      "ただよい",
+      "におい"
+    ],
+    "meaning": "thoang thoảng, trôi dạt, lơ lửng",
+    "level": "N1",
+    "han_viet": "PHIÊU"
+  },
+  {
+    "id": "n1_2014_12_m1_05",
+    "mondai": "問題1",
+    "sentence": "応募作品を[厳正]に審査した。",
+    "word": "厳正",
+    "reading": "げんせい",
+    "answer": "げんせい",
+    "choices": [
+      "げんせい",
+      "げんしょう",
+      "がんせい",
+      "がんしょう"
+    ],
+    "meaning": "nghiêm chính, công minh",
+    "level": "N1",
+    "han_viet": "NGHIÊM CHÍNH"
+  },
+  {
+    "id": "n1_2014_12_m1_06",
+    "mondai": "問題1",
+    "sentence": "これ以上[拒んで]もしかたない。",
+    "word": "拒んで",
+    "reading": "こばんで",
+    "answer": "こばんで",
+    "choices": [
+      "うらんで",
+      "おがんで",
+      "にくんで",
+      "こばんで"
+    ],
+    "meaning": "từ chối, cự tuyệt",
+    "level": "N1",
+    "han_viet": "CỰ"
+  },
+  {
+    "id": "n1_2015_07_m1_01",
+    "mondai": "問題1",
+    "sentence": "申込書にパスポートのコピーを[添付]した。",
+    "word": "添付",
+    "reading": "てんぷ",
+    "answer": "てんぷ",
+    "choices": [
+      "でんふ",
+      "てんふ",
+      "でんぷ",
+      "てんぷ"
+    ],
+    "meaning": "đính kèm",
+    "level": "N1",
+    "han_viet": "THIÊM PHÓ"
+  },
+  {
+    "id": "n1_2015_07_m1_02",
+    "mondai": "問題1",
+    "sentence": "学生に[慕われる]教師になりたい。",
+    "word": "慕われる",
+    "reading": "したわれる",
+    "answer": "したわれる",
+    "choices": [
+      "したわれる",
+      "したがわれる",
+      "うやまわれる",
+      "ともなわれる"
+    ],
+    "meaning": "được yêu mến, ngưỡng mộ",
+    "level": "N1",
+    "han_viet": "MỘ"
+  },
+  {
+    "id": "n1_2015_07_m1_03",
+    "mondai": "問題1",
+    "sentence": "商品に[破損]があった場合は交換いたします。",
+    "word": "破損",
+    "reading": "はそん",
+    "answer": "はそん",
+    "choices": [
+      "はいん",
+      "はそん",
+      "ひいん",
+      "ひそん"
+    ],
+    "meaning": "hư hỏng, đổ vỡ",
+    "level": "N1",
+    "han_viet": "PHÁ TỔN"
+  },
+  {
+    "id": "n1_2015_07_m1_04",
+    "mondai": "問題1",
+    "sentence": "この件は、すでに部長の[承諾]を得ている。",
+    "word": "承諾",
+    "reading": "しょうだく",
+    "answer": "しょうだく",
+    "choices": [
+      "しゅうだく",
+      "しょうにん",
+      "しゅうにん",
+      "しょうだく"
+    ],
+    "meaning": "sự chấp thuận, đồng ý",
+    "level": "N1",
+    "han_viet": "THỪA NẶC"
+  },
+  {
+    "id": "n1_2015_07_m1_05",
+    "mondai": "問題1",
+    "sentence": "庭に[淡い]ピンクの花が咲いている。",
+    "word": "淡い",
+    "reading": "あわい",
+    "answer": "あわい",
+    "choices": [
+      "あさい",
+      "はかない",
+      "あわい",
+      "きよい"
+    ],
+    "meaning": "nhạt, phớt",
+    "level": "N1",
+    "han_viet": "ĐẠM"
+  },
+  {
+    "id": "n1_2015_07_m1_06",
+    "mondai": "問題1",
+    "sentence": "個々の事情を考えず、[画一的]に判断するのはよくない。",
+    "word": "画一的",
+    "reading": "かくいつてき",
+    "answer": "かくいつてき",
+    "choices": [
+      "かくいちてき",
+      "かくいつてき",
+      "がいちてき",
+      "がいってき"
+    ],
+    "meaning": "rập khuôn, đồng loạt",
+    "level": "N1",
+    "han_viet": "HOẠCH NHẤT ĐÍCH"
+  },
+  {
+    "id": "n1_2015_12_m1_01",
+    "mondai": "問題1",
+    "sentence": "決勝の素晴らしい試合に観客は[興奮]した。",
+    "word": "興奮",
+    "reading": "こうふん",
+    "answer": "こうふん",
+    "choices": [
+      "こうふん",
+      "きょうふん",
+      "きょうぶん",
+      "こうぶん"
+    ],
+    "meaning": "phấn khích, hưng phấn",
+    "level": "N1",
+    "han_viet": "HƯNG PHẤN"
+  },
+  {
+    "id": "n1_2015_12_m1_02",
+    "mondai": "問題1",
+    "sentence": "この説は、鈴木氏が30年前に初めて[唱えた]。",
+    "word": "唱えた",
+    "reading": "となえた",
+    "answer": "となえた",
+    "choices": [
+      "たたえた",
+      "となえた",
+      "かなえた",
+      "うったえた"
+    ],
+    "meaning": "đề xướng, nêu lên",
+    "level": "N1",
+    "han_viet": "XƯỚNG"
+  },
+  {
+    "id": "n1_2015_12_m1_03",
+    "mondai": "問題1",
+    "sentence": "この地域における主要な産業の[変遷]について調べた。",
+    "word": "変遷",
+    "reading": "へんせん",
+    "answer": "へんせん",
+    "choices": [
+      "へんさん",
+      "へんさい",
+      "へんせん",
+      "へんせい"
+    ],
+    "meaning": "sự biến thiên, thay đổi theo thời gian",
+    "level": "N1",
+    "han_viet": "BIẾN THIÊN"
+  },
+  {
+    "id": "n1_2015_12_m1_04",
+    "mondai": "問題1",
+    "sentence": "佐藤さんの日々の努力は尊敬に[値する]。",
+    "word": "値する",
+    "reading": "あたいする",
+    "answer": "あたいする",
+    "choices": [
+      "ちする",
+      "ねする",
+      "ちょくする",
+      "あたいする"
+    ],
+    "meaning": "xứng đáng với",
+    "level": "N1",
+    "han_viet": "TRỊ"
+  },
+  {
+    "id": "n1_2015_12_m1_05",
+    "mondai": "問題1",
+    "sentence": "応募は[随時]受付けています。",
+    "word": "随時",
+    "reading": "ずいじ",
+    "answer": "ずいじ",
+    "choices": [
+      "じゅうじ",
+      "ずいじ",
+      "すいじ",
+      "しゅうじ"
+    ],
+    "meaning": "bất cứ lúc nào, tùy lúc",
+    "level": "N1",
+    "han_viet": "TÙY THỜI"
+  },
+  {
+    "id": "n1_2015_12_m1_06",
+    "mondai": "問題1",
+    "sentence": "優勝を目指してこれからも練習に[励んで]いきます。",
+    "word": "励んで",
+    "reading": "はげんで",
+    "answer": "はげんで",
+    "choices": [
+      "はげんで",
+      "およんで",
+      "いどんで",
+      "しのんで"
+    ],
+    "meaning": "cố gắng, nỗ lực, chăm chỉ",
+    "level": "N1",
+    "han_viet": "LỆ"
+  },
+  {
+    "id": "n1_2016_07_m1_01",
+    "mondai": "問題1",
+    "sentence": "この寺の周辺には[樹木]が茂っている。",
+    "word": "樹木",
+    "reading": "じゅもく",
+    "answer": "じゅもく",
+    "choices": [
+      "しゅもく",
+      "しゅうもく",
+      "じゅもく",
+      "じゅうもく"
+    ],
+    "meaning": "cây cối",
+    "level": "N1",
+    "han_viet": "THỤ MỘC"
+  },
+  {
+    "id": "n1_2016_07_m1_02",
+    "mondai": "問題1",
+    "sentence": "将来のために様々な知識を[蓄えて]おきたい。",
+    "word": "蓄えて",
+    "reading": "たくわえて",
+    "answer": "たくわえて",
+    "choices": [
+      "たずさえて",
+      "そなえて",
+      "かかえて",
+      "たくわえて"
+    ],
+    "meaning": "tích lũy, dự trữ",
+    "level": "N1",
+    "han_viet": "SÚC"
+  },
+  {
+    "id": "n1_2016_07_m1_03",
+    "mondai": "問題1",
+    "sentence": "この店は今月から商品の[陳列]の仕方を変更した。",
+    "word": "陳列",
+    "reading": "ちんれつ",
+    "answer": "ちんれつ",
+    "choices": [
+      "ちんれつ",
+      "しんれつ",
+      "ちんれい",
+      "しんれい"
+    ],
+    "meaning": "trưng bày, bày biện",
+    "level": "N1",
+    "han_viet": "TRẦN LIỆT"
+  },
+  {
+    "id": "n1_2016_07_m1_04",
+    "mondai": "問題1",
+    "sentence": "今日の舞台は[華やか]で、観客を大いに楽しませた。",
+    "word": "華やか",
+    "reading": "はなやか",
+    "answer": "はなやか",
+    "choices": [
+      "なごやか",
+      "あざやか",
+      "はなやか",
+      "かろやか"
+    ],
+    "meaning": "lộng lẫy, rực rỡ, hoa lệ",
+    "level": "N1",
+    "han_viet": "HOA"
+  },
+  {
+    "id": "n1_2016_07_m1_05",
+    "mondai": "問題1",
+    "sentence": "専門家に[鑑定]を依頼した。",
+    "word": "鑑定",
+    "reading": "かんてい",
+    "answer": "かんてい",
+    "choices": [
+      "かんじょう",
+      "かんてい",
+      "けんてい",
+      "けんじょう"
+    ],
+    "meaning": "giám định, thẩm định",
+    "level": "N1",
+    "han_viet": "GIÁM ĐỊNH"
+  },
+  {
+    "id": "n1_2016_07_m1_06",
+    "mondai": "問題1",
+    "sentence": "この雑誌にある情報は少し[偏って]いる。",
+    "word": "偏って",
+    "reading": "かたよって",
+    "answer": "かたよって",
+    "choices": [
+      "こだわって",
+      "あやまって",
+      "いつわって",
+      "かたよって"
+    ],
+    "meaning": "thiên lệch, phiến diện",
+    "level": "N1",
+    "han_viet": "THIÊN"
   }
 ]

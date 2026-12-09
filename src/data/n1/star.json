@@ -478,5 +478,645 @@
     "grammar": "～にあっては",
     "explanation": "Thứ tự đúng: 情報技術や交通手段の発達などで (2) + 異文化間の交流が活発化した現代にあっては (4) + これまでの考え方にこだわらず (1) + 異なる価値観を理解しようとする (3). Vị trí ngôi sao ở vị trí thứ 3 là これまでの考え方にこだわらず.",
     "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m6_36",
+    "before": "近所の猫は、私を見るとすぐに逃げるくせに、途中で立ち止まってこちらを振り返る。できるもんなら",
+    "pieces": [
+      "表情が",
+      "あの憎らしい",
+      "というような",
+      "捕まえてごらん"
+    ],
+    "starIndex": 1,
+    "after": "すごくかわいい。",
+    "meaning": "Con mèo hàng xóm rõ ràng hễ thấy tôi là chạy biến đi ngay, thế mà giữa đường lại dừng chân ngoái đầu nhìn lại. Cái vẻ mặt đáng ghét như muốn thách thức 'Nếu bắt được thì cứ thử bắt xem' ấy trông thật sự rất đáng yêu.",
+    "grammar": "～もんなら / ～というような",
+    "explanation": "Thứ tự đúng: 捕まえてごらん (4) + というような (3) + あの憎らしい (2) + 表情が (1). Vị trí ngôi sao ở vị trí thứ 3 là あの憎らしい.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m6_37",
+    "before": "先月、父に手作りの箸をプレゼントした。長くて",
+    "pieces": [
+      "と言いながらも",
+      "ところを見ると",
+      "なんだか使いにくい",
+      "毎日使っている"
+    ],
+    "starIndex": 3,
+    "after": "気に入ってくれているのかもしれない。",
+    "meaning": "Tháng trước tôi đã tặng bố đôi đũa tự làm. Tuy bố vừa nói 'dài quá nên có vẻ hơi khó dùng', nhưng nhìn việc bố dùng nó mỗi ngày thì có lẽ bố cũng thích món quà ấy.",
+    "grammar": "～と言いながらも / ～ところを見ると",
+    "explanation": "Thứ tự đúng: なんだか使いにくい (3) + と言いながらも (1) + 毎日使っている (4) + ところを見ると (2). Vị trí ngôi sao ở vị trí thứ 3 là 毎日使っている.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m6_38",
+    "before": "このドラマの人気は、ストーリーも",
+    "pieces": [
+      "よるところが",
+      "さることながら",
+      "大きいと",
+      "俳優の演技力に"
+    ],
+    "starIndex": 0,
+    "after": "いえる。",
+    "meaning": "Sự nổi tiếng của bộ phim truyền hình này đương nhiên một phần là nhờ cốt truyện, nhưng có thể nói phần lớn là dựa vào năng lực diễn xuất của các diễn viên.",
+    "grammar": "～もさることながら / ～によるところが大きい",
+    "explanation": "Thứ tự đúng: さることながら (2) + 俳優の演技力に (4) + よるところが (1) + 大きいと (3). Vị trí ngôi sao ở vị trí thứ 3 là よるところが.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m6_39",
+    "before": "通勤に片道2時間かかる私みたいな",
+    "pieces": [
+      "人間から",
+      "数分なんて",
+      "職場まで歩いて",
+      "すれば"
+    ],
+    "starIndex": 2,
+    "after": "人は本当にうらやましい。",
+    "meaning": "Đứng từ góc nhìn của một người mất 2 tiếng một chiều đi làm như tôi, những người chỉ cần đi bộ vài phút là tới chỗ làm thật sự rất đáng ghen tị.",
+    "grammar": "～からすれば",
+    "explanation": "Thứ tự đúng: 人間から (1) + すれば (4) + 職場まで歩いて (3) + 数分なんて (2). Vị trí ngôi sao ở vị trí thứ 3 là 職場まで歩いて.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m6_40",
+    "before": "近年の急速なインターネットの普及がマスメディアに",
+    "pieces": [
+      "少なからぬ",
+      "ものがある",
+      "与えた",
+      "影響は"
+    ],
+    "starIndex": 0,
+    "after": "。",
+    "meaning": "Sự phổ cập nhanh chóng của Internet trong những năm gần đây đã gây ra những ảnh hưởng không hề nhỏ đối với các phương tiện truyền thông đại chúng.",
+    "grammar": "～ものがある",
+    "explanation": "Thứ tự đúng: 与えた (3) + 影響は (4) + 少なからぬ (1) + ものがある (2). Vị trí ngôi sao ở vị trí thứ 3 là 少なからぬ.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m6_36",
+    "before": "昨今、森林を単に木材の供給源",
+    "pieces": [
+      "のみではなく",
+      "環境資源",
+      "として",
+      "水や空気を育む"
+    ],
+    "starIndex": 3,
+    "after": "と捉えることの重要性が広く認識されてきている。",
+    "meaning": "Ngày nay, tầm quan trọng của việc nhìn nhận rừng không chỉ đơn thuần là nguồn cung cấp gỗ mà còn là tài nguyên môi trường nuôi dưỡng nước và không khí đang dần được nhận thức rộng rãi.",
+    "grammar": "～としてのみではなく",
+    "explanation": "Thứ tự đúng: として (3) + のみではなく (1) + 水や空気を育む (4) + 環境資源 (2). Vị trí ngôi sao ở vị trí thứ 3 là 水や空気を育む.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m6_37",
+    "before": "西川高校の森キャプテンは、次の対戦相手が優勝候補の北第一高校に決定したことについて、「たとえ",
+    "pieces": [
+      "相手が",
+      "精一杯",
+      "どういう",
+      "チームだろうと"
+    ],
+    "starIndex": 3,
+    "after": "やるだけです。」と語った。",
+    "meaning": "Về việc đối thủ tiếp theo được xác định là trường trung học Kita Daiichi – ứng cử viên vô địch, đội trưởng Mori của trường trung học Nishikawa chia sẻ: 'Cho dù đối thủ có là đội bóng như thế nào đi nữa, chúng tôi cũng chỉ biết dốc hết sức mình thi đấu thôi.'",
+    "grammar": "たとえ～だろうと",
+    "explanation": "Thứ tự đúng: 相手が (1) + どういう (3) + チームだろうと (4) + 精一杯 (2). Vị trí ngôi sao ở vị trí thứ 3 là チームだろうと.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m6_38",
+    "before": "この店のハンバーガーは、値段は多少高めだが、手間が",
+    "pieces": [
+      "ほかの店の",
+      "ものとは",
+      "比べものにならない",
+      "かかっている分"
+    ],
+    "starIndex": 1,
+    "after": "おいしさだ。",
+    "meaning": "Bánh hamburger của quán này giá có hơi cao một chút, nhưng bù lại vì tốn nhiều công sức chế biến nên độ ngon không thể so sánh với đồ của các quán khác được.",
+    "grammar": "～分",
+    "explanation": "Thứ tự đúng: かかっている分 (4) + ほかの店の (1) + ものとは (2) + 比べものにならない (3). Vị trí ngôi sao ở vị trí thứ 3 là ものとは.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m6_39",
+    "before": "田中「明日の食事会、森さんも来るんだよね。私、会うの5年ぶりだよ。」\n木村「わたしは仕事で",
+    "pieces": [
+      "10年ぶりに",
+      "大阪に行ったついでに",
+      "それっきりだから",
+      "一度会って"
+    ],
+    "starIndex": 2,
+    "after": "なるかな。」",
+    "meaning": "Tanaka: 'Bữa tiệc ngày mai anh Mori cũng đến đấy nhỉ. Đã 5 năm rồi tớ mới gặp lại anh ấy.' Kimura: 'Tớ thì từ lần tình cờ gặp một lần nhân dịp đi công tác ở Osaka rồi bặt vô âm tín từ đó đến nay, nên chắc cũng phải 10 năm rồi mới gặp lại nhỉ.'",
+    "grammar": "～ついでに / ～それっきり",
+    "explanation": "Thứ tự đúng: 大阪に行ったついでに (2) + 一度会って (4) + それっきりだから (3) + 10年ぶりに (1). Vị trí ngôi sao ở vị trí thứ 3 là それっきりだから.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m6_40",
+    "before": "この本を買ったときは、話題の本だから読んでみようか",
+    "pieces": [
+      "気持ち",
+      "ぐらい",
+      "の",
+      "で"
+    ],
+    "starIndex": 0,
+    "after": "しかなかったが、読み始めから夢中になり、一晩で一気に読んでしまった。",
+    "meaning": "Lúc mua cuốn sách này tôi chỉ có tâm thế đại loại là vì sách đang hot nên đọc thử xem sao, thế nhưng ngay từ lúc bắt đầu đọc đã bị cuốn hút và đọc một mạch hết sạch trong một đêm.",
+    "grammar": "～ぐらいの気持ちで",
+    "explanation": "Thứ tự đúng: ぐらい (2) + の (3) + 気持ち (1) + で (4). Vị trí ngôi sao ở vị trí thứ 3 là 気持ち.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m6_36",
+    "before": "A「おとといは大雨、昨日は車のパンク。旅行に来てからトラブル続きで嫌になるよね。」\nB「本当だよ。最終日の",
+    "pieces": [
+      "何も",
+      "今日こそ",
+      "ように",
+      "起きません"
+    ],
+    "starIndex": 3,
+    "after": "。」",
+    "meaning": "A: 'Hôm kia thì mưa to, hôm qua thì nổ lốp xe. Từ lúc đi du lịch tới giờ toàn gặp rắc rối liên miên phát chán nhỉ.' B: 'Thật đấy. Mong sao riêng hôm nay là ngày cuối cùng sẽ không có chuyện gì xảy ra.'",
+    "grammar": "～こそ / ～ますように",
+    "explanation": "Thứ tự đúng: 今日こそ (2) + 何も (1) + 起きません (4) + ように (3). Vị trí ngôi sao ở vị trí thứ 3 là 起きません.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m6_37",
+    "before": "うちの娘は、なぜあんなに買い物に時間がかかるのか。ブラウス",
+    "pieces": [
+      "4時間もかかる",
+      "だけのことなのに",
+      "1枚選ぶ",
+      "とは"
+    ],
+    "starIndex": 0,
+    "after": "、全くあきれてしまった。",
+    "meaning": "Con gái nhà tôi không hiểu sao đi mua sắm lại tốn thời gian đến thế. Chỉ có mỗi việc chọn một chiếc áo sơ mi nữ thôi mà mất tận 4 tiếng đồng hồ, thật cạn lời.",
+    "grammar": "～だけのことなのに / ～とは",
+    "explanation": "Thứ tự đúng: 1枚選ぶ (3) + だけのことなのに (2) + 4時間もかかる (1) + とは (4). Vị trí ngôi sao ở vị trí thứ 3 là 4時間もかかる.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m6_38",
+    "before": "この仕事をすべて",
+    "pieces": [
+      "一人でやる",
+      "新入社員の田中さん",
+      "には",
+      "のは"
+    ],
+    "starIndex": 1,
+    "after": "無理だ。",
+    "meaning": "Việc làm toàn bộ công việc này một mình đối với nhân viên mới như anh Tanaka là điều không thể.",
+    "grammar": "～のは～には無理だ",
+    "explanation": "Thứ tự đúng: 一人でやる (1) + のは (4) + 新入社員の田中さん (2) + には (3). Vị trí ngôi sao ở vị trí thứ 3 là 新入社員の田中さん.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m6_39",
+    "before": "最近、運動不足だ。何しろ外出",
+    "pieces": [
+      "もので",
+      "近所のスーパーに行く",
+      "程度の",
+      "といったら"
+    ],
+    "starIndex": 2,
+    "after": "、あとは朝から晩まで家にいるという生活なのだ。",
+    "meaning": "Gần đây tôi bị thiếu vận động. Bởi vì nói đến việc ra ngoài thì cũng chỉ ở mức đi siêu thị gần nhà, còn lại là lối sống ở lì trong nhà từ sáng đến tối.",
+    "grammar": "～といったら～程度のもの",
+    "explanation": "Thứ tự đúng: といったら (4) + 近所のスーパーに行く (2) + 程度の (3) + もので (1). Vị trí ngôi sao ở vị trí thứ 3 là 程度の.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m6_40",
+    "before": "X交通のバス路線が一部廃止される問題で、会社側から地域住民に対し、路線を廃止する",
+    "pieces": [
+      "及び",
+      "に至った",
+      "経緯",
+      "今後の対応"
+    ],
+    "starIndex": 0,
+    "after": "について、説明がなされた。",
+    "meaning": "Về vấn đề một phần tuyến xe buýt của công ty giao thông X bị bãi bỏ, phía công ty đã giải thích cho người dân địa phương về đầu đuôi dẫn đến việc bãi bỏ tuyến cũng như hướng xử lý sắp tới.",
+    "grammar": "～に至った / ～及び～",
+    "explanation": "Thứ tự đúng: に至った (2) + 経緯 (3) + 及び (1) + 今後の対応 (4). Vị trí ngôi sao ở vị trí thứ 3 là 及び.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m6_36",
+    "before": "彼はこの映画で、純粋で不器用な",
+    "pieces": [
+      "その確かな",
+      "主人公を",
+      "見事な",
+      "表現力で"
+    ],
+    "starIndex": 3,
+    "after": "までに演じきった。",
+    "meaning": "Trong bộ phim này, anh ấy đã nhập vai trọn vẹn một nhân vật chính thuần khiết và vụng về đến mức xuất sắc bằng khả năng biểu đạt chắc chắn của mình.",
+    "grammar": "～までに",
+    "explanation": "Thứ tự đúng: 主人公を (2) + その確かな (1) + 表現力で (4) + 見事な (3). Vị trí ngôi sao ở vị trí thứ 3 là 表現力で.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m6_37",
+    "before": "社長は、「常に魅力ある新商品を開発し続けることが重要であり、それ",
+    "pieces": [
+      "など",
+      "会社の成長",
+      "望みようも",
+      "なくして"
+    ],
+    "starIndex": 0,
+    "after": "ない」と語った。",
+    "meaning": "Giám đốc phát biểu: 'Điều quan trọng là phải luôn tiếp tục phát triển những sản phẩm mới đầy sức hút, không có điều đó thì chẳng có cách nào kỳ vọng vào sự tăng trưởng của công ty.'",
+    "grammar": "～なくして / ～ようもない",
+    "explanation": "Thứ tự đúng: なくして (4) + 会社の成長 (2) + など (1) + 望みようも (3). Vị trí ngôi sao ở vị trí thứ 3 là など.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m6_38",
+    "before": "たんぱく質は体の組織を作る重要な成分ですが、多くとった",
+    "pieces": [
+      "より丈夫になる",
+      "かというと",
+      "からといって",
+      "そういう"
+    ],
+    "starIndex": 1,
+    "after": "ものでもなく、とりすぎは逆に健康に悪影響を及ぼすことがあります。",
+    "meaning": "Protein là thành phần quan trọng cấu tạo nên các mô của cơ thể, nhưng không phải cứ nạp nhiều vào là cơ thể sẽ khỏe mạnh hơn đâu, mà trái lại việc nạp quá nhiều có khi còn gây ảnh hưởng xấu tới sức khỏe.",
+    "grammar": "～からといって～かというとそういうものでもなく",
+    "explanation": "Thứ tự đúng: からといって (3) + より丈夫になる (1) + かというと (2) + そういう (4). Vị trí ngôi sao ở vị trí thứ 3 là かというと.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m6_39",
+    "before": "来年2月のコンサート",
+    "pieces": [
+      "をもって",
+      "6枚目にして最後",
+      "が",
+      "解散するバンド"
+    ],
+    "starIndex": 2,
+    "after": "となるCDを発売した。",
+    "meaning": "Ban nhạc sẽ giải tán sau buổi hòa nhạc vào tháng 2 năm sau đã phát hành đĩa CD thứ 6 và cũng là đĩa cuối cùng của họ.",
+    "grammar": "～をもって / ～にして",
+    "explanation": "Thứ tự đúng: をもって (1) + 解散するバンド (4) + が (3) + 6枚目にして最後 (2). Vị trí ngôi sao ở vị trí thứ 3 là が.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m6_40",
+    "before": "新型ゲーム機について、来月あたりに何らかの発表を",
+    "pieces": [
+      "見られていた",
+      "X社が",
+      "来週にも情報を公開すると",
+      "するのではないかと"
+    ],
+    "starIndex": 1,
+    "after": "ホームページ上で公表し、話題となっている。",
+    "meaning": "Về máy chơi game mẫu mới, công ty X – vốn được dự đoán sẽ có thông báo vào khoảng tháng sau – đã công bố trên trang chủ rằng sẽ công khai thông tin ngay trong tuần tới, khiến dư luận xôn xao.",
+    "grammar": "～のではないかと見られていた",
+    "explanation": "Thứ tự đúng: するのではないかと (4) + 見られていた (1) + X社が (2) + 来週にも情報を公開すると (3). Vị trí ngôi sao ở vị trí thứ 3 là X社が.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m6_36",
+    "before": "新入社員には、一斉研修よりも現場で直接指導したほうがいい。例えば、",
+    "pieces": [
+      "しても",
+      "メールの書き方",
+      "ひとつに",
+      "そうで"
+    ],
+    "starIndex": 0,
+    "after": "、現場だと場面に応じて指導できるので、成長も早い。",
+    "meaning": "Đối với nhân viên mới, việc hướng dẫn trực tiếp tại hiện trường sẽ tốt hơn là đào tạo tập trung. Ví dụ, ngay cả một việc như cách viết email cũng vậy, ở hiện trường có thể hướng dẫn tùy theo từng tình huống nên nhân viên cũng tiến bộ nhanh hơn.",
+    "grammar": "～ひとつにしても",
+    "explanation": "Thứ tự đúng: メールの書き方 (2) + ひとつに (3) + しても (1) + そうで (4). Vị trí ngôi sao ở vị trí thứ 3 là しても.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m6_37",
+    "before": "僕みたいに",
+    "pieces": [
+      "学生が",
+      "言っても",
+      "説得力がない",
+      "働いたことがない"
+    ],
+    "starIndex": 1,
+    "after": "かもしれないが、僕は、お金よりもやりがいを重視して仕事を選んだほうが、幸せになれると思う。",
+    "meaning": "Một sinh viên chưa từng đi làm như tôi nói ra điều này có lẽ sẽ không có sức thuyết phục, nhưng tôi nghĩ rằng chọn công việc coi trọng ý nghĩa và đam mê hơn tiền bạc thì sẽ có thể hạnh phúc hơn.",
+    "grammar": "～ても～かもしれないが",
+    "explanation": "Thứ tự đúng: 働いたことがない (4) + 学生が (1) + 言っても (2) + 説得力がない (3). Vị trí ngôi sao ở vị trí thứ 3 là 言っても.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m6_38",
+    "before": "（本のあとがきで）\nみなさんが国際経済を理解するために、この本が",
+    "pieces": [
+      "お役に立てば",
+      "これ以上の",
+      "少しでも",
+      "著者として"
+    ],
+    "starIndex": 3,
+    "after": "喜びはありません。",
+    "meaning": "(Trong lời bạt của sách) Để giúp quý độc giả hiểu về kinh tế quốc tế, nếu cuốn sách này có thể giúp ích dù chỉ một chút thì với tư cách là tác giả, không còn niềm vui nào hơn thế nữa.",
+    "grammar": "～としてこれ以上の～はない",
+    "explanation": "Thứ tự đúng: 少しでも (3) + お役に立てば (1) + 著者として (4) + これ以上の (2). Vị trí ngôi sao ở vị trí thứ 3 là 著者として.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m6_39",
+    "before": "先生「今からディスカッションを始めますが、一つ注意点があります。",
+    "pieces": [
+      "反論したくなっても",
+      "言っていることに",
+      "相手が",
+      "まずは相手の話を"
+    ],
+    "starIndex": 0,
+    "after": "聞くようにしてください。」",
+    "meaning": "Giáo viên: 'Bây giờ chúng ta sẽ bắt đầu thảo luận, nhưng có một điểm cần lưu ý. Dù các em có muốn phản bác lại điều đối phương đang nói đi chăng nữa, trước hết hãy cố gắng lắng nghe câu chuyện của đối phương nhé.'",
+    "grammar": "～ても",
+    "explanation": "Thứ tự đúng: 相手が (3) + 言っていることに (2) + 反論したくなっても (1) + まずは相手の話を (4). Vị trí ngôi sao ở vị trí thứ 3 là 反論したくなっても.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m6_40",
+    "before": "出張の帰りに空港の売店で、家族",
+    "pieces": [
+      "への",
+      "と",
+      "お土産",
+      "に"
+    ],
+    "starIndex": 3,
+    "after": "、人気の紅茶クッキーを買った。",
+    "meaning": "Trên đường đi công tác về, tại quầy bán hàng ở sân bay, tôi đã mua món bánh quy hồng trà nổi tiếng để làm quà cho gia đình.",
+    "grammar": "～への～にと",
+    "explanation": "Thứ tự đúng: への (1) + お土産 (3) + に (4) + と (2). Vị trí ngôi sao ở vị trí thứ 3 là に.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m6_36",
+    "before": "社内で発生したシステムトラブルに関し、担当者から、原因を特定する",
+    "pieces": [
+      "必要がある",
+      "との",
+      "詳細な調査をする",
+      "には"
+    ],
+    "starIndex": 0,
+    "after": "報告があった。",
+    "meaning": "Liên quan đến sự cố hệ thống phát sinh trong nội bộ công ty, người phụ trách đã báo cáo rằng để xác định nguyên nhân thì cần phải tiến hành điều tra chi tiết.",
+    "grammar": "～には～必要があるとの",
+    "explanation": "Thứ tự đúng: には (4) + 詳細な調査をする (3) + 必要がある (1) + との (2). Vị trí ngôi sao ở vị trí thứ 3 là 必要がある.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m6_37",
+    "before": "私がどんな困難に遭っても",
+    "pieces": [
+      "サッカーを続けてこられたのは",
+      "それに負けることなく",
+      "仲間がいたから",
+      "信頼できる"
+    ],
+    "starIndex": 3,
+    "after": "にほかならない。",
+    "meaning": "Việc tôi có thể tiếp tục chơi bóng đá mà không khuất phục trước bất kỳ khó khăn nào chính là nhờ có những người đồng đội đáng tin cậy.",
+    "grammar": "～にほかならない",
+    "explanation": "Thứ tự đúng: それに負けることなく (2) + サッカーを続けてこられたのは (1) + 信頼できる (4) + 仲間がいたから (3). Vị trí ngôi sao ở vị trí thứ 3 là 信頼できる.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m6_38",
+    "before": "10年ぶりに故郷に帰ったら、大規模な再開発が行われていて驚いた。昔の",
+    "pieces": [
+      "私にとっては",
+      "どこか知らない",
+      "町の様子しか知らない",
+      "町に来たかのような"
+    ],
+    "starIndex": 1,
+    "after": "不思議な感覚だった。",
+    "meaning": "Sau 10 năm trở về quê hương, tôi đã rất ngạc nhiên khi thấy nơi đây đang được tái quy hoạch trên quy mô lớn. Đối với một người chỉ biết dáng vẻ thị trấn ngày xưa như tôi, cảm giác kỳ lạ như thể đang lạc vào một thị trấn xa lạ nào đó vậy.",
+    "grammar": "～にとっては / ～かのような",
+    "explanation": "Thứ tự đúng: 町の様子しか知らない (3) + 私にとっては (1) + どこか知らない (2) + 町に来たかのような (4). Vị trí ngôi sao ở vị trí thứ 3 là どこか知らない.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m6_39",
+    "before": "親友とけんかしたその日は、謝ってきても",
+    "pieces": [
+      "なんて",
+      "やる",
+      "許して",
+      "もんか"
+    ],
+    "starIndex": 3,
+    "after": "気持ちもあったけど、次の日には仲直りした。",
+    "meaning": "Cái ngày cãi nhau với bạn thân, trong lòng tôi cũng từng có suy nghĩ kiểu 'dù nó có đến xin lỗi thì đời nào mình tha thứ cho', nhưng ngay ngày hôm sau hai đứa đã làm hòa.",
+    "grammar": "～てやるもんか",
+    "explanation": "Thứ tự đúng: 許して (3) + やる (2) + もんか (4) + なんて (1). Vị trí ngôi sao ở vị trí thứ 3 là もんか.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m6_40",
+    "before": "映画「プレゼント」について、監督は、大人の",
+    "pieces": [
+      "アニメ映画を",
+      "作った作品だ",
+      "と考えて",
+      "鑑賞にたえるような"
+    ],
+    "starIndex": 2,
+    "after": "と語った。",
+    "meaning": "Về bộ phim 'Món quà', đạo diễn chia sẻ rằng đây là tác phẩm ông làm ra với suy nghĩ muốn tạo nên một bộ phim hoạt hình xứng tầm để người lớn thưởng thức.",
+    "grammar": "～にたえる",
+    "explanation": "Thứ tự đúng: 鑑賞にたえるような (4) + アニメ映画を (1) + と考えて (3) + 作った作品だ (2). Vị trí ngôi sao ở vị trí thứ 3 là と考えて.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m6_36",
+    "before": "町の夏祭りに行くときはいつも一人だ。一人で",
+    "pieces": [
+      "誰かと",
+      "誰かしら",
+      "行っても",
+      "友達に会うので"
+    ],
+    "starIndex": 3,
+    "after": "約束して一緒に行く必要もないからだ。",
+    "meaning": "Khi đi lễ hội mùa hè của thị trấn lúc nào tôi cũng đi một mình. Bởi vì dù có đi một mình thì thế nào cũng gặp một người bạn nào đó, nên chẳng cần phải hẹn trước đi cùng ai cả.",
+    "grammar": "誰かしら",
+    "explanation": "Thứ tự đúng: 行っても (3) + 誰かしら (2) + 友達に会うので (4) + 誰かと (1). Vị trí ngôi sao ở vị trí thứ 3 là 友達に会うので.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m6_37",
+    "before": "先月初めて出版した自分の小説の売れ行きが気になっているが、友人の前では、そんなこと",
+    "pieces": [
+      "とか",
+      "どうだって",
+      "かまわない",
+      "本当とは違うことを"
+    ],
+    "starIndex": 0,
+    "after": "言ってしまう。",
+    "meaning": "Tuy trong lòng rất để tâm đến doanh số bán cuốn tiểu thuyết đầu tay mới xuất bản tháng trước của mình, nhưng trước mặt bạn bè tôi lại lỡ nói những điều trái với lòng mình kiểu như 'chuyện đó sao cũng được, chẳng quan tâm'.",
+    "grammar": "～とか",
+    "explanation": "Thứ tự đúng: どうだって (2) + かまわない (3) + とか (1) + 本当とは違うことを (4). Vị trí ngôi sao ở vị trí thứ 3 là とか.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m6_38",
+    "before": "授業のレポートなどでインターネット上のデータを使用するときは、情報が正しい",
+    "pieces": [
+      "か否か",
+      "確認すること",
+      "いつのデータかを",
+      "だけでなく"
+    ],
+    "starIndex": 2,
+    "after": "も重要である。",
+    "meaning": "Khi sử dụng dữ liệu trên Internet cho bài báo cáo môn học, không chỉ kiểm tra xem thông tin có đúng hay không mà việc xác nhận xem đó là dữ liệu của thời điểm nào cũng rất quan trọng.",
+    "grammar": "～か否か / ～だけでなく～も",
+    "explanation": "Thứ tự đúng: か否か (1) + だけでなく (4) + いつのデータかを (3) + 確認すること (2). Vị trí ngôi sao ở vị trí thứ 3 là いつのデータかを.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m6_39",
+    "before": "部屋が汚いことを",
+    "pieces": [
+      "これ以上",
+      "親に注意されて",
+      "きれいにしたつもりだったが",
+      "きれいにしようがないくらい"
+    ],
+    "starIndex": 3,
+    "after": "、まだ汚いと言われた。",
+    "meaning": "Bị bố mẹ nhắc nhở vì phòng bẩn, tôi tự nhủ đã dọn sạch đến mức không thể sạch hơn được nữa rồi, thế mà vẫn bị bảo là còn bẩn.",
+    "grammar": "～ようがない / ～つもりだったが",
+    "explanation": "Thứ tự đúng: 親に注意されて (2) + これ以上 (1) + きれいにしようがないくらい (4) + きれいにしたつもりだったが (3). Vị trí ngôi sao ở vị trí thứ 3 là きれいにしようがないくらい.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m6_40",
+    "before": "政府は景気回復のための政策を進めてはいるが、景気が回復してきている",
+    "pieces": [
+      "企業もまだ多い",
+      "までに至らない",
+      "と実感できる",
+      "というのが"
+    ],
+    "starIndex": 0,
+    "after": "現状である。",
+    "meaning": "Chính phủ tuy đang thúc đẩy các chính sách phục hồi kinh tế, nhưng thực trạng hiện nay là vẫn còn nhiều doanh nghiệp chưa đạt tới mức có thể cảm nhận rõ rệt rằng kinh tế đang hồi phục.",
+    "grammar": "～までに至らない / ～というのが現状である",
+    "explanation": "Thứ tự đúng: と実感できる (3) + までに至らない (2) + 企業もまだ多い (1) + というのが (4). Vị trí ngôi sao ở vị trí thứ 3 là 企業もまだ多い.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m6_36",
+    "before": "「アセビ」という、白い花を咲かせる樹木を漢字で「馬酔木」と書くのは、アセビには",
+    "pieces": [
+      "由来する",
+      "有毒成分があり",
+      "状態になることに",
+      "馬が食べると酔ったような"
+    ],
+    "starIndex": 2,
+    "after": "そうです。",
+    "meaning": "Nghe nói việc loài cây nở hoa trắng tên là 'Asebi' được viết bằng chữ Hán là 'Mã Túy Mộc' bắt nguồn từ việc trong cây Asebi có thành phần độc tính, nếu ngựa ăn vào sẽ rơi vào trạng thái như bị say.",
+    "grammar": "～に由来する",
+    "explanation": "Thứ tự đúng: 有毒成分があり (2) + 馬が食べると酔ったような (4) + 状態になることに (3) + 由来する (1). Vị trí ngôi sao ở vị trí thứ 3 là 状態になることに.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m6_37",
+    "before": "家族の時間を大切にする夫は、つい",
+    "pieces": [
+      "本当に大切なものは何なのか",
+      "私に",
+      "仕事に夢中になりすぎる",
+      "気づかせてくれる"
+    ],
+    "starIndex": 0,
+    "after": "ありがたい存在です。",
+    "meaning": "Chồng tôi – người luôn trân trọng thời gian bên gia đình – là một chỗ dựa đáng quý giúp một người hay lỡ quá mải mê với công việc như tôi nhận ra điều gì mới thực sự quan trọng.",
+    "grammar": "～させてくれる",
+    "explanation": "Thứ tự đúng: 仕事に夢中になりすぎる (3) + 私に (2) + 本当に大切なものは何なのか (1) + 気づかせてくれる (4). Vị trí ngôi sao ở vị trí thứ 3 là 本当に大切なものは何なのか.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m6_38",
+    "before": "Z県知事の林知夫氏は、週刊誌で、脱税を行った",
+    "pieces": [
+      "事実とは全く",
+      "疑いがあるなどと",
+      "報じられた",
+      "ことに対し"
+    ],
+    "starIndex": 3,
+    "after": "異なり、名誉を傷つけられたとして、発行元のX社を相手取り訴訟を起こした。",
+    "meaning": "Thống đốc tỉnh Z là ông Tomoo Hayashi đã khởi kiện công ty X – đơn vị phát hành tạp chí tuần san – vì cho rằng việc tạp chí đưa tin ông bị nghi ngờ trốn thuế hoàn toàn khác với sự thật và đã làm tổn hại danh dự của ông.",
+    "grammar": "～ことに対し / 事実とは全く異なり",
+    "explanation": "Thứ tự đúng: 疑いがあるなどと (2) + 報じられた (3) + ことに対し (4) + 事実とは全く (1). Vị trí ngôi sao ở vị trí thứ 3 là ことに対し.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m6_39",
+    "before": "Q鉄道が10年ぶりに運賃値上げに踏み切った。安全対策や原油の高騰で支出が増え、経営努力だけでは対応しきれないと判断",
+    "pieces": [
+      "という",
+      "の",
+      "ことだ",
+      "して"
+    ],
+    "starIndex": 2,
+    "after": "。",
+    "meaning": "Công ty đường sắt Q đã quyết định tăng giá vé lần đầu tiên sau 10 năm. Nghe nói quyết định này được đưa ra sau khi họ đánh giá rằng chi phí tăng cao do các biện pháp an toàn và giá dầu thô leo thang nên chỉ riêng nỗ lực quản lý thôi thì không thể ứng phó xuể.",
+    "grammar": "～てのことだという",
+    "explanation": "Thứ tự đúng: して (4) + の (2) + ことだ (3) + という (1). Vị trí ngôi sao ở vị trí thứ 3 là ことだ.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m6_40",
+    "before": "世の中には様々な資格があふれているが、資格を取った",
+    "pieces": [
+      "だけ",
+      "ほど",
+      "で",
+      "希望の職につける"
+    ],
+    "starIndex": 3,
+    "after": "世間は甘くないらしい。",
+    "meaning": "Trong xã hội tràn ngập đủ loại chứng chỉ bằng cấp, nhưng có vẻ như đời không dễ dàng đến mức cứ lấy được bằng cấp thôi là có thể làm được công việc mình mong muốn đâu.",
+    "grammar": "～だけで～ほど",
+    "explanation": "Thứ tự đúng: だけ (1) + で (3) + 希望の職につける (4) + ほど (2). Vị trí ngôi sao ở vị trí thứ 3 là 希望の職につける.",
+    "level": "N1"
   }
 ]

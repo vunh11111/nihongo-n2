@@ -754,5 +754,1013 @@
     },
     "explanation": "おっくうだ (億劫だ): ngại ngần, thấy phiền phức không muốn làm; đồng nghĩa với 面倒だ.",
     "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m3_14",
+    "sentence": "山田氏は著書で、[従来の]経営戦略について意見を述べている。",
+    "word": "従来の",
+    "answer": "これまでの",
+    "choices": [
+      "長期的な",
+      "これまでの",
+      "これからの",
+      "短期的な"
+    ],
+    "meaning": "Trong cuốn sách của mình, ông Yamada nêu ý kiến về chiến lược kinh doanh từ trước đến nay.",
+    "choice_meanings": {
+      "長期的な": "mang tính dài hạn",
+      "これまでの": "từ trước đến nay, truyền thống",
+      "これからの": "từ nay về sau",
+      "短期的な": "mang tính ngắn hạn"
+    },
+    "explanation": "従来の: theo lối cũ, từ trước đến nay; đồng nghĩa với これまでの.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m3_15",
+    "sentence": "会議の資料は[あらかじめ]お送りします。",
+    "word": "あらかじめ",
+    "answer": "事前に",
+    "choices": [
+      "早急に",
+      "まとめて",
+      "改めて",
+      "事前に"
+    ],
+    "meaning": "Tôi sẽ gửi trước tài liệu cuộc họp.",
+    "choice_meanings": {
+      "早急に": "khẩn cấp, nhanh chóng",
+      "まとめて": "tổng hợp lại, gộp chung",
+      "改めて": "lần nữa, lại",
+      "事前に": "trước (khi việc gì đó diễn ra)"
+    },
+    "explanation": "あらかじめ: trước, sẵn từ trước; đồng nghĩa với 事前に.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m3_16",
+    "sentence": "彼は高校時代、数学の成績が[抜群]だった。",
+    "word": "抜群",
+    "answer": "ほかと比べて特に良かった",
+    "choices": [
+      "ほかと比べて特に下がった",
+      "ほかと比べて特に悪かった",
+      "ほかと比べて特に上がった",
+      "ほかと比べて特に良かった"
+    ],
+    "meaning": "Thời cấp ba, thành tích môn toán của anh ấy vượt trội hẳn.",
+    "choice_meanings": {
+      "ほかと比べて特に下がった": "giảm sút đặc biệt so với những người khác",
+      "ほかと比べて特に悪かった": "kém đặc biệt so với những người khác",
+      "ほかと比べて特に上がった": "tăng lên đặc biệt so với những người khác",
+      "ほかと比べて特に良かった": "tốt vượt trội so với những người khác"
+    },
+    "explanation": "抜群: xuất sắc, vượt trội; đồng nghĩa với ほかと比べて特に良かった.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m3_17",
+    "sentence": "A社の[バックアップ]を受けて、新しい事業を始めた。",
+    "word": "バックアップ",
+    "answer": "支援",
+    "choices": [
+      "影響",
+      "支援",
+      "依頼",
+      "指示"
+    ],
+    "meaning": "Nhận được sự hỗ trợ từ công ty A, tôi đã bắt đầu công việc kinh doanh mới.",
+    "choice_meanings": {
+      "影響": "ảnh hưởng",
+      "支援": "hỗ trợ, chi viện",
+      "依頼": "nhờ vả, ủy thác",
+      "指示": "chỉ thị, hướng dẫn"
+    },
+    "explanation": "バックアップ (backup): sự hậu thuẫn, hỗ trợ; đồng nghĩa với 支援.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m3_18",
+    "sentence": "彼の話を聞いて皆[仰天した]。",
+    "word": "仰天した",
+    "answer": "とても驚いた",
+    "choices": [
+      "とても驚いた",
+      "とても喜んだ",
+      "深く感動した",
+      "深く同情した"
+    ],
+    "meaning": "Nghe câu chuyện của anh ấy, mọi người đều kinh ngạc tột độ.",
+    "choice_meanings": {
+      "とても驚いた": "vô cùng ngạc nhiên",
+      "とても喜んだ": "vô cùng vui mừng",
+      "深く感動した": "cảm động sâu sắc",
+      "深く同情した": "đồng cảm sâu sắc"
+    },
+    "explanation": "仰天した (仰天する): kinh ngạc đến mức sửng sốt; đồng nghĩa với とても驚いた.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m3_19",
+    "sentence": "ご説明の内容は[おおむね]理解できました。",
+    "word": "おおむね",
+    "answer": "だいたい",
+    "choices": [
+      "やっと",
+      "すこし",
+      "すぐに",
+      "だいたい"
+    ],
+    "meaning": "Tôi đã hiểu đại khái nội dung giải thích của ngài.",
+    "choice_meanings": {
+      "やっと": "cuối cùng thì, mãi mới",
+      "すこし": "một chút",
+      "すぐに": "ngay lập tức",
+      "だいたい": "đại khái, nhìn chung"
+    },
+    "explanation": "おおむね: đại thể, đại khái, nhìn chung; đồng nghĩa với だいたい.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m3_14",
+    "sentence": "彼の予測は[ことごとく]外れた。",
+    "word": "ことごとく",
+    "answer": "すべて",
+    "choices": [
+      "すべて",
+      "わずかに",
+      "思ったとおり",
+      "残念ながら"
+    ],
+    "meaning": "Dự đoán của anh ta trật hết toàn bộ.",
+    "choice_meanings": {
+      "すべて": "tất cả, toàn bộ",
+      "わずかに": "một chút, ít ỏi",
+      "思ったとおり": "đúng như suy nghĩ",
+      "残念ながら": "đáng tiếc là"
+    },
+    "explanation": "ことごとく: tất thảy, toàn bộ không sót cái nào; đồng nghĩa với すべて.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m3_15",
+    "sentence": "やっと[雑踏]を抜けた。",
+    "word": "雑踏",
+    "answer": "人込み",
+    "choices": [
+      "人込み",
+      "渋滞",
+      "混乱",
+      "暗やみ"
+    ],
+    "meaning": "Cuối cùng cũng thoát khỏi đám đông ồn ào.",
+    "choice_meanings": {
+      "人込み": "đám đông người",
+      "渋滞": "tắc đường, kẹt xe",
+      "混乱": "hỗn loạn",
+      "暗やみ": "bóng tối"
+    },
+    "explanation": "雑踏: đám đông chen chúc, nơi đông người qua lại; đồng nghĩa với 人込み.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m3_16",
+    "sentence": "台風発生の[メカニズム]について説明した。",
+    "word": "メカニズム",
+    "answer": "しくみ",
+    "choices": [
+      "可能性",
+      "きっかけ",
+      "危険性",
+      "しくみ"
+    ],
+    "meaning": "Tôi đã giải thích về cơ chế hình thành bão.",
+    "choice_meanings": {
+      "可能性": "khả năng",
+      "きっかけ": "nguyên cớ, cơ hội",
+      "危険性": "tính nguy hiểm",
+      "しくみ": "cơ chế, cấu tạo"
+    },
+    "explanation": "メカニズム (mechanism): cơ chế, cấu trúc vận hành; đồng nghĩa với しくみ.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m3_17",
+    "sentence": "この記述内容が正しいと言えるだけの[裏づけ]があるのだろうか。",
+    "word": "裏づけ",
+    "answer": "証拠",
+    "choices": [
+      "確信",
+      "証拠",
+      "支持",
+      "基準"
+    ],
+    "meaning": "Liệu có bằng chứng đủ để khẳng định nội dung ghi chép này là đúng hay không?",
+    "choice_meanings": {
+      "確信": "sự tin chắc",
+      "証拠": "bằng chứng, chứng cứ",
+      "支持": "sự ủng hộ",
+      "基準": "tiêu chuẩn"
+    },
+    "explanation": "裏づけ: bằng chứng xác thực, cơ sở chứng minh; đồng nghĩa với 証拠.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m3_18",
+    "sentence": "もう彼に本当のことを伝える[すべ]がない。",
+    "word": "すべ",
+    "answer": "方法",
+    "choices": [
+      "必要",
+      "時間",
+      "方法",
+      "理由"
+    ],
+    "meaning": "Không còn cách nào để nói cho anh ấy biết sự thật nữa rồi.",
+    "choice_meanings": {
+      "必要": "sự cần thiết",
+      "時間": "thời gian",
+      "方法": "phương pháp, cách thức",
+      "理由": "lý do"
+    },
+    "explanation": "すべ: phương cách, biện pháp; đồng nghĩa với 方法.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m3_19",
+    "sentence": "[せかして]しまってすみません。",
+    "word": "せかして",
+    "answer": "急がせて",
+    "choices": [
+      "驚かせて",
+      "急がせて",
+      "待たせて",
+      "困らせて"
+    ],
+    "meaning": "Xin lỗi vì đã giục bạn.",
+    "choice_meanings": {
+      "驚かせて": "làm cho ngạc nhiên",
+      "急がせて": "thúc giục, làm cho vội",
+      "待たせて": "bắt phải chờ đợi",
+      "困らせて": "làm cho khó xử"
+    },
+    "explanation": "せかして (せかす): thúc giục ai đó làm nhanh lên; đồng nghĩa với 急がせて.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m3_14",
+    "sentence": "ユーザー登録済みのお客様は、このサービスが[無償で]受けられます。",
+    "word": "無償で",
+    "answer": "ただで",
+    "choices": [
+      "ただで",
+      "優先的に",
+      "いつでも",
+      "予約しなくても"
+    ],
+    "meaning": "Quý khách đã đăng ký người dùng có thể sử dụng dịch vụ này miễn phí.",
+    "choice_meanings": {
+      "ただで": "miễn phí, không mất tiền",
+      "優先的に": "một cách ưu tiên",
+      "いつでも": "bất cứ lúc nào",
+      "予約しなくても": "không cần đặt trước"
+    },
+    "explanation": "無償で: miễn phí, không thu phí; đồng nghĩa với ただで.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m3_15",
+    "sentence": "最近、山本さんは新しい仕事に[打ち込んでいる]らしい。",
+    "word": "打ち込んでいる",
+    "answer": "熱心に取り組んでいる",
+    "choices": [
+      "興味を持っている",
+      "しつこく誘われている",
+      "時間をとられている",
+      "熱心に取り組んでいる"
+    ],
+    "meaning": "Gần đây nghe nói anh Yamamoto đang dồn hết tâm sức vào công việc mới.",
+    "choice_meanings": {
+      "興味を持っている": "có hứng thú",
+      "しつこく誘われている": "bị rủ rê dai dẳng",
+      "時間をとられている": "bị mất thời gian",
+      "熱心に取り組んでいる": "đang nỗ lực hết mình, chuyên tâm thực hiện"
+    },
+    "explanation": "打ち込んでいる (打ち込む): dốc toàn tâm toàn ý vào việc gì; đồng nghĩa với 熱心に取り組んでいる.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m3_16",
+    "sentence": "できればもう少し[ストレートに]言ってほしかったです。",
+    "word": "ストレートに",
+    "answer": "率直に",
+    "choices": [
+      "冷静に",
+      "率直に",
+      "真剣に",
+      "慎重に"
+    ],
+    "meaning": "Nếu được thì tôi muốn bạn nói thẳng thắn hơn một chút.",
+    "choice_meanings": {
+      "冷静に": "bình tĩnh",
+      "率直に": "thẳng thắn, bộc trực",
+      "真剣に": "nghiêm túc",
+      "慎重に": "thận trọng"
+    },
+    "explanation": "ストレートに (straight): thẳng thắn, không vòng vo; đồng nghĩa với 率直に.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m3_17",
+    "sentence": "駅前に巨大スーパーができたら[お手上げだ]。",
+    "word": "お手上げだ",
+    "answer": "どうしようもない",
+    "choices": [
+      "大歓迎だ",
+      "どうしようもない",
+      "ぜひ働きたい",
+      "驚きだ"
+    ],
+    "meaning": "Nếu một siêu thị khổng lồ mọc lên trước nhà ga thì đành bó tay chịu thua thôi.",
+    "choice_meanings": {
+      "大歓迎だ": "nhiệt liệt hoan nghênh",
+      "どうしようもない": "bó tay, hết cách, không biết làm sao",
+      "ぜひ働きたい": "nhất định muốn làm việc",
+      "驚きだ": "đáng ngạc nhiên"
+    },
+    "explanation": "お手上げだ: bó tay, đầu hàng không còn cách giải quyết; đồng nghĩa với どうしようもない.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m3_18",
+    "sentence": "この一年で収益は[格段に]増えている。",
+    "word": "格段に",
+    "answer": "大幅に",
+    "choices": [
+      "着実に",
+      "わずかに",
+      "大幅に",
+      "ゆるやかに"
+    ],
+    "meaning": "Trong một năm qua, doanh thu đã tăng lên vượt bậc.",
+    "choice_meanings": {
+      "着実に": "vững chắc, đều đặn",
+      "わずかに": "chút ít",
+      "大幅に": "mạnh mẽ, đáng kể, ở mức lớn",
+      "ゆるやかに": "chậm rãi, từ từ"
+    },
+    "explanation": "格段に: vượt bậc, rõ rệt khác hẳn; đồng nghĩa với 大幅に.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m3_19",
+    "sentence": "操作方法は[いたって]簡単でした。",
+    "word": "いたって",
+    "answer": "非常に",
+    "choices": [
+      "わりに",
+      "意外に",
+      "非常に",
+      "たしかに"
+    ],
+    "meaning": "Cách thức thao tác vô cùng đơn giản.",
+    "choice_meanings": {
+      "わりに": "tương đối, so với mức",
+      "意外に": "ngoài dự đoán, bất ngờ",
+      "非常に": "vô cùng, cực kỳ",
+      "たしかに": "chắc chắn, quả thật"
+    },
+    "explanation": "いたって: hết sức, vô cùng; đồng nghĩa với 非常に.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m3_14",
+    "sentence": "そのことが一番[気掛かり]でした。",
+    "word": "気掛かり",
+    "answer": "心配",
+    "choices": [
+      "残念",
+      "意外",
+      "心配",
+      "不満"
+    ],
+    "meaning": "Chuyện đó là điều khiến tôi bận tâm lo lắng nhất.",
+    "choice_meanings": {
+      "残念": "đáng tiếc",
+      "意外": "bất ngờ",
+      "心配": "lo lắng, bận tâm",
+      "不満": "bất mãn"
+    },
+    "explanation": "気掛かり: bận lòng, lo âu; đồng nghĩa với 心配.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m3_15",
+    "sentence": "[案の定]、川西さんは来なかった。",
+    "word": "案の定",
+    "answer": "やはり",
+    "choices": [
+      "なぜか",
+      "やはり",
+      "あいにく",
+      "たしか"
+    ],
+    "meaning": "Quả nhiên là anh Kawanishi đã không đến.",
+    "choice_meanings": {
+      "なぜか": "không hiểu sao",
+      "やはり": "quả nhiên, đúng như dự đoán",
+      "あいにく": "không may là",
+      "たしか": "hình như, nếu tôi nhớ không nhầm"
+    },
+    "explanation": "案の定: quả nhiên, đúng như lo ngại/dự đoán; đồng nghĩa với やはり.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m3_16",
+    "sentence": "公の場で[不用意な]発言はしないでほしい。",
+    "word": "不用意な",
+    "answer": "不注意な",
+    "choices": [
+      "無駄な",
+      "不利な",
+      "無意味な",
+      "不注意な"
+    ],
+    "meaning": "Tôi mong bạn đừng phát ngôn thiếu thận trọng ở chốn công cộng.",
+    "choice_meanings": {
+      "無駄な": "lãng phí, vô ích",
+      "不利な": "bất lợi",
+      "無意味な": "vô nghĩa",
+      "不注意な": "bất cẩn, thiếu chú ý"
+    },
+    "explanation": "不用意な: bất cẩn, không suy nghĩ kỹ trước khi nói/làm; đồng nghĩa với 不注意な.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m3_17",
+    "sentence": "これはかなり[厄介な]問題だ。",
+    "word": "厄介な",
+    "answer": "面倒な",
+    "choices": [
+      "面倒な",
+      "深刻な",
+      "重要な",
+      "特殊な"
+    ],
+    "meaning": "Đây là một vấn đề khá phiền phức.",
+    "choice_meanings": {
+      "面倒な": "phiền phức, rắc rối",
+      "深刻な": "nghiêm trọng",
+      "重要な": "quan trọng",
+      "特殊な": "đặc thù, đặc biệt"
+    },
+    "explanation": "厄介な: rắc rối, phiền toái, khó xử lý; đồng nghĩa với 面倒な.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m3_18",
+    "sentence": "山田氏は当時のことを[回想して]次のように語った。",
+    "word": "回想して",
+    "answer": "思い返して",
+    "choices": [
+      "反省して",
+      "考え直して",
+      "後悔して",
+      "思い返して"
+    ],
+    "meaning": "Ông Yamada hồi tưởng lại chuyện thời đó và kể như sau.",
+    "choice_meanings": {
+      "反省して": "kiểm điểm, tự suy xét",
+      "考え直して": "suy nghĩ lại",
+      "後悔して": "hối hận",
+      "思い返して": "nhớ lại, hồi tưởng lại"
+    },
+    "explanation": "回想して (回想する): hồi tưởng, nhớ lại chuyện quá khứ; đồng nghĩa với 思い返して.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m3_19",
+    "sentence": "これは[手分け]したほうがいい。",
+    "word": "手分け",
+    "answer": "分担",
+    "choices": [
+      "分配",
+      "分担",
+      "分解",
+      "分別"
+    ],
+    "meaning": "Việc này nên chia nhau ra làm thì hơn.",
+    "choice_meanings": {
+      "分配": "phân phối, chia phần",
+      "分担": "phân công, chia nhau đảm nhận",
+      "分解": "phân giải, tháo rời",
+      "分別": "phân biệt, phân loại"
+    },
+    "explanation": "手分け: chia tay nhau ra làm, phân công công việc; đồng nghĩa với 分担.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m3_14",
+    "sentence": "作品が[仕上がったら]知らせてください。",
+    "word": "仕上がったら",
+    "answer": "完成したら",
+    "choices": [
+      "届いたら",
+      "売れたら",
+      "受賞したら",
+      "完成したら"
+    ],
+    "meaning": "Khi tác phẩm hoàn thành thì hãy báo cho tôi biết nhé.",
+    "choice_meanings": {
+      "届いたら": "khi được gửi tới",
+      "売れたら": "khi bán được",
+      "受賞したら": "khi nhận giải thưởng",
+      "完成したら": "khi hoàn thành"
+    },
+    "explanation": "仕上がったら (仕上がる): hoàn thiện, làm xong; đồng nghĩa với 完成したら.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m3_15",
+    "sentence": "両チームの力は[互角]だ。",
+    "word": "互角",
+    "answer": "大体同じだ",
+    "choices": [
+      "徐々に離れている",
+      "全然違う",
+      "徐々に近づいている",
+      "大体同じだ"
+    ],
+    "meaning": "Thực lực của hai đội ngang tài ngang sức.",
+    "choice_meanings": {
+      "徐々に離れている": "dần dần cách xa nhau",
+      "全然違う": "hoàn toàn khác nhau",
+      "徐々に近づいている": "dần dần xích lại gần nhau",
+      "大体同じだ": "đại thể giống nhau, ngang bằng nhau"
+    },
+    "explanation": "互角: ngang tài ngang sức, bất phân thắng bại; đồng nghĩa với 大体同じだ.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m3_16",
+    "sentence": "お客様からの[クレーム]に対応するのが鈴木さんの仕事です。",
+    "word": "クレーム",
+    "answer": "苦情",
+    "choices": [
+      "返品",
+      "注文",
+      "苦情",
+      "質問"
+    ],
+    "meaning": "Công việc của anh Suzuki là xử lý các khiếu nại từ khách hàng.",
+    "choice_meanings": {
+      "返品": "trả hàng",
+      "注文": "đặt hàng",
+      "苦情": "lời phàn nàn, khiếu nại",
+      "質問": "câu hỏi"
+    },
+    "explanation": "クレーム (claim): lời phàn nàn, khiếu nại của khách hàng; đồng nghĩa với 苦情.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m3_17",
+    "sentence": "私は職業柄、様々な企業からビジネスに関する[助言]を求められる。",
+    "word": "助言",
+    "answer": "アドバイス",
+    "choices": [
+      "アドバイス",
+      "インタビュー",
+      "プレゼン",
+      "トレーニング"
+    ],
+    "meaning": "Do đặc thù nghề nghiệp, tôi thường được nhiều doanh nghiệp đề nghị đưa ra lời khuyên về kinh doanh.",
+    "choice_meanings": {
+      "アドバイス": "lời khuyên",
+      "インタビュー": "phỏng vấn",
+      "プレゼン": "thuyết trình",
+      "トレーニング": "đào tạo, rèn luyện"
+    },
+    "explanation": "助言: lời khuyên, sự cố vấn; đồng nghĩa với アドバイス.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m3_18",
+    "sentence": "そんなことを言われたら、佐藤さんが[錯覚する]のもしかたがない。",
+    "word": "錯覚する",
+    "answer": "勘違いする",
+    "choices": [
+      "疑う",
+      "勘違いする",
+      "焦る",
+      "油断する"
+    ],
+    "meaning": "Nếu bị nói như vậy thì việc anh Sato hiểu nhầm cũng là điều dễ hiểu.",
+    "choice_meanings": {
+      "疑う": "nghi ngờ",
+      "勘違いする": "hiểu nhầm, ngộ nhận",
+      "焦る": "nóng vội, cuống",
+      "油断する": "chủ quan, mất cảnh giác"
+    },
+    "explanation": "錯覚する: ảo giác, ngộ nhận, hiểu sai; đồng nghĩa với 勘違いする.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m3_19",
+    "sentence": "観光客が[殺到した]理由は、そのニュース報道にあったらしい。",
+    "word": "殺到した",
+    "answer": "一度に大勢来た",
+    "choices": [
+      "一度に大勢来た",
+      "急に来なくなった",
+      "増え続けた",
+      "減り続けた"
+    ],
+    "meaning": "Lý do khách du lịch đổ xô tới hình như là do bản tin đó.",
+    "choice_meanings": {
+      "一度に大勢来た": "kéo đến đông đúc cùng một lúc",
+      "急に来なくなった": "đột nhiên không đến nữa",
+      "増え続けた": "tiếp tục tăng lên",
+      "減り続けた": "tiếp tục giảm xuống"
+    },
+    "explanation": "殺到した (殺到する): đổ xô, ùn ùn kéo đến cùng lúc; đồng nghĩa với 一度に大勢来た.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m3_14",
+    "sentence": "林さんは必死に[弁解して]いた。",
+    "word": "弁解して",
+    "answer": "言い訳して",
+    "choices": [
+      "考えて",
+      "反論して",
+      "謝って",
+      "言い訳して"
+    ],
+    "meaning": "Anh Hayashi đang ra sức thanh minh.",
+    "choice_meanings": {
+      "考えて": "suy nghĩ",
+      "反論して": "phản bác",
+      "謝って": "xin lỗi",
+      "言い訳して": "biện minh, bào chữa"
+    },
+    "explanation": "弁解して (弁解する): biện bạch, thanh minh cho lỗi của mình; đồng nghĩa với 言い訳して.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m3_15",
+    "sentence": "今日の会議で提案された企画は[ありふれた]ものが多かった。",
+    "word": "ありふれた",
+    "answer": "平凡な",
+    "choices": [
+      "平凡な",
+      "特殊な",
+      "幼稚な",
+      "複雑な"
+    ],
+    "meaning": "Các kế hoạch được đề xuất trong cuộc họp hôm nay phần lớn đều quá tầm thường, phổ biến.",
+    "choice_meanings": {
+      "平凡な": "tầm thường, bình thường",
+      "特殊な": "đặc biệt, đặc thù",
+      "幼稚な": "ấu trĩ, non nớt",
+      "複雑な": "phức tạp"
+    },
+    "explanation": "ありふれた: nhan nhản, tầm thường, không có gì mới mẻ; đồng nghĩa với 平凡な.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m3_16",
+    "sentence": "高橋さんはどんな事態にも、[うろたえずに]対処した。",
+    "word": "うろたえずに",
+    "answer": "慌てずに",
+    "choices": [
+      "嫌がらずに",
+      "慌てずに",
+      "怒らずに",
+      "あきらめずに"
+    ],
+    "meaning": "Anh Takahashi đã xử lý mọi tình huống mà không hề bối rối.",
+    "choice_meanings": {
+      "嫌がらずに": "không ngại, không ghét",
+      "慌てずに": "không hoảng hốt, không vội vàng",
+      "怒らずに": "không tức giận",
+      "あきらめずに": "không bỏ cuộc"
+    },
+    "explanation": "うろたえずに (うろたえる): hoảng hốt, cuống cuồng; dạng phủ định đồng nghĩa với 慌てずに.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m3_17",
+    "sentence": "鈴木さんの一言が問題解決の[糸口]になった。",
+    "word": "糸口",
+    "answer": "ヒント",
+    "choices": [
+      "ストップ",
+      "マイナス",
+      "ヒント",
+      "アドバイス"
+    ],
+    "meaning": "Một câu nói của anh Suzuki đã trở thành manh mối giải quyết vấn đề.",
+    "choice_meanings": {
+      "ストップ": "dừng lại",
+      "マイナス": "điểm trừ, tiêu cực",
+      "ヒント": "gợi ý, manh mối",
+      "アドバイス": "lời khuyên"
+    },
+    "explanation": "糸口: đầu mối, manh mối để giải quyết sự việc; đồng nghĩa với ヒント.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m3_18",
+    "sentence": "昨夜、佐藤さんが[ふいに]訪ねてきた。",
+    "word": "ふいに",
+    "answer": "突然",
+    "choices": [
+      "わざわざ",
+      "久しぶりに",
+      "再び",
+      "突然"
+    ],
+    "meaning": "Tối qua, anh Sato bất ngờ đến thăm.",
+    "choice_meanings": {
+      "わざわざ": "cất công",
+      "久しぶりに": "lâu rồi mới",
+      "再び": "một lần nữa",
+      "突然": "đột nhiên, bất ngờ"
+    },
+    "explanation": "ふいに: bất thình lình, đột ngột không báo trước; đồng nghĩa với 突然.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m3_19",
+    "sentence": "あの人は[誇張して]話すことが多い。",
+    "word": "誇張して",
+    "answer": "大げさに",
+    "choices": [
+      "積極的に",
+      "自慢して",
+      "大げさに",
+      "大ざっぱに"
+    ],
+    "meaning": "Người đó rất hay nói phóng đại.",
+    "choice_meanings": {
+      "積極的に": "một cách tích cực",
+      "自慢して": "khoe khoang",
+      "大げさに": "nói quá lên, phóng đại",
+      "大ざっぱに": "đại khái, qua loa"
+    },
+    "explanation": "誇張して (誇張する): phóng đại, thổi phồng; đồng nghĩa với 大げさに.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m3_14",
+    "sentence": "この文は主人公の心情を[端的に]表している。",
+    "word": "端的に",
+    "answer": "明白に",
+    "choices": [
+      "明白に",
+      "部分的に",
+      "大げさに",
+      "主に"
+    ],
+    "meaning": "Câu văn này thể hiện một cách rõ ràng, trực diện tâm trạng của nhân vật chính.",
+    "choice_meanings": {
+      "明白に": "rõ ràng, rành mạch",
+      "部分的に": "một phần",
+      "大げさに": "phóng đại",
+      "主に": "chủ yếu"
+    },
+    "explanation": "端的に: ngắn gọn và rõ ràng, đi thẳng vào trọng tâm; đồng nghĩa với 明白に.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m3_15",
+    "sentence": "[わずらわしい]作業がやっと終わった。",
+    "word": "わずらわしい",
+    "answer": "面倒な",
+    "choices": [
+      "苦手な",
+      "面倒な",
+      "単調な",
+      "膨大な"
+    ],
+    "meaning": "Công việc phiền phức cuối cùng cũng đã xong.",
+    "choice_meanings": {
+      "苦手な": "kém, không giỏi",
+      "面倒な": "phiền phức, rắc rối",
+      "単調な": "đơn điệu",
+      "膨大な": "khổng lồ"
+    },
+    "explanation": "わずらわしい: phiền toái, rườm rà; đồng nghĩa với 面倒な.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m3_16",
+    "sentence": "私は小学校の同級生の名前を[かろうじて]思い出した。",
+    "word": "かろうじて",
+    "answer": "何とか",
+    "choices": [
+      "なぜか",
+      "何とか",
+      "すぐに",
+      "たまたま"
+    ],
+    "meaning": "Tôi đã cố gắng mãi mới nhớ ra được tên người bạn học cùng lớp tiểu học.",
+    "choice_meanings": {
+      "なぜか": "không hiểu sao",
+      "何とか": "vất vả lắm mới, bằng cách nào đó",
+      "すぐに": "ngay lập tức",
+      "たまたま": "tình cờ"
+    },
+    "explanation": "かろうじて: suýt soát, khó khăn lắm mới làm được; đồng nghĩa với 何とか.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m3_17",
+    "sentence": "彼は[自尊心]を取り戻した。",
+    "word": "自尊心",
+    "answer": "プライド",
+    "choices": [
+      "イメージ",
+      "コントロール",
+      "スタイル",
+      "プライド"
+    ],
+    "meaning": "Anh ấy đã lấy lại được lòng tự trọng.",
+    "choice_meanings": {
+      "イメージ": "hình ảnh",
+      "コントロール": "sự kiểm soát",
+      "スタイル": "phong cách",
+      "プライド": "lòng tự trọng, niềm kiêu hãnh"
+    },
+    "explanation": "自尊心: lòng tự tôn, tự trọng; đồng nghĩa với プライド (pride).",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m3_18",
+    "sentence": "これは私にとって[ささいな]問題だ。",
+    "word": "ささいな",
+    "answer": "小さな",
+    "choices": [
+      "重要な",
+      "新たな",
+      "小さな",
+      "深刻な"
+    ],
+    "meaning": "Đối với tôi đây chỉ là một vấn đề nhỏ nhặt.",
+    "choice_meanings": {
+      "重要な": "quan trọng",
+      "新たな": "mới mẻ",
+      "小さな": "nhỏ bé, nhỏ nhặt",
+      "深刻な": "nghiêm trọng"
+    },
+    "explanation": "ささいな: nhỏ nhặt, không đáng kể; đồng nghĩa với 小さな.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m3_19",
+    "sentence": "佐藤さんは少し[とまどって]いるようだった。",
+    "word": "とまどって",
+    "answer": "困って",
+    "choices": [
+      "困って",
+      "驚いて",
+      "怖がって",
+      "悔やんで"
+    ],
+    "meaning": "Anh Sato có vẻ hơi lúng túng.",
+    "choice_meanings": {
+      "困って": "lúng túng, khó xử",
+      "驚いて": "ngạc nhiên",
+      "怖がって": "sợ hãi",
+      "悔やんで": "hối tiếc"
+    },
+    "explanation": "とまどって (戸惑う): bối rối, lúng túng không biết xử lý sao; đồng nghĩa với 困って.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m3_14",
+    "sentence": "高橋さんには[かねがね]お会いしたいと思っていました。",
+    "word": "かねがね",
+    "answer": "以前から",
+    "choices": [
+      "直接",
+      "ぜひ",
+      "早く",
+      "以前から"
+    ],
+    "meaning": "Tôi đã muốn gặp anh Takahashi từ lâu rồi.",
+    "choice_meanings": {
+      "直接": "trực tiếp",
+      "ぜひ": "nhất định",
+      "早く": "sớm",
+      "以前から": "từ trước, từ lâu"
+    },
+    "explanation": "かねがね: từ trước đến nay, từ lâu nay; đồng nghĩa với 以前から.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m3_15",
+    "sentence": "林さんはそれを[故意に]捨てたらしい。",
+    "word": "故意に",
+    "answer": "わざと",
+    "choices": [
+      "わざと",
+      "うっかり",
+      "いやいや",
+      "さっさと"
+    ],
+    "meaning": "Nghe nói anh Hayashi đã cố tình vứt cái đó đi.",
+    "choice_meanings": {
+      "わざと": "cố tình, cố ý",
+      "うっかり": "lơ đễnh, vô ý",
+      "いやいや": "miễn cưỡng",
+      "さっさと": "nhanh chóng, dứt khoát"
+    },
+    "explanation": "故意に: cố ý, có chủ đích; đồng nghĩa với わざと.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m3_16",
+    "sentence": "昨日、鈴木さんに[おわびした]。",
+    "word": "おわびした",
+    "answer": "謝った",
+    "choices": [
+      "文句を言った",
+      "お礼を言った",
+      "断った",
+      "謝った"
+    ],
+    "meaning": "Hôm qua tôi đã xin lỗi anh Suzuki.",
+    "choice_meanings": {
+      "文句を言った": "phàn nàn, cằn nhằn",
+      "お礼を言った": "nói lời cảm ơn",
+      "断った": "từ chối",
+      "謝った": "xin lỗi"
+    },
+    "explanation": "おわびした (お詫びする): xin lỗi (trang trọng); đồng nghĩa với 謝った.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m3_17",
+    "sentence": "中村さんの言葉からは強い[意気込み]が伝わってくる。",
+    "word": "意気込み",
+    "answer": "意欲",
+    "choices": [
+      "敬意",
+      "自信",
+      "意欲",
+      "信頼"
+    ],
+    "meaning": "Qua lời nói của anh Nakamura, có thể cảm nhận được ý chí quyết tâm mạnh mẽ.",
+    "choice_meanings": {
+      "敬意": "lòng kính trọng",
+      "自信": "sự tự tin",
+      "意欲": "ý chí, động lực, nhiệt huyết",
+      "信頼": "sự tin tưởng"
+    },
+    "explanation": "意気込み: tinh thần hăng hái, quyết tâm; đồng nghĩa với 意欲.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m3_18",
+    "sentence": "妹は少し[おびえて]いるようだった。",
+    "word": "おびえて",
+    "answer": "怖がって",
+    "choices": [
+      "焦って",
+      "怖がって",
+      "悩んで",
+      "悔やんで"
+    ],
+    "meaning": "Em gái tôi trông có vẻ hơi sợ hãi.",
+    "choice_meanings": {
+      "焦って": "nóng vội, sốt ruột",
+      "怖がって": "sợ hãi",
+      "悩んで": "phiền muộn, lo âu",
+      "悔やんで": "hối hận"
+    },
+    "explanation": "おびえて (怯える): khiếp sợ, sợ hãi; đồng nghĩa với 怖がって.",
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m3_19",
+    "sentence": "私はその一言に[安堵した]。",
+    "word": "安堵した",
+    "answer": "ほっとした",
+    "choices": [
+      "すっとした",
+      "はっとした",
+      "ほっとした",
+      "かっとした"
+    ],
+    "meaning": "Nghe câu nói đó, tôi cảm thấy nhẹ nhõm hẳn.",
+    "choice_meanings": {
+      "すっとした": "sảng khoái, nhẹ lòng",
+      "はっとした": "giật mình nhận ra",
+      "ほっとした": "thở phào nhẹ nhõm, yên tâm",
+      "かっとした": "nổi nóng, bực tức"
+    },
+    "explanation": "安堵した (安堵する): yên tâm, nhẹ nhõm; đồng nghĩa với ほっとした.",
+    "level": "N1"
   }
 ]

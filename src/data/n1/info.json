@@ -214,5 +214,293 @@
       }
     ],
     "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m13",
+    "passages": [
+      {
+        "text": "緑町病院 雇用時健康診断のご案内\n\n【基本検査項目】\n①問診および診察 ②身体計測 ③血圧測定 ④尿検査 ⑤視力検査 ⑥聴力検査 ⑦血液検査 ⑧胸部エックス線検査 ⑨心電図検査\n※その他検査を追加でご希望の方は、ご予約時にお問い合わせください。\n\n【実施日時】\n月曜日～金曜日 9：30～17：00\n\n【予約方法】\n・予約の申し込みは、電話もしくは E メールにて受け付けます。電話の場合は検診日の 2 日前まで、E メールの場合は 4 日前までにお願いします。\n・上記①～⑨以外の検査をご希望の場合は、必ずお電話にてお申し込みください。\n\n【費用】（検診費用および診断書発行まですべてを含んだ金額です）\n電話による予約の場合 9,450 円（税込み）\nE メールによる予約の場合 8,925 円（税込み）\n※上記①〜⑨以外の検査を受ける方は、追加料金が発生します。\n\n【検査結果】\n・健康診断書は、受診日の 1 週間後から窓口でのお渡しになります。郵送も可能です（送料別途）。\n・結果記入用の指定用紙がある場合は、受診当日、受付にご提出ください。\n・英文による健康診断書も作成いたします（作成料別途）。ご希望の方は、ご予約時にお知らせください。作成には、別途日数が約 2 日かかります。\n\n【お支払い】\n・当日、窓口にてお支払いください。各種カードも取り扱っております。\n\n【注意事項】\n・受診 6 時間前までに食事を終わらせてください。それ以降は、お水のみでお過ごしください。\n・眼鏡をお使いの方は、当日ご持参ください。コンタクトレンズをお使いの方は、ケースをご持参ください。\n\n【問い合わせ先】\n緑町病院 電話：01-1234-5678（受付時間：月曜日～金曜日の 9：00～17：00）\nE メール：yoyaku@midori-machi.com"
+      }
+    ],
+    "translation": "Bệnh viện Midorimachi – Hướng dẫn khám sức khỏe khi tuyển dụng\n\n[Các hạng mục khám cơ bản]\n① Hỏi bệnh và khám lâm sàng ② Đo thể hình ③ Đo huyết áp ④ Xét nghiệm nước tiểu ⑤ Kiểm tra thị lực ⑥ Kiểm tra thính lực ⑦ Xét nghiệm máu ⑧ Chụp X-quang ngực ⑨ Điện tâm đồ\n※ Quý khách có nhu cầu bổ sung các xét nghiệm khác, vui lòng liên hệ khi đặt lịch.\n\n[Thời gian thực hiện]\nThứ Hai – Thứ Sáu, 9:30 – 17:00\n\n[Phương thức đặt lịch]\n・ Tiếp nhận đăng ký đặt lịch qua điện thoại hoặc E-mail. Trường hợp qua điện thoại vui lòng đặt trước ngày khám 2 ngày, trường hợp qua E-mail vui lòng đặt trước 4 ngày.\n・ Nếu có nhu cầu làm các xét nghiệm ngoài mục ①–⑨ nêu trên, nhất định phải đăng ký qua điện thoại.\n\n[Chi phí] (Đã bao gồm toàn bộ chi phí khám và cấp giấy chứng nhận sức khỏe)\nTrường hợp đặt qua điện thoại: 9.450 yên (đã gồm thuế)\nTrường hợp đặt qua E-mail: 8.925 yên (đã gồm thuế)\n※ Người làm xét nghiệm ngoài mục ①–⑨ sẽ phát sinh phụ phí.\n\n[Kết quả khám]\n・ Giấy khám sức khỏe sẽ được trao tại quầy sau 1 tuần kể từ ngày khám. Có thể gửi qua đường bưu điện (tính phí vận chuyển riêng).\n・ Nếu có mẫu giấy chỉ định để điền kết quả, vui lòng nộp tại quầy tiếp nhận vào ngày đến khám.\n・ Bệnh viện có lập giấy khám sức khỏe bằng tiếng Anh (tính phí lập riêng). Quý khách có nhu cầu vui lòng báo khi đặt lịch. Thời gian làm sẽ mất thêm khoảng 2 ngày.\n\n[Thanh toán]\n・ Vui lòng thanh toán tại quầy vào ngày đến khám. Có chấp nhận các loại thẻ.\n\n[Lưu ý]\n・ Vui lòng ăn xong trước giờ khám ít nhất 6 tiếng. Sau đó chỉ uống nước lọc.\n・ Người đeo kính vui lòng mang theo vào ngày khám. Người dùng kính áp tròng vui lòng mang theo hộp đựng.\n\n[Liên hệ]\nBệnh viện Midorimachi – ĐT: 01-1234-5678 (Giờ tiếp nhận: Thứ Hai – Thứ Sáu, 9:00 – 17:00)\nE-mail: yoyaku@midori-machi.com",
+    "questions": [
+      {
+        "id": "n1_2013_07_m13-1",
+        "prompt": "この病院で基本検査項目のほかに、追加の検査も受ける必要がある場合、予約はどのようにしなければならない決まりになっているか。",
+        "choices": [
+          "電話で、2 日前までに予約する。",
+          "電話で、4 日前までに予約する。",
+          "E メールで、2 日前までに予約する。",
+          "E メールで、4 日前までに予約する。"
+        ],
+        "answer": "電話で、2 日前までに予約する。",
+        "explanation": "Mục 【予約方法】 quy định nếu muốn làm thêm xét nghiệm ngoài mục ①–⑨ thì bắt buộc phải đăng ký qua điện thoại (必ずお電話にてお申し込みください), và đặt qua điện thoại phải thực hiện trước ngày khám 2 ngày (電話の場合は検診日の 2 日前まで)."
+      },
+      {
+        "id": "n1_2013_07_m13-2",
+        "prompt": "アンさんは健康診断書を会社指定の用紙を使って、英文で作成してもらう必要がある。作成料金を受診当日に支払うこと以外に何をすることが必要か。",
+        "choices": [
+          "予約時に英文の診断書の作成を依頼し、受診日までに用紙を郵送する。",
+          "予約時に英文の診断書の作成を依頼し、受診当日用紙を渡す。",
+          "受診当日に英文の診断書の作成を依頼し、受診後用紙を郵送する。",
+          "受診当日に英文の診断書の作成を依頼し、用紙を渡す。"
+        ],
+        "answer": "予約時に英文の診断書の作成を依頼し、受診当日用紙を渡す。",
+        "explanation": "Mục 【検査結果】 nêu rõ: nếu muốn lập giấy khám sức khỏe bằng tiếng Anh thì phải báo lúc đặt lịch (ご希望の方は、ご予約時にお知らせください), còn nếu có mẫu giấy chỉ định điền kết quả thì nộp tại quầy tiếp nhận vào ngày đến khám (受診当日、受付にご提出ください)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m13",
+    "passages": [
+      {
+        "text": "原口市市民農園 利用者募集案内\n\n市民農園は、小面積の土地を利用して野菜や花作りを楽しむための貸し農園です。野菜や花作りに興味はあるけれど育てる場所がないといった方々は、市民農園を利用してみませんか。\n\n【対象者】原口市内にお住まいの人または市内にお勤めの人\n【利用期間】2014 年 4 月～2015 年 3 月（最長 3 年間の継続利用が可能）\n【農園の場所・特徴・料金】今回募集する農園は以下の 4 か所です\n\n① 原口市東山：指導を受けながら、共同で楽しく野菜や花の栽培ができます（栽培する野菜や花は、農園によって決められています）。／料金：8,000 円/年\n② 原口市西川：10㎡を個人で借りて、自由に野菜や花の栽培が楽しめます。必要に応じて栽培指導を受けられます。種、苗などは各自で準備してください。農具は貸し出します。／料金：5,000 円/年\n③ 原口市三田：10㎡を個人で借りて、自由に野菜や花の栽培が楽しめます。種、苗、必要な農具は、各自で準備してください。／料金：3,000 円/年\n④ 原口市池沢：50㎡を個人で借りて、じっくり野菜や花の栽培が楽しめます。種、苗、必要な農具は、各自で準備してください。農業用大型機械の貸し出しを行っています。／料金：5,000 円/年\n\n①②③は市街地に近い、比較的利用しやすい場所にあります。④は豊かな自然に囲まれた郊外にあります。③④では栽培指導は行っていません。\n\n【応募方法】往復はがきに、(1) 利用を希望する農園の場所、(2) 利用者の名前・住所・電話番号を記入し、市役所市民課市民農園係宛に送ってください。希望者が多い場合は抽選になります。\n【応募締め切り】2014 年 3 月 2 日当日消印有効\n【問い合わせ先】原口市役所市民課市民農園係 電話：031(389)6930"
+      }
+    ],
+    "translation": "Thông báo tuyển người sử dụng Vườn nông nghiệp công dân thành phố Haraguchi\n\nVườn nông nghiệp công dân là vườn cho thuê để tận hưởng việc trồng rau và hoa trên diện tích đất nhỏ. Những ai có hứng thú trồng rau và hoa nhưng không có chỗ trồng, hãy thử sử dụng vườn nông nghiệp công dân nhé.\n\n[Đối tượng] Người đang sinh sống hoặc đang làm việc trong thành phố Haraguchi\n[Thời gian sử dụng] Tháng 4/2014 – Tháng 3/2015 (Có thể sử dụng liên tục tối đa 3 năm)\n[Địa điểm, đặc điểm, phí của vườn] Đợt này tuyển cho 4 địa điểm sau:\n① Higashiyama, TP Haraguchi: Có thể vừa nhận hướng dẫn vừa cùng mọi người trồng rau và hoa vui vẻ (loại rau và hoa trồng được quy định bởi vườn). / Phí: 8.000 yên/năm\n② Nishikawa, TP Haraguchi: Thuê cá nhân 10㎡, thoải mái tự do trồng rau và hoa. Có thể nhận hướng dẫn trồng trọt khi cần. Hạt giống, cây giống... tự chuẩn bị. Nông cụ được cho mượn. / Phí: 5.000 yên/năm\n③ Mita, TP Haraguchi: Thuê cá nhân 10㎡, thoải mái tự do trồng rau và hoa. Hạt giống, cây giống, nông cụ cần thiết tự chuẩn bị. / Phí: 3.000 yên/năm\n④ Ikezawa, TP Haraguchi: Thuê cá nhân 50㎡, thong thả trồng rau và hoa. Hạt giống, cây giống, nông cụ cần thiết tự chuẩn bị. Có cho mượn máy móc nông nghiệp cỡ lớn. / Phí: 5.000 yên/năm\n\n①②③ nằm ở vị trí gần khu đô thị, tương đối dễ đi lại. ④ nằm ở ngoại ô bao quanh bởi thiên nhiên trù phú. ③ và ④ không thực hiện hướng dẫn trồng trọt.\n\n[Cách đăng ký] Trên bưu thiếp 2 chiều, ghi rõ (1) Địa điểm vườn muốn sử dụng, (2) Tên, địa chỉ, số điện thoại của người sử dụng và gửi tới Bộ phận Vườn nông nghiệp công dân, Phòng Công dân, Tòa thị chính. Nếu số người đăng ký đông sẽ tiến hành bốc thăm.\n[Hạn chót đăng ký] Ngày 2/3/2014 (tính theo dấu bưu điện trong ngày)\n[Liên hệ] Bộ phận Vườn nông nghiệp công dân, Phòng Công dân, Tòa thị chính TP Haraguchi – ĐT: 031(389)6930",
+    "questions": [
+      {
+        "id": "n1_2013_12_m13-1",
+        "prompt": "ムディさんは、市民農園を借りたいと考えている。作る野菜は自分で決めたいが、農作業の経験がないので作り方を教えてほしいと思っている。ムディさんはどの農園を借りたらよいか。",
+        "choices": [
+          "(1)",
+          "(2)",
+          "(3)",
+          "(4)"
+        ],
+        "answer": "(2)",
+        "explanation": "Vườn ① quy định sẵn loại rau/hoa (農園によって決められています) nên không tự chọn được. Vườn ③ và ④ không có hướng dẫn trồng trọt (③④では栽培指導は行っていません). Chỉ có vườn ② (原口市西川) vừa cho phép tự do trồng (自由に野菜や花の栽培が楽しめます) vừa có hướng dẫn khi cần (必要に応じて栽培指導を受けられます)."
+      },
+      {
+        "id": "n1_2013_12_m13-2",
+        "prompt": "原口市の市民農園を借りる際に、留意しなければならないことはどれか。",
+        "choices": [
+          "原口市に住んでいる人しか借りることができない。",
+          "同じ農園を 3 年以上連続して借りなければならない。",
+          "自分で農具を準備しなければならない農園がある。",
+          "早く応募しないと希望の農園が借りられないことがある。"
+        ],
+        "answer": "自分で農具を準備しなければならない農園がある。",
+        "explanation": "Lựa chọn 1 sai vì người làm việc trong thành phố cũng được thuê. Lựa chọn 2 sai vì tối đa 3 năm (最長 3 年間) chứ không bắt buộc từ 3 năm trở lên. Lựa chọn 4 sai vì nếu đông người sẽ bốc thăm (抽選) chứ không xét ai nộp sớm. Lựa chọn 3 đúng vì vườn ③ và ④ yêu cầu tự chuẩn bị nông cụ cần thiết."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m13",
+    "passages": [
+      {
+        "text": "CPJ カードのご案内\n\n【カードの種類】\n・A：お申し込みの資格 30 歳以上*1／年会費 ご本人 10,500 円、ご家族 お 1 人 1,050 円／ご利用可能枠 最高 500 万円／旅行保険 国内 最高 5,000 万円、海外 最高 8,000 万円\n・B：お申し込みの資格 18 歳以上*1／年会費 ご本人 3,150 円、ご家族 お 1 人 420 円／ご利用可能枠 最高 300 万円／旅行保険 国内 最高 5,000 万円、海外 最高 5,000 万円\n・C：お申し込みの資格 18 歳以上*1／年会費 ご本人 2,625 円、ご家族 お 1 人 420 円／ご利用可能枠 最高 300 万円／旅行保険 国内 最高 3,000 万円、海外 最高 3,000 万円\n・D：お申し込みの資格 18 歳以上 29 歳以下／年会費 ご本人 1,050 円、ご家族 無料／ご利用可能枠 最高 200 万円／旅行保険 国内 最高 2,000 万円、海外 最高 2,000 万円\n*1 学生は除きます\n\n【お申込み方法】\n1. インターネットまたは電話で資料をご請求ください。\n2. 資料が到着しましたら、入会申込書にご記入のうえ、本人確認書類と一緒にご返送ください。（D カードをお申込みの方は、学生証のコピーも同封してください。）\n3. 当社に入会申込書到着後、1 か月前後でカードを発行いたします。当社の判断で、ご希望に添えない場合もございます。\n\n本人確認書類は、次のいずれか 1 点のコピー（お名前、生年月日、現住所の記載面）をご用意ください。\n（1）運転免許をお持ちの方は、必ず運転免許証\n（2）運転免許をお持ちでない方は、以下のいずれか 1 点のコピー\n1. パスポート 2. 健康保険証 3. 住民票 4. 在留カードまたは特別永住者証明書\n＊（1）もしくは（2）に書かれた住所と入会申込書の現住所が異なる場合は、現住所が記載されている以下の書類のうち、いずれか 1 点のコピーを併せてご提出ください。\n1. 公共料金（電気、ガス、水道のいずれか一つ）の領収書\n2. 社会保険料（健康保険、年金など）の領収書\n3. 税金を納めたときの証明書"
+      }
+    ],
+    "translation": "Giới thiệu về Thẻ CPJ\n\n[Các loại thẻ]\n・A: Điều kiện đăng ký từ 30 tuổi trở lên*1 / Phí thường niên: Bản thân 10.500 yên, Gia đình 1.050 yên/người / Hạn mức sử dụng: Tối đa 5 triệu yên / Bảo hiểm du lịch: Trong nước tối đa 50 triệu yên, Nước ngoài tối đa 80 triệu yên\n・B: Điều kiện đăng ký từ 18 tuổi trở lên*1 / Phí thường niên: Bản thân 3.150 yên, Gia đình 420 yên/người / Hạn mức sử dụng: Tối đa 3 triệu yên / Bảo hiểm du lịch: Trong nước tối đa 50 triệu yên, Nước ngoài tối đa 50 triệu yên\n・C: Điều kiện đăng ký từ 18 tuổi trở lên*1 / Phí thường niên: Bản thân 2.625 yên, Gia đình 420 yên/người / Hạn mức sử dụng: Tối đa 3 triệu yên / Bảo hiểm du lịch: Trong nước tối đa 30 triệu yên, Nước ngoài tối đa 30 triệu yên\n・D: Điều kiện đăng ký từ 18 đến 29 tuổi / Phí thường niên: Bản thân 1.050 yên, Gia đình miễn phí / Hạn mức sử dụng: Tối đa 2 triệu yên / Bảo hiểm du lịch: Trong nước tối đa 20 triệu yên, Nước ngoài tối đa 20 triệu yên\n*1 Không áp dụng cho học sinh, sinh viên\n\n[Phương thức đăng ký]\n1. Vui lòng yêu cầu gửi tài liệu qua Internet hoặc điện thoại.\n2. Khi tài liệu đến nơi, hãy điền vào đơn xin gia nhập và gửi lại cùng giấy tờ xác minh danh tính. (Người đăng ký thẻ D vui lòng kẹp thêm bản sao thẻ sinh viên.)\n3. Sau khi công ty nhận được đơn đăng ký, thẻ sẽ được phát hành sau khoảng 1 tháng. Theo phán đoán của công ty, cũng có trường hợp không thể đáp ứng nguyện vọng.\n\nGiấy tờ xác minh danh tính vui lòng chuẩn bị bản sao của 1 trong các loại sau (mặt có ghi họ tên, ngày sinh, địa chỉ hiện tại):\n(1) Người có bằng lái xe bắt buộc phải nộp bằng lái xe\n(2) Người không có bằng lái xe nộp bản sao 1 trong các loại sau:\n1. Hộ chiếu 2. Thẻ bảo hiểm sức khỏe 3. Phiếu công dân (Juminhyo) 4. Thẻ lưu trú hoặc Giấy chứng nhận vĩnh trú đặc biệt\n＊ Trường hợp địa chỉ ghi trên (1) hoặc (2) khác với địa chỉ hiện tại trên đơn đăng ký, vui lòng nộp kèm bản sao 1 trong các loại giấy tờ sau có ghi địa chỉ hiện tại:\n1. Biên lai phí dịch vụ công cộng (một trong các loại: điện, gas, nước)\n2. Biên lai phí bảo hiểm xã hội (bảo hiểm sức khỏe, lương hưu...)\n3. Giấy chứng nhận đã nộp thuế",
+    "questions": [
+      {
+        "id": "n1_2014_07_m13-1",
+        "prompt": "中西さんは 35 歳の会社員で、CPJ カードを申し込むことにした。中西さんは年会費を 5000 円以内に抑えたいが、海外旅行の保険はなるべく高額なものがよい。中西さんに最も合っているカードはどれか。",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": "B",
+        "explanation": "Anh Nakanishi 35 tuổi, là nhân viên công ty nên không đăng ký được thẻ D (chỉ dành cho 18–29 tuổi). Thẻ A có phí thường niên 10.500 yên (vượt quá 5.000 yên). Giữa B và C đều có phí dưới 5.000 yên, nhưng bảo hiểm du lịch nước ngoài của B là tối đa 5.000 vạn yên, cao hơn C (3.000 vạn yên). Do đó thẻ B phù hợp nhất."
+      },
+      {
+        "id": "n1_2014_07_m13-2",
+        "prompt": "会社員の山本さんは CPJ カードを申し込むことにした。山本さんは引っ越しをしたばかりのため、運転免許証に書かれた住所と現住所が異なっている。カードを申し込む際、入会申込書のほかに、次のどの書類を提出しなければならないか。",
+        "choices": [
+          "運転免許証のコピーだけ",
+          "運転免許証のコピーと住民票のコピー",
+          "運転免許証のコピーと先月の電話料金の領収書のコピー",
+          "運転免許証のコピーと先月の水道料金の領収書のコピー"
+        ],
+        "answer": "運転免許証のコピーと先月の水道料金の領収書のコピー",
+        "explanation": "Anh Yamamoto có bằng lái xe nên bắt buộc nộp bản sao bằng lái xe. Vì địa chỉ trên bằng lái khác với địa chỉ hiện tại nên phải nộp kèm 1 trong 3 loại giấy tờ bổ sung: biên lai điện/gas/nước, biên lai bảo hiểm xã hội hoặc giấy chứng nhận nộp thuế. Phiếu công dân (住民票) và hóa đơn điện thoại (電話料金) không nằm trong danh sách giấy tờ bổ sung này, còn hóa đơn tiền nước (水道料金) hợp lệ."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m13",
+    "passages": [
+      {
+        "text": "就職支援行事（9 月～12 月）のスケジュール\n\n就職活動を行う学生のために、各種行事を実施しています。\n全行事、申し込みは不要です。当日、学生証を持参のうえ、会場へお越しください。\n\n① 9 月 19 日（金） イ／就職ガイダンス：［就職活動全般の基本的な情報］就職活動の方法やスケジュールなど\n② 9 月 24 日（水） ア／留学生ガイダンス：留学生向けの在留資格や留学生の就職状況などの説明\n③ 10 月 3 日（金） イ／就職活動体験談（1）：広告・マスコミ業界に就職した卒業生による就職活動の体験談\n④ 10 月 16 日（水） ア／就職ガイダンス：［就職活動全般の基本的な情報］内容は 9 月 19 日と同じです\n⑤ 10 月 23 日（木） ア／留学生ガイダンス：内容は 9 月 24 日と同じです\n⑥ 11 月 7 日（金） イ／留学生マナー講座：留学生が日本で就職活動を行うにあたっての基本的なマナー講座\n⑦ 11 月 20 日（木） イ／就職活動体験談（2）：金融・証券業界に就職した卒業生による就職活動の体験談\n⑧ 12 月 1 日（月） ＊／合同企業説明会：詳細は下記参照\n⑨ 12 月 12 日（金） イ／就職活動体験談（3）：貿易・流通業界に就職した卒業生による就職活動の体験談\n⑩ 12 月 17 日（水） ＊／合同企業説明会：詳細は下記参照\n\n開催時間：ア…14：50～16：20 イ…18：30～20：00 ＊合同企業説明会は下記参照\n開催場所：⑥以外…緑山ホール ⑥…101 教室\n\n注意事項\n・就職希望者（留学生含む）は［就職ガイダンス］のどちらかに必ず出席してください。\n・［留学生ガイダンス］は希望者のみ出席してください。\n\n【合同企業説明会について】\n合同企業説明会は業種別に、以下の日時に開催されます。各回、約 50 社が参加予定です。（途中入退場自由）\n\n12 月 1 日：\n16：00～17：00 金融・証券\n17：15～18：15 広告・マスコミ\n18：30～19：30 貿易・流通\n\n12 月 17 日：\n16：00～17：00 広告・マスコミ\n17：15～18：15 メーカー・IT\n18：30～19：30 教育・福祉\n\n緑山大学就職課"
+      }
+    ],
+    "translation": "Lịch trình các sự kiện hỗ trợ tìm việc (Tháng 9 – Tháng 12)\n\nNhằm phục vụ sinh viên đi tìm việc, nhà trường tổ chức nhiều sự kiện đa dạng.\nTất cả sự kiện đều không cần đăng ký trước. Vào ngày diễn ra, vui lòng mang theo thẻ sinh viên đến hội trường.\n\n① 19/9 (Thứ Sáu) イ / Hướng dẫn tìm việc: [Thông tin cơ bản chung về tìm việc] Phương pháp và lịch trình tìm việc...\n② 24/9 (Thứ Tư) ア / Hướng dẫn cho du học sinh: Giải thích về tư cách lưu trú và tình hình tìm việc của du học sinh...\n③ 3/10 (Thứ Sáu) イ / Kinh nghiệm tìm việc (1): Chia sẻ kinh nghiệm tìm việc của cựu sinh viên đã vào làm ngành Quảng cáo – Truyền thông\n④ 16/10 (Thứ Tư) ア / Hướng dẫn tìm việc: [Thông tin cơ bản chung về tìm việc] Nội dung giống ngày 19/9\n⑤ 23/10 (Thứ Năm) ア / Hướng dẫn cho du học sinh: Nội dung giống ngày 24/9\n⑥ 7/11 (Thứ Sáu) イ / Khóa học tác phong cho du học sinh: Khóa học tác phong cơ bản khi du học sinh tìm việc tại Nhật\n⑦ 20/11 (Thứ Năm) イ / Kinh nghiệm tìm việc (2): Chia sẻ kinh nghiệm tìm việc của cựu sinh viên đã vào làm ngành Tài chính – Chứng khoán\n⑧ 1/12 (Thứ Hai) ＊ / Hội thảo giới thiệu doanh nghiệp chung: Xem chi tiết bên dưới\n⑨ 12/12 (Thứ Sáu) イ / Kinh nghiệm tìm việc (3): Chia sẻ kinh nghiệm tìm việc của cựu sinh viên đã vào làm ngành Thương mại – Lưu thông\n⑩ 17/12 ＊ / Hội thảo giới thiệu doanh nghiệp chung: Xem chi tiết bên dưới\n\nThời gian tổ chức: ア…14:50–16:20, イ…18:30–20:00, ＊ Hội thảo doanh nghiệp chung xem bên dưới\nĐịa điểm: Ngoài ⑥…Hội trường Midoriyama, ⑥…Phòng 101\n\nLưu ý:\n・ Người có nguyện vọng tìm việc (bao gồm cả du học sinh) nhất định phải tham dự một trong hai buổi [Hướng dẫn tìm việc].\n・ [Hướng dẫn cho du học sinh] chỉ những ai có nguyện vọng mới tham dự.\n\n[Về Hội thảo giới thiệu doanh nghiệp chung]\nHội thảo được tổ chức theo từng nhóm ngành vào ngày giờ sau. Mỗi phiên dự kiến có khoảng 50 công ty tham gia. (Tự do ra vào giữa chừng)\nNgày 1/12: 16:00–17:00 Tài chính・Chứng khoán / 17:15–18:15 Quảng cáo・Truyền thông / 18:30–19:30 Thương mại・Lưu thông\nNgày 17/12: 16:00–17:00 Quảng cáo・Truyền thông / 17:15–18:15 Sản xuất・IT / 18:30–19:30 Giáo dục・Phúc lợi\n\nPhòng Hỗ trợ việc làm Đại học Midoriyama",
+    "questions": [
+      {
+        "id": "n1_2014_12_m13-1",
+        "prompt": "留学生のマイクさんは日本で就職したいと思っている。マイクさんが必ず出席しなければいけない行事はいくつか。",
+        "choices": [
+          "一つ",
+          "二つ",
+          "三つ",
+          "四つ"
+        ],
+        "answer": "一つ",
+        "explanation": "Phần Lưu ý ghi rõ: người có nguyện vọng tìm việc (gồm cả du học sinh) bắt buộc phải tham dự một trong hai buổi ［就職ガイダンス］ (のどちらかに必ず出席してください), tức là chỉ bắt buộc 1 buổi (一つ). Buổi ［留学生ガイダンス］ chỉ dành cho người có nguyện vọng."
+      },
+      {
+        "id": "n1_2014_12_m13-2",
+        "prompt": "林さんはマスコミ関連の企業に就職したいので、関連企業に就職した先輩の話や、関連企業の仕事内容について聞きたいと思っている。林さんは授業のため 17 時以降しか出席できない。林さんに合う行事はどれか。",
+        "choices": [
+          "③と⑧のみ",
+          "③と⑧と⑩",
+          "⑧のみ",
+          "⑧と⑩のみ"
+        ],
+        "answer": "③と⑧のみ",
+        "explanation": "Anh Hayashi muốn nghe chia sẻ về ngành truyền thông (マスコミ) và chỉ tham dự được sau 17 giờ. Sự kiện ③ là chia sẻ kinh nghiệm ngành Quảng cáo - Truyền thông lúc イ (18:30–20:00) nên phù hợp. Sự kiện ⑧ ngày 1/12 có phiên Quảng cáo - Truyền thông lúc 17:15–18:15 nên phù hợp. Sự kiện ⑩ ngày 17/12 có phiên Quảng cáo - Truyền thông lúc 16:00–17:00 (trước 17 giờ) nên không tham dự được."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m13",
+    "passages": [
+      {
+        "text": "やまかわ新聞の読者モニター募集\n紙面に掲載された記事や広告に関するアンケートにお答えください。\n\n【募集概要】\nモニター契約期間：2016 年 4 月から 2017 年 3 月まで\n応募条件：1～5 の条件をすべて満たしている方\n1. モニター契約期間中、以下にお住まいの方：関東の 1 都 3 県（東京都、神奈川県、千葉県、埼玉県）\n2. やまかわ新聞を朝、夕刊ともに自宅で購読中の方\n3. 2016 年 4 月 2 日時点で 20 歳以上の方\n4. 新聞、マスコミ、広告関係の職業に従事されていない方\n5. インターネットに接続できるパソコン等をお持ちの方\n＊過去に「やまかわ新聞読者モニター」をされた方は、応募できません。\n\n募集人数：300 人\n締め切り：2016 年 2 月 1 日（月）\n応募方法：はがきに「読者モニター希望」の旨と住所、氏名、年齢、性別、職業、メールアドレスをご記入の上、ご送付ください。\n結果通知：3 月下旬までにメールでご連絡します。\n\n【アンケート内容】\n内容：紙面に掲載された記事や広告についての評価など\n実施回数：月 2、3 回程度\n謝礼：回答 1 回につき図書カード 500 円分（任期終了時にまとめて発送）\n手順：①アンケート実施 1 週間前にメールで「実施のお知らせ」が届きます。\n　　　②アンケート実施当日にウェブサイトのアンケート回答ページにアクセスして回答してください。\n\n留意点：\n・アンケート実施前一週間分の紙面を保管しておいてください。アンケートはその中から当社指定の記事や広告について答えていただきます。\n・回答可能時間は、アンケート実施当日の午前 7 時から 24 時間です。\n・回答形式には自由記述式と選択式があります。自由記述式の箇所は空欄でもかまいませんが、選択式の箇所が未入力であった場合、回答は受け付けられません。\n\n問い合わせ先：やまかわ新聞読者モニター担当\n電話：07-1234-9876（受付時間：土日祝日を除く午前 10 時～午後 5 時）"
+      }
+    ],
+    "translation": "Tuyển cộng tác viên đánh giá (Reader Monitor) báo Yamakawa\nHãy trả lời bảng khảo sát về các bài báo và quảng cáo đăng trên mặt báo.\n\n[Tổng quan tuyển chọn]\nThời hạn hợp đồng cộng tác viên: Từ tháng 4/2016 đến tháng 3/2017\nĐiều kiện ứng tuyển: Người đáp ứng tất cả các điều kiện từ 1 đến 5:\n1. Trong suốt thời gian hợp đồng cộng tác viên, sinh sống tại 1 đô 3 tỉnh vùng Kanto (Tokyo, Kanagawa, Chiba, Saitama)\n2. Đang đặt mua báo Yamakawa cả số sáng và số chiều tại nhà\n3. Từ 20 tuổi trở lên tính đến ngày 2/4/2016\n4. Không làm các công việc liên quan đến báo chí, truyền thông, quảng cáo\n5. Có máy tính hoặc thiết bị có thể kết nối Internet\n＊ Người từng làm 'Cộng tác viên đánh giá báo Yamakawa' trong quá khứ không thể ứng tuyển.\n\nSố lượng tuyển: 300 người\nHạn chót: Thứ Hai, ngày 1/2/2016\nCách ứng tuyển: Ghi rõ 'Nguyện vọng làm cộng tác viên đánh giá' cùng địa chỉ, họ tên, tuổi, giới tính, nghề nghiệp, địa chỉ email lên bưu thiếp và gửi đi.\nThông báo kết quả: Sẽ liên lạc qua email muộn nhất vào cuối tháng 3.\n\n[Nội dung khảo sát]\nNội dung: Đánh giá về bài báo và quảng cáo đăng trên mặt báo...\nSố lần thực hiện: Khoảng 2–3 lần/tháng\nThù lao: Thẻ mua sách trị giá 500 yên cho mỗi lần trả lời (gửi gộp khi kết thúc nhiệm kỳ)\nQuy trình: ① Trước khi thực hiện khảo sát 1 tuần sẽ nhận được 'Thông báo thực hiện' qua email.\n② Vào ngày thực hiện khảo sát, truy cập vào trang trả lời khảo sát trên website để trả lời.\n\nLưu ý:\n・ Vui lòng lưu giữ các số báo trong vòng 1 tuần trước ngày khảo sát. Khảo sát sẽ hỏi về các bài báo và quảng cáo do công ty chỉ định trong số đó.\n・ Thời gian có thể trả lời là 24 giờ kể từ 7 giờ sáng ngày thực hiện khảo sát.\n・ Hình thức trả lời gồm tự luận tự do và trắc nghiệm. Phần tự luận có thể để trống, nhưng nếu phần trắc nghiệm chưa nhập thì câu trả lời sẽ không được tiếp nhận.\n\nLiên hệ: Bộ phận phụ trách cộng tác viên báo Yamakawa – ĐT: 07-1234-9876 (Tiếp nhận: 10:00 sáng – 5:00 chiều, trừ Thứ Bảy, Chủ Nhật, ngày lễ)",
+    "questions": [
+      {
+        "id": "n1_2015_07_m13-1",
+        "prompt": "次の 4 人は、読者モニターに応募しようと思っている。全員インターネットを使えるパソコンを持っており、過去にモニターに応募したことはない。応募条件をすべて満たしているのは誰か。\n・水野さん：大学生／22 歳／神奈川県／朝刊のみ\n・ソウさん：広告代理店社員／24 歳／埼玉県／朝刊と夕刊\n・チョウさん：旅行会社社員／27 歳／東京都／朝刊と夕刊\n・山田さん：銀行員／32 歳／千葉県（2016 年 8 月に愛知県へ転出予定）／朝刊と夕刊",
+        "choices": [
+          "水野さん",
+          "ソウさん",
+          "チョウさん",
+          "山田さん"
+        ],
+        "answer": "チョウさん",
+        "explanation": "Mizuno chỉ đặt báo sáng (vi phạm điều kiện 2). Sou làm ở công ty quảng cáo (vi phạm điều kiện 4). Yamada tháng 8/2016 chuyển sang tỉnh Aichi, không ở vùng Kanto trong suốt thời hạn hợp đồng 4/2016–3/2017 (vi phạm điều kiện 1). Chỉ có Chou (nhân viên công ty du lịch, 27 tuổi, sống ở Tokyo, đặt cả báo sáng và chiều) thỏa mãn tất cả điều kiện."
+      },
+      {
+        "id": "n1_2015_07_m13-2",
+        "prompt": "アンケートに回答するときに、モニターがすべきことは何か。",
+        "choices": [
+          "指定時間内に所定のウェブサイトを通じて回答する。",
+          "保管しておいたすべての新聞を読み直して回答する。",
+          "「実施のお知らせ」を受信してから 24 時間以内に回答する。",
+          "回答形式を問わず、すべての質問に回答する。"
+        ],
+        "answer": "指定時間内に所定のウェブサイトを通じて回答する。",
+        "explanation": "Lựa chọn 2 sai vì chỉ trả lời về các bài/quảng cáo được chỉ định (当社指定の記事や広告). Lựa chọn 3 sai vì 24 giờ tính từ 7 giờ sáng ngày thực hiện khảo sát, không phải từ lúc nhận email thông báo trước 1 tuần. Lựa chọn 4 sai vì phần tự luận được phép để trống. Lựa chọn 1 đúng với quy định truy cập trang web trả lời trong khung 24 giờ quy định."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m13",
+    "passages": [
+      {
+        "text": "東あさひ市立博物館 「友の会」入会案内\n\n「友の会」会員になると\n・東あさひ市立博物館の常設展や、附属の東あさひ市立植物園に何度でも無料で入場（園）できます。\n・東あさひ市立博物館では、特別展を年数回開催します。会員の方は、各特別展につき 1 回、無料で入場できます。また、同一の特別展を 2 回以上ご覧になる際は、2 回目以降は割引料金で入場できます。\n・館内レストランでご飲食の際に 5％の割引が受けられます。\n・館内のショップで 10％の割引が受けられます。ただし、書籍は除きます。\n・東あさひ市立博物館が年 6 回、毎偶数月に発行する情報誌を無料でお届けします。\n\n入会方法\n新規入会：初めて入会する場合（以前入会したことがある方も、会員証の有効期間が終了した場合は、再度、新規入会手続きを行ってください。）\n継続入会：会員証の有効期間内に手続きをする場合\n\n新規入会、継続入会ともに、下記のいずれかの方法でお申し込みください。\n〈窓口〉\n窓口備え付けの入会申込書にご記入いただき、年会費お支払い後、その場で会員証を発行いたします。\n〈郵送〉\n新規入会申込書、または継続入会申込書を本ホームページからダウンロードし、必要事項をご記入の上、下記住所にご郵送ください。\n年会費は、郵便局で「払込取扱票」の必要箇所にご記入の上、下記の口座、加入者宛にご送金ください。\nお申込書内容とご入金が確認でき次第、会員証を発行し、送付いたします。会員証の到着までには、ご入金後 2 週間程度かかります。\n\n会費（1 年間有効）\n新規入会：10,000 円　継続入会：8,500 円\n\nお問い合わせ先：電話 091-568-1153　E メール：hakubutsukan@higashi-asahi.jp\n郵送先：〒009-0364 東あさひ市中川 5-6-1 東あさひ市立博物館友の会担当\n振込先：口座番号 0501-111111 加入者名：東あさひ市立博物館友の会"
+      }
+    ],
+    "translation": "Hướng dẫn gia nhập 'Hội bạn hữu' Bảo tàng Thành phố Higashi-Asahi\n\nKhi trở thành hội viên 'Hội bạn hữu':\n・ Có thể vào cửa miễn phí không giới hạn số lần khu trưng bày thường trực của Bảo tàng Thành phố Higashi-Asahi và Vườn thực vật trực thuộc Thành phố Higashi-Asahi.\n・ Bảo tàng Thành phố Higashi-Asahi tổ chức triển lãm đặc biệt vài lần mỗi năm. Hội viên được vào cửa miễn phí 1 lần cho mỗi triển lãm đặc biệt. Ngoài ra, nếu xem cùng một triển lãm đặc biệt từ 2 lần trở lên, từ lần thứ 2 trở đi được giảm giá vé vào cửa.\n・ Được giảm 5% khi ăn uống tại nhà hàng trong bảo tàng.\n・ Được giảm 10% tại cửa hàng trong bảo tàng. Tuy nhiên không áp dụng cho sách.\n・ Được gửi miễn phí tạp chí thông tin do Bảo tàng Thành phố Higashi-Asahi phát hành 6 lần/năm vào mỗi tháng chẵn.\n\nPhương thức gia nhập:\nGia nhập mới: Trường hợp gia nhập lần đầu (Người từng gia nhập trước đây nhưng thẻ hội viên đã hết hạn cũng vui lòng làm lại thủ tục gia nhập mới.)\nGia hạn: Trường hợp làm thủ tục trong thời hạn hiệu lực của thẻ hội viên.\n\nCả gia nhập mới và gia hạn đều đăng ký theo một trong các cách sau:\n<Tại quầy>\nĐiền vào đơn đăng ký đặt sẵn tại quầy, sau khi thanh toán phí thường niên sẽ được cấp thẻ hội viên ngay tại chỗ.\n<Qua bưu điện>\nTải đơn đăng ký gia nhập mới hoặc đơn gia hạn từ trang web này, điền thông tin cần thiết và gửi về địa chỉ dưới đây.\nPhí thường niên vui lòng điền vào 'Phiếu chuyển tiền' tại bưu điện và chuyển vào tài khoản, tên người thụ hưởng dưới đây.\nNgay sau khi xác nhận nội dung đơn và tiền đã vào, chúng tôi sẽ cấp và gửi thẻ hội viên. Thời gian nhận thẻ mất khoảng 2 tuần sau khi nộp tiền.\n\nHội phí (hiệu lực 1 năm): Gia nhập mới 10.000 yên / Gia hạn 8.500 yên\n\nLiên hệ: ĐT 091-568-1153 / E-mail: hakubutsukan@higashi-asahi.jp\nĐịa chỉ gửi thư: 〒009-0364 Higashi-Asahi-shi Nakagawa 5-6-1 Bộ phận Hội bạn hữu Bảo tàng TP Higashi-Asahi\nTài khoản chuyển tiền: Số TK 0501-111111 Tên chủ TK: 東あさひ市立博物館友の会",
+    "questions": [
+      {
+        "id": "n1_2015_12_m13-1",
+        "prompt": "東あさひ市立博物館「友の会」会員になると受けることのできるサービスはどれか。",
+        "choices": [
+          "常設展をいつでも割引料金で見学できる。",
+          "開催されるすべての特別展にそれぞれ一度だけ無料で入れる。",
+          "ショップで売られている本や雑誌を 10％安く買える。",
+          "半年間、毎月無料で博物館発行の情報を送ってもらえる。"
+        ],
+        "answer": "開催されるすべての特別展にそれぞれ一度だけ無料で入れる。",
+        "explanation": "Lựa chọn 1 sai vì trưng bày thường trực được miễn phí (無料) chứ không phải giảm giá. Lựa chọn 3 sai vì cửa hàng không giảm giá cho sách (ただし、書籍は除きます). Lựa chọn 4 sai vì tạp chí gửi mỗi tháng chẵn (6 lần/năm), không phải hằng tháng. Lựa chọn 2 đúng vì mỗi triển lãm đặc biệt đều được vào miễn phí 1 lần (各特別展につき 1 回、無料で入場できます)."
+      },
+      {
+        "id": "n1_2015_12_m13-2",
+        "prompt": "ノンさんは、家の近所にある東あさひ市立博物館の“友の会”会員である。明後日 21 日に始まる特別展を見に行く予定だが、明日 20 日で会員期間が終了することに気がついた。21 日に会員サービスが利用でき、年会費がより安く済む方法はどれか。",
+        "choices": [
+          "20 日までに窓口に行って、継続入会の申し込みをする。",
+          "20 日までに郵送で、継続入会の申し込みをする。",
+          "21 日に窓口に行って、継続入会の申し込みをする。",
+          "21 日に窓口に行って、新規入会の申し込みをする。"
+        ],
+        "answer": "20 日までに窓口に行って、継続入会の申し込みをする。",
+        "explanation": "Để phí thường niên rẻ hơn, Non cần làm thủ tục gia hạn (継続入会 8.500 yên so với 10.000 yên gia nhập mới), và phải làm trong thời hạn hiệu lực tức là chậm nhất ngày 20. Nếu gửi bưu điện thì mất khoảng 2 tuần mới có thẻ nên ngày 21 không kịp dùng. Vì vậy phải đến quầy trước/trong ngày 20 để được cấp thẻ ngay tại chỗ."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m13",
+    "passages": [
+      {
+        "text": "川村市 ＞ レポート募集 ＞ 学生レポーター募集\n\n学生レポーター募集について\n川村市では、市の魅力を伝えるため、市のホームページに掲載するレポートを執筆する「学生レポーター」を募集します。\n\n[活動内容]\n川村市の自然、農産、文化などについて取材し、年度中に 4 本程度の写真つき記事を出していただきます。\n\n[任期]\n2017 年 4 月～2018 年 3 月（1 年間）\n\n[謝礼]\n謝礼（年額 10,000 円）と記念品を差し上げます。\n\n[応募資格]\n任期中を通じて、以下の a）～c）の条件をすべて満たす方\na）大学院、大学、短期大学または専門学校に通う学生である。（＊外国人学生の方も、歓迎します。）\nb）川村市内に在住、または、川村市にある学校に在学している。\nc）2017 年 3 月 18 日（土）に川村市役所で行われる事前説明会に出席できる。\n\n[応募方法]\n市役所広報課にメールで（1）、（2）をご提出ください。（2017 年 2 月 24 日（金）締切り）。折り返し、面接日についてご連絡します。面接では写真を使ったプレゼンテーション（5 分程度）もしていただきます。必ず（3）をご持参ください。採否は、志望理由書及び面接により決定します。\n（1）申込書…本ホームページからダウンロードし、必要事項を記入してください。\n（2）志望理由書…書式自由。川村市学生レポーターに応募した理由について 200 字程度で書いてください。\n（3）写真（テーマ「私の伝えたい川村市」。人物、風景、物など、何でも結構です。）\n＊面接時、学生証と現住所がわかるものを確認しますので、ご持参ください。\n\n[その他]\nレポーターをお願いする方には、市で指定するボランティア保険に加入していただきます。（保険の費用は、市で負担致します。）\n\nお問い合わせ：川村市役所広報課 081-6543-2100 / kouhou@kawamura.jp"
+      }
+    ],
+    "translation": "Thành phố Kawamura > Tuyển bài viết > Tuyển Phóng viên sinh viên\n\nVề việc tuyển Phóng viên sinh viên\nThành phố Kawamura tuyển 'Phóng viên sinh viên' viết bài phóng sự đăng trên trang chủ thành phố nhằm truyền tải sức hấp dẫn của thành phố.\n\n[Nội dung hoạt động]\nLấy tin về thiên nhiên, nông sản, văn hóa... của thành phố Kawamura và nộp khoảng 4 bài viết kèm ảnh trong năm tài chính.\n\n[Nhiệm kỳ]\nTháng 4/2017 – Tháng 3/2018 (1 năm)\n\n[Thù lao]\nTặng thù lao (10.000 yên/năm) và quà kỷ niệm.\n\n[Điều kiện ứng tuyển]\nNgười đáp ứng tất cả các điều kiện a)–c) dưới đây trong suốt nhiệm kỳ:\na) Là sinh viên đang theo học cao học, đại học, cao đẳng hoặc trường chuyên môn. (*Hoan nghênh cả sinh viên nước ngoài.)\nb) Cư trú tại thành phố Kawamura, hoặc đang theo học tại trường nằm ở thành phố Kawamura.\nc) Có thể tham dự buổi hướng dẫn trước diễn ra vào Thứ Bảy, ngày 18/3/2017 tại Tòa thị chính thành phố Kawamura.\n\n[Cách thức ứng tuyển]\nVui lòng nộp (1) và (2) qua email cho Phòng Truyền thông, Tòa thị chính (Hạn chót: Thứ Sáu, ngày 24/2/2017). Chúng tôi sẽ liên hệ lại về ngày phỏng vấn. Tại buổi phỏng vấn, bạn sẽ thuyết trình bằng ảnh (khoảng 5 phút). Nhất định phải mang theo (3). Kết quả trúng tuyển được quyết định dựa trên đơn nêu lý do ứng tuyển và phỏng vấn.\n(1) Đơn đăng ký... Tải từ trang chủ này và điền các mục cần thiết.\n(2) Đơn nêu lý do ứng tuyển... Tự do trình bày. Viết khoảng 200 chữ về lý do ứng tuyển làm Phóng viên sinh viên TP Kawamura.\n(3) Ảnh (Chủ đề 'TP Kawamura tôi muốn truyền tải'. Nhân vật, phong cảnh, đồ vật... gì cũng được.)\n＊ Khi phỏng vấn sẽ kiểm tra thẻ sinh viên và giấy tờ chứng minh địa chỉ hiện tại, vui lòng mang theo.\n\n[Khác]\nNgười được giao làm phóng viên sẽ tham gia bảo hiểm tình nguyện do thành phố chỉ định. (Chi phí bảo hiểm do thành phố chi trả.)\n\nLiên hệ: Phòng Truyền thông, Tòa thị chính TP Kawamura – 081-6543-2100 / kouhou@kawamura.jp",
+    "questions": [
+      {
+        "id": "n1_2016_07_m13-1",
+        "prompt": "次の 4 人は、全員「学生レポーター」に応募しようと思っている。この中で、「学生レポーター」に応募できるのは誰か。\n・キムさん：岩里市にある大学／住む所：岩里市\n・カーンさん：川村市の専門学校／住む所：岩里市／その他：2017 年 3 月 9 日から 20 日までの間、しばらく帰国する予定。\n・ホンさん：岩里市にある大学／住む所：川村市／その他：2017 年 1 月から川村市に住む。\n・クルスさん：川村市にある大学院／住む所：川村市／その他：2017 年 9 月修士課程修了後、10 月に帰国する予定。",
+        "choices": [
+          "キムさん",
+          "カーンさん",
+          "ホンさん",
+          "クルスさん"
+        ],
+        "answer": "ホンさん",
+        "explanation": "Kim học và sống đều ở TP Iwasato (vi phạm điều kiện b). Khan về nước từ 9/3 đến 20/3/2017 nên không dự được buổi hướng dẫn ngày 18/3 (vi phạm điều kiện c). Cruz tốt nghiệp tháng 9 và về nước tháng 10/2017 nên không đáp ứng điều kiện sinh viên suốt nhiệm kỳ 4/2017–3/2018. Chỉ có Hong (học đại học, sống ở Kawamura từ 1/2017, không vướng lịch) đáp ứng đủ điều kiện."
+      },
+      {
+        "id": "n1_2016_07_m13-2",
+        "prompt": "「学生レポーター」に応募する人が、2017 年 2 月 24 日（金）までに必ずしなければならないことは何か。",
+        "choices": [
+          "申込書、志望理由書をメールで提出する。",
+          "申込書、志望理由書を持参して提出する。",
+          "申込書、志望理由書、写真をメールで提出する。",
+          "申込書、志望理由書、写真を持参して提出する。"
+        ],
+        "answer": "申込書、志望理由書をメールで提出する。",
+        "explanation": "Mục [応募方法] ghi rõ: nộp (1) Đơn đăng ký và (2) Đơn nêu lý do ứng tuyển qua email cho Phòng Truyền thông trước hạn 24/2/2017, còn (3) Ảnh thì mang theo vào ngày phỏng vấn (必ず（3）をご持参ください)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m13",
+    "passages": [
+      {
+        "text": "他大学の図書館の資料の利用について\n利用したい資料が本学にない場合、他大学の図書館の資料を利用できます。\n\n① 他大学の図書館に行く\n①-A 相互利用協定校を利用する\n相互利用協定に加盟している図書館は、学生証の提示のみで、利用することができます。図書館によって、受けられるサービスが異なりますので、下記一覧を参照してください。\n\n協定に加盟している図書館の一覧\n・みはま大学図書館：閲覧 可 ／ 貸出 可\n・長島大学図書館：閲覧 可 ／ 貸出 可\n・あおば大学図書館：閲覧 可 ／ 貸出 不可\n・中山工業大学図書館：閲覧 可 ／ 貸出 不可\n\n①-B 相互利用協定校以外を利用する\n本学図書館が発行する紹介状を持参すれば、相互利用協定以外の図書館にも入館できます。受けられるサービスについては、各図書館に問い合わせてください。\n紹介状の発行は、所定の申込書に記入し本学図書館受付で申し込んでください。\n注意：利用時は、必ず学生証と紹介状を持参してください。\n　　　紹介状の発行は無料ですが、発行まで約 5 日かかります。\n\n② 他大学の図書館に複写を依頼し、取り寄せる\n本学図書館が他大学の図書館に複写を依頼し、取り寄せることができます。\n申し込みは、本学図書館受付、または本学図書館ホームページ上で行ってください。\n注意：資料の複写料金、送料などは全額利用者負担となります。\n　　　一度に依頼できる件数は 5 件までです。\n\n③ 他大学の図書館から借用した資料を見る\n本学図書館が他大学の図書館から資料を一定の期間借用し、その資料を本学図書館内にて閲覧することができます。\n申し込みは、本学図書館受付で行ってください。\n注意：資料の往復送料などは全額利用者負担となります。\n　　　本学図書館内での閲覧に限ります。貸出はできません。\n　　　借用可能な資料は、一人一点限りとなります。"
+      }
+    ],
+    "translation": "Về việc sử dụng tài liệu của thư viện các trường đại học khác\nTrường hợp tài liệu muốn sử dụng không có tại trường mình, sinh viên có thể sử dụng tài liệu của thư viện các trường đại học khác.\n\n① Đến thư viện của trường đại học khác\n①-A Sử dụng các trường có hiệp định sử dụng lẫn nhau\nCác thư viện tham gia hiệp định sử dụng lẫn nhau có thể sử dụng chỉ bằng việc xuất trình thẻ sinh viên. Tùy từng thư viện mà dịch vụ được hưởng sẽ khác nhau, vui lòng tham khảo danh sách dưới đây.\n\nDanh sách thư viện tham gia hiệp định:\n・ Thư viện ĐH Mihama: Đọc tại chỗ Được / Mượn về Được\n・ Thư viện ĐH Nagashima: Đọc tại chỗ Được / Mượn về Được\n・ Thư viện ĐH Aoba: Đọc tại chỗ Được / Mượn về Không được\n・ Thư viện ĐH Công nghiệp Nakayama: Đọc tại chỗ Được / Mượn về Không được\n\n①-B Sử dụng các trường ngoài hiệp định sử dụng lẫn nhau\nNếu mang theo giấy giới thiệu do thư viện trường mình cấp, cũng có thể vào các thư viện ngoài hiệp định. Về dịch vụ được hưởng, vui lòng hỏi trực tiếp từng thư viện.\nĐể xin cấp giấy giới thiệu, hãy điền vào đơn đăng ký theo mẫu và nộp tại quầy tiếp nhận của thư viện trường mình.\nLưu ý: Khi sử dụng nhất định phải mang theo thẻ sinh viên và giấy giới thiệu.\nViệc cấp giấy giới thiệu miễn phí, nhưng mất khoảng 5 ngày để cấp.\n\n② Yêu cầu sao chụp và đặt lấy tài liệu từ thư viện trường đại học khác\nThư viện trường mình có thể yêu cầu sao chụp và lấy tài liệu từ thư viện trường đại học khác.\nĐăng ký tại quầy tiếp nhận thư viện trường mình hoặc trên trang chủ thư viện trường mình.\nLưu ý: Phí sao chụp tài liệu, phí vận chuyển... do người sử dụng chi trả toàn bộ.\nSố lượng có thể yêu cầu một lần tối đa là 5 mục.\n\n③ Xem tài liệu mượn từ thư viện trường đại học khác\nThư viện trường mình sẽ mượn tài liệu từ thư viện trường khác trong một khoảng thời gian nhất định, và bạn có thể đọc tài liệu đó bên trong thư viện trường mình.\nĐăng ký tại quầy tiếp nhận thư viện trường mình.\nLưu ý: Phí vận chuyển hai chiều của tài liệu... do người sử dụng chi trả toàn bộ.\nChỉ giới hạn đọc bên trong thư viện trường mình. Không được mượn mang về.\nSố lượng tài liệu có thể mượn giới hạn 1 người 1 cuốn.",
+    "questions": [
+      {
+        "id": "n1_2016_12_m13-1",
+        "prompt": "大森大学の学生のリンさんは、明日中に借りたい本がある。明日行ける図書館の中では、以下の 4 館が所蔵していることが分かったので、メモをした。リンさんが本を借りられるのは、次の方法のうちどれか。\n（メモ：あおば大学図書館、長島大学図書館、中山工業大学図書館、さくら大学図書館）",
+        "choices": [
+          "学生証を持参して、長島大学図書館に行く。",
+          "今から紹介状を申請し、それを持参して、あおば大学図書館に行く。",
+          "学生証を持参して、中山工業大学図書館に行く。",
+          "今から紹介状を申請し、それを持参して、さくら大学図書館に行く。"
+        ],
+        "answer": "学生証を持参して、長島大学図書館に行く。",
+        "explanation": "Linh cần mượn sách trong ngày mai. Thư viện ĐH Aoba và ĐH Công nghiệp Nakayama tuy thuộc hiệp định nhưng không cho mượn về (貸出 不可). Thư viện ĐH Sakura không thuộc hiệp định nên cần giấy giới thiệu, mà cấp giấy giới thiệu mất khoảng 5 ngày nên không kịp ngày mai. Chỉ có Thư viện ĐH Nagashima thuộc hiệp định và cho mượn về (貸出 可), chỉ cần mang thẻ sinh viên."
+      },
+      {
+        "id": "n1_2016_12_m13-2",
+        "prompt": "大森大学の学生のロイさんは利用したい資料があるが、大森大学にはなかった。他大学に行く時間がないため、複写依頼か資料借用のサービスを利用しようと考えている。ロイさんが注意しなければならないこととして合っているのは、次のどれか。",
+        "choices": [
+          "複写依頼は、資料を所蔵する大学のホームページから行わなければならない。",
+          "複写依頼は、一度に 2 件以上まとめて申し込むことはできない。",
+          "資料の借用に必要な送料は、半額を自身が負担しなければならない。",
+          "借用した資料は、大森大学図書館内で閲覧しなければならない。"
+        ],
+        "answer": "借用した資料は、大森大学図書館内で閲覧しなければならない。",
+        "explanation": "Lựa chọn 1 sai vì đăng ký sao chụp tại quầy hoặc trang chủ thư viện trường mình (本学図書館). Lựa chọn 2 sai vì tối đa 5 mục/lần (5 件まで). Lựa chọn 3 sai vì phải chịu toàn bộ (全額) phí vận chuyển hai chiều, không phải một nửa. Lựa chọn 4 đúng với quy định chỉ được đọc bên trong thư viện trường mình (本学図書館内での閲覧に限ります)."
+      }
+    ],
+    "level": "N1"
   }
 ]
