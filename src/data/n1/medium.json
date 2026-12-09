@@ -862,5 +862,1157 @@
       }
     ],
     "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m9_1",
+    "passages": [
+      {
+        "text": "よく知らない人についてどのようにして印象を受けるのであろうか。カッシュの有名な実験を例にして紹介する。誰彼についての印象というものは、与えられる手がかり（情報）の順序によって影響されることを示している。たとえば、「知的な→勤勉な→衝動的な→批判力のある→頑固な→嫉妬深い」の順番である人物の特徴が伝えられると、多少の欠点はあるが、適応的で有能な人物という印象ができる。一方、これとは逆の順番「嫉妬深い→頑固な……→知的な」では、深刻な問題を抱えた人とみなされる。（中略）\n最初の手がかりが方向づけをし、後に与えられる手がかりはそれに結びつけて解釈されると考えられる。これを初頭効果という。初めに与えられる手がかりが否定的だと後の肯定的な手がかりも胡散臭くみなされてしまう。世に言われるように、「第一印象が肝心」なのである。なお、①この効果はすべての人に見られるわけではなく、むしろ、後の手がかりによけい影響を受ける人もあることも指摘されている。あまり創造的でない人、認知の物差しが少ない（見方の次元が少ない）人の場合には、与えられた手がかりを順番に維持しがたく、初めに与えられた手がかりが後に与えられた手がかりによって上書きされてしまい、結果的に初めの手がかりによる印象は薄くなり、②後の手がかりによって印象がつくられやすい（新近効果）。相手が複雑さに強い人かどうかで、伝える情報の順序を操作することによって印象を変えることも可能である。\n（海保博之編著『瞬間情報処理の心理学』による）"
+      }
+    ],
+    "translation": "Chúng ta hình thành ấn tượng về một người chưa quen biết như thế nào? Tôi xin lấy thí nghiệm nổi tiếng của Asch (Kassh) làm ví dụ để giới thiệu. Thí nghiệm này chỉ ra rằng ấn tượng về một ai đó chịu ảnh hưởng bởi thứ tự các manh mối (thông tin) được cung cấp. Ví dụ, nếu đặc điểm của một người được truyền đạt theo thứ tự 'thông minh → chăm chỉ → bốc đồng → có óc phê phán → bướng bỉnh → hay ghen tị', ta sẽ có ấn tượng rằng đó là người có năng lực và biết thích nghi, dù có một vài khuyết điểm. Ngược lại, theo thứ tự đảo ngược 'hay ghen tị → bướng bỉnh... → thông minh', người đó lại bị xem là người có vấn đề nghiêm trọng. (Lược)\nManh mối đầu tiên sẽ định hướng, và các manh mối được đưa ra sau đó sẽ được lý giải gắn liền với nó. Hiện tượng này gọi là hiệu ứng ban đầu (primacy effect). Nếu manh mối ban đầu mang tính tiêu cực thì những manh mối tích cực về sau cũng bị nhìn nhận một cách đáng ngờ. Đúng như người đời vẫn nói, 'ấn tượng đầu tiên là quan trọng nhất'. Tuy nhiên, hiệu ứng này không xuất hiện ở tất cả mọi người, mà người ta còn chỉ ra rằng có những người lại chịu ảnh hưởng nhiều hơn bởi các manh mối đến sau. Đối với những người ít sáng tạo, có ít thước đo nhận thức (ít chiều góc nhìn), họ khó duy trì các manh mối theo đúng thứ tự; manh mối ban đầu bị ghi đè bởi manh mối sau đó, dẫn đến ấn tượng từ manh mối đầu mờ nhạt đi và ấn tượng dễ bị tạo thành bởi manh mối đến sau (hiệu ứng gần nhất / recency effect). Tùy vào việc đối phương có phải là người giỏi xử lý sự phức tạp hay không, ta có thể thay đổi ấn tượng bằng cách điều chỉnh thứ tự thông tin truyền đạt.",
+    "questions": [
+      {
+        "id": "n1_2013_07_m9_1-1",
+        "prompt": "①この効果とはどのようなことか。",
+        "choices": [
+          "最初に与えられた情報が、その後の印象を方向づける。",
+          "最初に与えられた情報で印象が決まり、変化しない。",
+          "最初に受ける印象は、後からの情報によって変化する。",
+          "最初に受ける印象が強ければ、否定的な印象につながらない。"
+        ],
+        "answer": "最初に与えられた情報が、その後の印象を方向づける。",
+        "explanation": "Đoạn văn giải thích về ①この効果 (初頭効果 - hiệu ứng ban đầu): '最初の手がかりが方向づけをし、後に与えられる手がかりはそれに結びつけて解釈される' (manh mối đầu tiên định hướng và các manh mối sau được lý giải gắn với nó)."
+      },
+      {
+        "id": "n1_2013_07_m9_1-2",
+        "prompt": "②後の手がかりによって印象がつくられやすいとあるが、なぜか。",
+        "choices": [
+          "前に与えられた手がかりが不十分だから。",
+          "前に与えられた手がかりより後のものが新しく思えるから。",
+          "後で与えられた手がかりがより重要に思えるから。",
+          "後で与えられた手がかりが前のものと置き換わるから。"
+        ],
+        "answer": "後で与えられた手がかりが前のものと置き換わるから。",
+        "explanation": "Bài viết nêu rõ: '初めに与えられた手がかりが後に与えられた手がかりによって上書きされてしまい' (manh mối ban đầu bị ghi đè/thay thế bởi manh mối sau đó)."
+      },
+      {
+        "id": "n1_2013_07_m9_1-3",
+        "prompt": "初頭効果と新近効果の二つの説明からわかることは何か。",
+        "choices": [
+          "よく知らない人の印象は、与えられる情報の順序と受け手によって変化する。",
+          "よく知らない人の印象は、後に与えられた情報によって決定される。",
+          "よく知らない人に好印象を与えるには、初対面の印象が肝心である。",
+          "よく知らない人に対して肯定的な印象を持つことは困難である。"
+        ],
+        "answer": "よく知らない人の印象は、与えられる情報の順序と受け手によって変化する。",
+        "explanation": "Câu cuối tổng kết: tùy vào đặc điểm người tiếp nhận (相手が複雑さに強い人かどうか) và thứ tự thông tin (情報の順序) mà ấn tượng có thể thay đổi."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m9_2",
+    "passages": [
+      {
+        "text": "書を読むという行為が、人間の成長や知的能力の向上に必須のものであることを、かつての社会は経験法則的に理解していたのではないだろうか。素読（注1）などは強制的、修養（注2）的なものではあるが、読書習慣の形成を何よりも重視する教育メソッド（注3）であったことは確かである。しかし、①私たちの世代はどうであろうか。書物というものが映像や音響メディアなどと単純に比較することを許さない必需品であり、読書は基本的な能力であるという確信をいだいてきたものの、近年の社会経済のあり方によって自信を喪いかけていたことは否めないのではなかろうか。\n活字以外の表現手段が大きな影響力をもつようになったことを②「時代の流れ」と呼ぶのはいいが、文化の変容があまりにも急激なこと、あるいは一つの有力な文化が別のものに置き換えられることには予測しがたい弊害を伴う。活字にもいろいろあるが、書物に特有の楽しみを与えてくれる本、思索の喜びをもたらしてくれる本、人生の支えになるような本が相対的に少なくなったのは、1980年代の半ばごろからで、書店の棚には情報的な本や、映像文化の書籍化をねらった寿命の短いものばかりが目立つようになった。家庭からはスペースの狭さをいいわけに、本棚が姿を消してしまった。\nちょうどそのころから映像文化や活字文化の本質を考えるメディア論が盛んになったが、いまから思えば従来の活字文化が衰弱した場合にどうなるかという洞察力において、いささか欠けるところがなかっただろうか。\n（紀田順一郎『読書三到——新時代の「読む・引く・考える」』による）\n（注1）素読：ここでは、意味を考えずに、声を出して読むこと\n（注2）修養：学問を修め人格を高めること\n（注3）メソッド：方法"
+      }
+    ],
+    "translation": "Chẳng phải xã hội trước đây đã thấu hiểu theo quy luật kinh nghiệm rằng hành vi đọc sách là điều thiết yếu cho sự trưởng thành và nâng cao năng lực trí tuệ của con người hay sao? Việc đọc thành tiếng không cần hiểu nghĩa tuy mang tính cưỡng chế, tu dưỡng, nhưng chắc chắn là một phương pháp giáo dục coi trọng việc hình thành thói quen đọc sách hơn bất cứ điều gì. Thế nhưng, thế hệ chúng ta thì sao? Dù luôn mang niềm tin rằng sách vở là vật thiết yếu không thể đem ra so sánh đơn thuần với phương tiện hình ảnh hay âm thanh, và đọc sách là năng lực cơ bản, nhưng chẳng phải không thể phủ nhận rằng chúng ta đã dần đánh mất sự tự tin đó bởi thực trạng kinh tế xã hội những năm gần đây hay sao?\nViệc gọi sự kiện các phương tiện biểu đạt ngoài chữ in có sức ảnh hưởng lớn là 'dòng chảy thời đại' thì cũng được thôi, nhưng sự biến đổi văn hóa quá đỗi đột ngột, hay việc một nền văn hóa có sức ảnh hưởng bị thay thế bởi thứ khác luôn kéo theo những tác hại khôn lường. Chữ in cũng có nhiều loại, nhưng từ khoảng giữa thập niên 1980, những cuốn sách mang lại niềm vui đặc trưng của sách vở, niềm vui tư duy, hay làm chỗ dựa tinh thần cho cuộc đời đã ít đi tương đối; trên kệ hiệu sách toàn thấy nổi bật những cuốn sách cung cấp thông tin hoặc những cuốn sách ăn theo văn hóa hình ảnh có tuổi thọ ngắn ngủi. Tại các gia đình, với cái cớ không gian chật hẹp, giá sách đã biến mất.\nCũng đúng vào khoảng thời gian đó, các học thuyết truyền thông bàn về bản chất văn hóa hình ảnh và văn hóa chữ in trở nên thịnh hành, nhưng nghĩ lại từ bây giờ, chẳng phải chúng đã có phần thiếu hụt tầm nhìn sâu sắc về việc chuyện gì sẽ xảy ra khi văn hóa chữ in truyền thống suy yếu hay sao?",
+    "questions": [
+      {
+        "id": "n1_2013_07_m9_2-1",
+        "prompt": "①私たちの世代とあるが、筆者の世代にとっての読書はどのようなものであったか。",
+        "choices": [
+          "社会生活を営む上で必須であると信じられていた。",
+          "近年の社会経済のあり方には合わないものとされていた。",
+          "映像や音響メディアと同列に扱われるようになってきていた。",
+          "人間の成長に不可欠だと自信をもって言えなくなってきていた。"
+        ],
+        "answer": "人間の成長に不可欠だと自信をもって言えなくなってきていた。",
+        "explanation": "Đoạn 1 viết: thế hệ tác giả từng tin tưởng đọc sách là năng lực cơ bản, nhưng do tình hình kinh tế xã hội gần đây mà '自信を喪いかけていたことは否めない' (không thể phủ nhận việc đã dần đánh mất sự tự tin)."
+      },
+      {
+        "id": "n1_2013_07_m9_2-2",
+        "prompt": "②「時代の流れ」は、書物にどのような変化をもたらしたか。",
+        "choices": [
+          "映像化することを目的として書かれた本が増えた。",
+          "情報を提供する本やすぐに読まれなくなる本が増えた。",
+          "楽しみや喜びが与えられ心の支えになるような本が増えた。",
+          "教育的に望ましくない本や悪影響を与えるような本が増えた。"
+        ],
+        "answer": "情報を提供する本やすぐに読まれなくなる本が増えた。",
+        "explanation": "Đoạn 2 nêu rõ trên kệ sách nổi bật lên '情報的な本や、映像文化の書籍化をねらった寿命の短いもの' (sách thông tin và sách ăn theo văn hóa hình ảnh có tuổi thọ ngắn/nhanh chóng hết thời)."
+      },
+      {
+        "id": "n1_2013_07_m9_2-3",
+        "prompt": "1980年代半ば以降のメディア論について、筆者はどのように述べているか。",
+        "choices": [
+          "活字文化を急激に変容させた要因を把握していなかった。",
+          "活字文化が衰弱していく時期を予測していなかった。",
+          "活字文化の衰退後の状況を見通していなかった。",
+          "活字文化と映像文化の本質を明らかにしていなかった。"
+        ],
+        "answer": "活字文化の衰退後の状況を見通していなかった。",
+        "explanation": "Đoạn 3 nhận xét các học thuyết truyền thông thời đó thiếu năng lực thấu thị về việc '従来の活字文化が衰弱した場合にどうなるか' (khi văn hóa chữ in truyền thống suy yếu thì sẽ ra sao)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m9_3",
+    "passages": [
+      {
+        "text": "現在、不安定化する社会におけるさまざまなリスクが個人を直撃しています。かつてであれば個人の属する集団や組織が、リスクを受け止めるのを支えてくれました。ところが、いまではそのような支えを期待することは難しくなっています。現代における不平等は個人単位で現れるのです。しかもその場合、不安や不満を抱えた人々は、同じような立場に置かれ、似たような思いをもった人々と連帯することが①けっして容易ではありません。外から見れば、どれほど共通の傾向が見られる問題でも、一人ひとりの個人にはどうしても〈私〉の問題に見えてしまうからです。\n（中略）\n平等化社会を生きる個人は、それぞれが自分の〈私〉の意識をもっています。その意味でいえば、誰一人、他者の意のままにその存在を否定されるほど弱くありません。もし、社会が自分の存在を認めないのなら、逆に、自分もそのような社会を認めないというのが、現代における個人の典型的な自意識といえるでしょう。反面、②そのような個人は自分一人で自己完結できるほどには強くありません。自分が「同類」のうちの一人に過ぎないことを痛いほど自覚している平等化社会の個人は、それゆえに他者をつねに意識せざるをえないのです。\nそうだとすれば、一人ひとりに固有な〈私〉にこだわりつつ、それでも自らの不完全性を日々感じている個人にとって、自分の自分らしさを確認するためにも他者が必要なはずです。その場合の他者とは、自分の身の回りにいて、相互に承認を与え合うような他者ばかりでなく、自らに位置と役割を与えてくれる社会もまた、重要な他者にほかなりません。\n（宇野重規『〈私〉時代のデモクラシー』による）"
+      }
+    ],
+    "translation": "Hiện nay, đủ mọi rủi ro trong một xã hội ngày càng bất ổn đang giáng trực tiếp xuống từng cá nhân. Trước đây, tập thể hay tổ chức mà cá nhân trực thuộc sẽ nâng đỡ và gánh chịu rủi ro cùng họ. Thế nhưng ngày nay, rất khó để kỳ vọng vào sự nâng đỡ như vậy. Sự bất bình đẳng trong thời đại hiện nay biểu hiện theo đơn vị cá nhân. Hơn nữa trong trường hợp đó, những người mang nỗi bất an và bất mãn không hề dễ dàng liên kết với những người ở cùng hoàn cảnh và có suy nghĩ tương tự. Bởi vì nhìn từ bên ngoài, dù vấn đề có mang xu hướng chung đến đâu đi nữa, thì đối với từng cá nhân, nó vẫn cứ hiện ra như vấn đề riêng của <cái tôi>.\n(Lược)\nCác cá nhân sống trong xã hội bình đẳng hóa đều mang ý thức về <cái tôi> của riêng mình. Theo nghĩa đó, không một ai yếu đuối đến mức để sự tồn tại của bản thân bị phủ nhận theo ý muốn của người khác. Nếu xã hội không công nhận sự tồn tại của mình, thì ngược lại, mình cũng không công nhận xã hội đó – ấy có thể nói là tự ý thức điển hình của cá nhân thời hiện đại. Mặt khác, những cá nhân như vậy lại không đủ mạnh mẽ để có thể tự khép kín hoàn chỉnh một mình. Cá nhân trong xã hội bình đẳng hóa – vốn tự ý thức sâu sắc rằng mình chỉ là một trong số 'đồng loại' – chính vì thế mà luôn buộc phải ý thức về người khác.\nNếu vậy thì, đối với những cá nhân vừa bám giữ lấy <cái tôi> riêng biệt, vừa hàng ngày cảm nhận sự bất toàn của bản thân, thì để xác nhận bản sắc riêng của chính mình, họ hẳn phải cần đến người khác. 'Người khác' trong trường hợp này không chỉ là những người xung quanh cùng trao cho nhau sự thừa nhận, mà chính xã hội – nơi trao cho bản thân ta vị trí và vai trò – cũng không gì khác chính là một 'người khác' quan trọng.",
+    "questions": [
+      {
+        "id": "n1_2013_07_m9_3-1",
+        "prompt": "①けっして容易ではありませんとあるが、なぜか。",
+        "choices": [
+          "人は社会に存在するリスクに直撃されるから",
+          "個人の不安や不満には共通点がないから",
+          "個人はそれぞれの集団に縛られるから",
+          "本人だけの問題だと思えるから"
+        ],
+        "answer": "本人だけの問題だと思えるから",
+        "explanation": "Đoạn 1 giải thích: '一人ひとりの個人にはどうしても〈私〉の問題に見えてしまうからです' (vì mỗi cá nhân đều thấy đó như vấn đề của riêng bản thân mình)."
+      },
+      {
+        "id": "n1_2013_07_m9_3-2",
+        "prompt": "②そのような個人とはどのような個人か。",
+        "choices": [
+          "自分の存在を認めない社会は認めようとしない人",
+          "自分を圧迫する社会に立ち向かおうとする人",
+          "自分の意識を社会に向けようとしない人",
+          "自分を認めない社会に生きている人"
+        ],
+        "answer": "自分の存在を認めない社会は認めようとしない人",
+        "explanation": "Câu ngay trước đó nêu rõ: 'もし、社会が自分の存在を認めないのなら、逆に、自分もそのような社会を認めない' (nếu xã hội không công nhận sự tồn tại của mình thì ngược lại mình cũng không công nhận xã hội đó)."
+      },
+      {
+        "id": "n1_2013_07_m9_3-3",
+        "prompt": "平等化社会を生きる（私）にとって他者とは何か。",
+        "choices": [
+          "自分の不完全さを感じさせられる社会や周囲の人々",
+          "相互に助け合わなければならないことを教えてくれる人々",
+          "お互いを認め合える人々や自分に役割を与えてくれる社会",
+          "一人ひとりが平等であることを意識させてくれる社会"
+        ],
+        "answer": "お互いを認め合える人々や自分に役割を与えてくれる社会",
+        "explanation": "Câu cuối cùng định nghĩa rõ '他者' gồm: '相互に承認を与え合うような他者' (những người cùng thừa nhận lẫn nhau) và '自らに位置と役割を与えてくれる社会' (xã hội trao cho mình vị trí và vai trò)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m9_1",
+    "passages": [
+      {
+        "text": "十年絵を描いてきて、最近になってようやく筆の止めどころが、わかってきたかな、と思います。描きすぎずに筆を置くコツが少しずつわかってきた。\n最初のうちは、筆が多くなるものなんです。描きたいという気持ちが強いだけに、まだ、足りない。まだ、足りないという気になって、どんどん、描き出してしまう。だけど、それを無理して、セーブすることはないと思います。やっぱり、①とことん行ききっちゃったほうがいいんですよ。何事も。\nたとえば、空腹のときに腹いっぱい食べて満腹感というものを味わっておかないと、加減というものが、わかりません。人間、満腹のことを知っているから、これはまだ五分（注1）腹八分といったら、この程度だという加減がわかる。一回とことんやってみることで、抑えることや、行き過ぎないことの良さが初めてわかるものですからね。\n（中略）自分が描きたいモチーフそのものと対峙（注2）して、自分の感じたところで、筆を進めている分には、いいんですが、客観的にそれを見て、ここが足りない。あそこが、足りないと思って描き出してしまうと、やめどころが、わからなくなってしまいます。それは、自分が、どう見て、どう感じたかという気持ちを素直に絵にするということとは、違ってくる。②絵を説明してしまうことになる。そうすると、絵が、うるさくなります。\n客観的な目を持つことも、確かに大事なことではあるんですが、見たまま感じたままのストレートな気持ちを解説してはいけないと思うんです。\n（注1）五分：全体の50パーセント\n（注2）対峙する：向き合う"
+      }
+    ],
+    "translation": "Vẽ tranh được mười năm, dạo gần đây tôi mới dần hiểu ra điểm dừng của nét cọ. Tôi đã dần nắm được bí quyết đặt bút xuống mà không vẽ quá đà.\nLúc mới bắt đầu thì nét vẽ hay bị nhiều quá. Chính vì khao khát muốn vẽ quá mạnh mẽ nên cứ có cảm giác vẫn chưa đủ, vẫn còn thiếu, rồi cứ thế vẽ thêm liên tục. Thế nhưng, tôi nghĩ cũng không cần phải gượng ép kìm hãm điều đó làm gì. Rốt cuộc chuyện gì cũng vậy, cứ đi đến tận cùng một lần thì vẫn tốt hơn.\nVí dụ như khi đói mà không ăn no căng bụng để nếm trải cảm giác no thì ta sẽ không hiểu được thế nào là mức độ vừa phải. Con người nhờ biết cảm giác no căng nên mới hiểu được mức độ thế nào là no 5 phần hay no 8 phần. Bởi vì qua một lần làm tới bến, lần đầu tiên ta mới hiểu được cái hay của việc tiết chế và không đi quá giới hạn.\n(Lược) Khi đối diện với chính đối tượng muốn vẽ, miễn là cứ đưa bút theo cảm nhận của bản thân thì không sao, nhưng nếu nhìn nó một cách khách quan rồi nghĩ chỗ này thiếu, chỗ kia thiếu mà vẽ thêm vào thì sẽ không biết điểm dừng ở đâu nữa. Điều đó khác với việc chuyển hóa một cách thuần khiết cảm xúc mình nhìn thấy và cảm nhận được thành bức tranh. Nó sẽ trở thành việc đi giải thích cho bức tranh. Làm thế thì bức tranh sẽ trở nên rối rắm, ồn ào.\nCó con mắt khách quan đúng là điều quan trọng, nhưng tôi nghĩ không nên đi diễn giải cảm xúc trực diện như những gì mình đã thấy và cảm nhận.",
+    "questions": [
+      {
+        "id": "n1_2013_12_m9_1-1",
+        "prompt": "筆者は、絵を描き始めた時、どのように描いていたか。",
+        "choices": [
+          "筆の進め方を身につけようと思って描いていた。",
+          "筆を進めすぎないように心がけて描いていた。",
+          "描きたい気持ちを抑えながらも、描き出していた。",
+          "描きたいという感情に任せて描き出していた。"
+        ],
+        "answer": "描きたいという感情に任せて描き出していた。",
+        "explanation": "Đoạn 2 viết: '描きたいという気持ちが強いだけに、まだ、足りない…という気になって、どんどん、描き出してしまう' (vì muốn vẽ quá mạnh nên cứ thế vẽ thêm liên tục theo cảm xúc)."
+      },
+      {
+        "id": "n1_2013_12_m9_1-2",
+        "prompt": "①とことん行ききっちゃったほうがいいんですよとあるが、なぜか。",
+        "choices": [
+          "描きたい気持ちがどのぐらいかがわかるから。",
+          "描きたいものが何なのかがわかるから。",
+          "描きすぎないことの大切さがわかるから。",
+          "描きくわえることの楽しさが、わかるから。"
+        ],
+        "answer": "描きすぎないことの大切さがわかるから。",
+        "explanation": "Đoạn 3 giải thích: '一回とことんやってみることで、抑えることや、行き過ぎないことの良さが初めてわかる' (thử làm tới bến một lần mới hiểu được cái hay của việc tiết chế, không vẽ quá đà)."
+      },
+      {
+        "id": "n1_2013_12_m9_1-3",
+        "prompt": "②絵を説明してしまうことについて、筆者は、どのように考えているか。",
+        "choices": [
+          "絵を思いのままに、描き出しすぎるので、絵に面白みがなくなる。",
+          "絵を描きたいという気持ちを抑えるので、表現が素直でなくなる。",
+          "絵を客観的な視点で描くので、見る人にあまり感動を与えられなくなる。",
+          "絵を客観的に見て描きだしすぎるので、感じたままの気持ちが表現されなくなる。"
+        ],
+        "answer": "絵を客観的に見て描きだしすぎるので、感じたままの気持ちが表現されなくなる。",
+        "explanation": "Đoạn 4 nêu rõ khi nhìn khách quan và vẽ thêm quá mức thì khác với việc đưa cảm nhận thuần khiết vào tranh, khiến tranh rối rắm và không thể hiện được cảm xúc trực tiếp."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m9_2",
+    "passages": [
+      {
+        "text": "大方の予想に反して、科学が飛躍的な成果をもたらす現場では、誰もが実生活の中で、体験する新鮮な驚きや、たわいのない（注1）、思いつきの類がその起点となっている。むしろ、科学の画期的な発明発見など、限りなく日常的で具体的なものごとが元になっているのである。（中略）\nしかし、日ごろの思いつきや驚きと違って、思いついて終わり、驚いただけ、ということにならないところが、要するに科学の特徴である。思いつきや驚きは、新しい確かな「ものの見方」へのきっかけでしかなく、科学とは、それらをとことん洗練する創意工夫の営みにほかならない。実は、創意工夫こそが、歴史上も、有数の科学者たちにみられる、かなり一貫した姿勢なのである。\n何かに驚いて、それまでは、当然だと思っていたことに、少し違った角度から眼差しをむけてみる。それだけでなく、違った角度から見えてきたことを首尾一貫（注2）させ、確かなものにすると、求めても無駄な望みだと決めつけていたことが、あっさりと実現できることに気づく。新鮮な驚き、些細な思いつき、そして、ちょっとした理解の修正をきっかけに、常識とは、少し違った「ものの見方」をしたとき、どこか一面化していた常識そのものがより豊かなものにならないか考えてみる。これが、科学を本当に発展させた人々に共通した姿勢である。\n（瀬戸一夫『科学的思考とは、何だろうか―ものつくりの視点から』による）\n（注1）たわいのない：ここでは、小さな\n（注2）首尾一貫させる：始めから終わりまで、一貫しているようにする。"
+      }
+    ],
+    "translation": "Trái với dự đoán của số đông, tại nơi khoa học mang lại những thành quả nhảy vọt, điểm khởi phát lại chính là những ngạc nhiên tươi mới hay những ý tưởng bất chợt nho nhỏ mà ai cũng từng trải nghiệm trong đời sống thực tế. Đúng hơn là những phát minh, phát kiến mang tính bước ngoặt của khoa học đều bắt nguồn từ những điều vô cùng đời thường và cụ thể. (Lược)\nTuy nhiên, điểm khác biệt với những ý tưởng hay ngạc nhiên thường ngày – không chỉ dừng lại ở việc nghĩ ra rồi thôi hay ngạc nhiên rồi bỏ đó – mới chính là đặc trưng của khoa học. Ý tưởng bất chợt hay sự ngạc nhiên chỉ là cái cớ dẫn tới một 'cách nhìn nhận sự vật' mới mẻ và chắc chắn; khoa học không gì khác chính là công cuộc sáng tạo, cải tiến nhằm mài giũa những điều đó đến tận cùng. Thực ra, chính tinh thần sáng tạo cải tiến mới là thái độ nhất quán thấy ở các nhà khoa học hàng đầu trong lịch sử.\nNgạc nhiên trước một điều gì đó, rồi thử hướng ánh nhìn từ một góc độ hơi khác vào những điều trước nay vẫn cho là đương nhiên. Không chỉ vậy, khi hệ thống hóa nhất quán những gì nhìn thấy từ góc độ khác đó và biến nó thành thứ chắc chắn, ta chợt nhận ra những điều từng bị quy chụp là ước vọng viển vông lại có thể thực hiện dễ dàng. Lấy sự ngạc nhiên tươi mới, ý tưởng vụn vặt và một chút điều chỉnh nhận thức làm cơ hội, khi nhìn nhận sự vật hơi khác với lẽ thường, hãy thử nghĩ xem liệu bản thân lẽ thường vốn có phần phiến diện ấy có trở nên phong phú hơn không. Đây chính là thái độ chung của những người đã thực sự làm khoa học phát triển.",
+    "questions": [
+      {
+        "id": "n1_2013_12_m9_2-1",
+        "prompt": "その起点とあるが、何の起点か。",
+        "choices": [
+          "科学における大きな発明や発見",
+          "日常のなかでの新鮮な発想",
+          "生活の中の科学的体験",
+          "実生活に役立つ科学"
+        ],
+        "answer": "科学における大きな発明や発見",
+        "explanation": "Đoạn 1 nêu: '科学が飛躍的な成果をもたらす現場では…その起点となっている。むしろ、科学の画期的な発明発見など…' nên điểm khởi phát chính là của những phát minh, phát kiến lớn trong khoa học."
+      },
+      {
+        "id": "n1_2013_12_m9_2-2",
+        "prompt": "筆者は科学における思いつきや驚きを、どのようなものと考えているか。",
+        "choices": [
+          "科学的な「ものの見方」の本質を形づくるもの",
+          "科学の理論を日常的な出来事に関連づけるもの",
+          "いつもとは違う視点を得る契機となるもの",
+          "創意工夫をする過程で生まれてくるもの"
+        ],
+        "answer": "いつもとは違う視点を得る契機となるもの",
+        "explanation": "Đoạn 2 viết: '思いつきや驚きは、新しい確かな「ものの見方」へのきっかけでしかなく' (chỉ là cái cớ/cơ hội để có được cách nhìn nhận mới)."
+      },
+      {
+        "id": "n1_2013_12_m9_2-3",
+        "prompt": "科学を発展させた人々に共通している姿勢は、何か。",
+        "choices": [
+          "思いつきや驚きをそのままにせず、常識とは違う見方をしようとする。",
+          "思い付きや驚きをこれまでの科学的知識で、説明しようとする。",
+          "発想の転換を通して、独創的な考え方を身につけようとする。",
+          "発想の転換をすることで、常識的な「ものの見方」を否定しようとする。"
+        ],
+        "answer": "思いつきや驚きをそのままにせず、常識とは違う見方をしようとする。",
+        "explanation": "Đoạn 3 tổng kết: không để ý tưởng và sự ngạc nhiên trôi qua suông, mà lấy đó làm cơ hội để nhìn nhận khác với lẽ thường (常識とは少し違った「ものの見方」)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m9_3",
+    "passages": [
+      {
+        "text": "多くの人は、個性の持ち主にあこがれて、できれば見習いたいものだと思いながら、実は、一方で「人並み」であることをひそかに求めてもいる。「ひと」からはずれていたり遅れていたりすることは、彼らを極度に不安にする。「同じ」思いを抱いていたことを発見することは、大きな安心を与えるはずであるから。「同じ」思いの通ずる仲間が見つかると、すぐにでも群れようとする。①そういう人間の傾向は、別に、日本人にだけ備わったものというわけでもなく、ほとんど、本能的なものとして、多かれ少なかれ誰もが、抱えている要素であるといってよい。\nにもかかわらず凡庸さ（注1）は、表向き、なぜこれほど忌み嫌われる（注2）のか。それは、おそらく、人間というものの大多数が凡庸な生を生きるほかなく、自分の未来もまたその限界のなかにあることをうすうす知っているのだが、そのことをそう決め付けられることは、自分の生を希望のない確定的なイメージに塗り込めてしまうことであり、それは②個としての価値を否定されてしまうことにつながると感じられるからである。\n生きる意欲が現にあるのに、お前の未来はこのとおり当たり前のものでしかないと規定されることは、未来に向かうものとしてある「生の意欲」の本質的条件を根こそぎにしてしまう。自らが、有限な存在であることを大筋ではわきまえつつ、しかもその範囲内に未知の部分を必ずいくらかは残しておく。そこに自らが、個であることの確証をかろうじて求めようとするのだ。\n（小浜逸郎『この国はなぜさびしいのか「物の指し」を失った日本人』による）\n（注1）凡庸さ：ここでは、人並み、平凡であること。\n（注2）忌み嫌う：ひどく嫌う。"
+      }
+    ],
+    "translation": "Nhiều người tuy ngưỡng mộ những người có cá tính và muốn noi theo nếu có thể, nhưng thực chất một mặt lại âm thầm mong cầu mình được 'bình thường như bao người'. Việc bị lạc lõng hay tụt hậu so với 'người khác' khiến họ bất an tột độ. Bởi lẽ việc phát hiện ra mình có cùng suy nghĩ 'giống' người khác hẳn sẽ mang lại sự an tâm lớn lao. Hễ tìm thấy bạn đồng hành cùng chung suy nghĩ 'giống nhau' là lập tức muốn tụ tập thành bầy đàn. Khuynh hướng đó của con người chẳng phải chỉ riêng người Nhật mới có, mà có thể nói đó là yếu tố gần như mang tính bản năng mà ít nhiều ai cũng mang trong mình.\nThế nhưng, tại sao sự tầm thường bề ngoài lại bị ghét cay ghét đắng đến vậy? Có lẽ là bởi đại đa số con người chẳng còn cách nào khác ngoài sống một cuộc đời bình thường, và họ cũng lờ mờ biết tương lai của mình nằm trong giới hạn đó; nhưng việc bị quy chụp khẳng định như vậy chẳng khác nào tự bít kín cuộc đời mình trong một hình ảnh cố định không có hy vọng, và người ta cảm thấy điều đó dẫn đến việc giá trị với tư cách một cá thể bị phủ nhận.\nTrong khi ham muốn sống đang hiện hữu, việc bị định đoạt rằng tương lai của ngươi chỉ tầm thường như thế này thôi sẽ nhổ tận gốc điều kiện cốt lõi của 'ý chí sống' vốn luôn hướng về tương lai. Vừa ý thức đại thể rằng bản thân là một thực thể hữu hạn, nhưng trong phạm vi đó nhất định vẫn chừa lại một phần nào đó chưa biết. Chính ở nơi đó, con người cố gắng tìm kiếm một chút xác chứng rằng bản thân là một cá thể riêng biệt.",
+    "questions": [
+      {
+        "id": "n1_2013_12_m9_3-1",
+        "prompt": "①そういう人間の傾向とあるが、どのような傾向か。",
+        "choices": [
+          "個性の持ち主に表面的には感心しつつも、内心ではそれほど認めない。",
+          "個性を重視し、意識的に自身と似た個性を持つ人としか群れようとしない。",
+          "個性的でありたいと願いながらも、自身と思いが同じ人と群れて安心する。",
+          "個性的であることを切望し、個性が強い人と集まって安心感を得る。"
+        ],
+        "answer": "個性的でありたいと願いながらも、自身と思いが同じ人と群れて安心する。",
+        "explanation": "Đoạn 1 nêu: vừa ngưỡng mộ muốn học theo người có cá tính, vừa tìm kiếm sự giống mọi người và tụ tập với người cùng suy nghĩ để thấy an tâm."
+      },
+      {
+        "id": "n1_2013_12_m9_3-2",
+        "prompt": "なぜ②個としての価値を否定されてしまうことにつながるのか。",
+        "choices": [
+          "自身の限界を示され、将来に不安を感じること。",
+          "自身の平凡さを思い知らされ、限界を自覚すること。",
+          "自身の平凡さを指摘され、生きる意欲をなくすこと。",
+          "自身の無能さに気づかされ、自己の存在に不安を感じること。"
+        ],
+        "answer": "自身の平凡さを指摘され、生きる意欲をなくすこと。",
+        "explanation": "Đoạn 2 và 3 giải thích: bị quy chụp rằng tương lai chỉ tầm thường như vậy (自身の平凡さを指摘され) sẽ làm mất đi điều kiện cốt lõi của 'ý chí sống' (生きる意欲をなくす)."
+      },
+      {
+        "id": "n1_2013_12_m9_3-3",
+        "prompt": "筆者の考えに合っているのはどれか。",
+        "choices": [
+          "人間は自らの可能性を広げ、自身の価値を高める。",
+          "人間は個であることの確証を得て、自身の価値を高める。",
+          "人間は自らに希望の余地を残し、生きる意欲を保つ。",
+          "人間は常に新たな希望を探しながら、生きる意欲を保つ。"
+        ],
+        "answer": "人間は自らに希望の余地を残し、生きる意欲を保つ。",
+        "explanation": "Đoạn cuối viết: dù biết mình hữu hạn nhưng vẫn chừa lại phần chưa biết (余地) để giữ vững ý chí sống hướng về tương lai."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m9_1",
+    "passages": [
+      {
+        "text": "市場の製品のほとんどに何らかのマークが付いています。それに気づく人は少数であり、その意味を知ろうとする人は更に少数でしょう。見方によればこれは①市場の健全さの表れです。製品が満足なもので取引がスムーズなら問題は起こらないでしょう。しかし、中には使用者に損害を与えたり危険にさらしたりする製品もあるのが現実です。\n成熟した社会では、公共の利益に反する製品を市場から排除するために様々な仕組みと手段が使われていますが、製品に付けられている「適合マーク」もその一つです。これは製品が何らかの基準に適合していることの証明であり、製品の供給者から購入者及び使用者に情報を伝える手段です。適合マークは、業者間の取引における要件として、また、消費者の購入判断を助ける手段として古くから使われてきましたが、それらは主に地域社会のツールであり、意味や使い方は地域社会のルールでした。\nこの事情は1980年代に一変します。市場のグローバル化により、見知らぬマークを付けた外国製品が各国の市場に溢れたからです。（中略）\n適合マークが②本来の機能を果たすには、そのマークが多数の人々に認知され、意味が正しく理解されていることが必要です。また、マークが伝える情報の信頼性を支える適合性評価が適切に行われたことの証拠が必要です。そこで、ISO（国際標準化機構）は1996年に適合マークに関する検討グループを設置し、問題の分析と解決策の検討を開始しました。\n（田中正躬監修・編著『氾濫するマークー多様化する認証』による）"
+      }
+    ],
+    "translation": "Hầu hết các sản phẩm trên thị trường đều có gắn một loại nhãn mác nào đó. Số người để ý đến chúng rất ít, và số người muốn tìm hiểu ý nghĩa của chúng lại càng ít hơn. Nhìn theo một góc độ thì đây là biểu hiện của sự lành mạnh của thị trường. Nếu sản phẩm đạt yêu cầu và giao dịch diễn ra suôn sẻ thì sẽ không có vấn đề gì xảy ra. Tuy nhiên, thực tế là trong đó vẫn có những sản phẩm gây thiệt hại hoặc đẩy người sử dụng vào nguy hiểm.\nTrong một xã hội trưởng thành, nhiều cơ chế và biện pháp được sử dụng để loại bỏ các sản phẩm đi ngược lại lợi ích công cộng khỏi thị trường, và 'nhãn hợp chuẩn' (nhãn chứng nhận đạt tiêu chuẩn) gắn trên sản phẩm cũng là một trong số đó. Đây là chứng nhận cho thấy sản phẩm đáp ứng một tiêu chuẩn nào đó, đồng thời là phương tiện truyền đạt thông tin từ nhà cung cấp đến người mua và người sử dụng. Nhãn hợp chuẩn từ lâu đã được dùng như điều kiện trong giao dịch giữa các doanh nghiệp và công cụ hỗ trợ phán đoán mua hàng của người tiêu dùng, nhưng chủ yếu chỉ là công cụ của cộng đồng địa phương, với ý nghĩa và cách dùng theo quy tắc địa phương.\nTình hình này đã thay đổi hoàn toàn vào thập niên 1980. Bởi vì do toàn cầu hóa thị trường, các sản phẩm nước ngoài mang những nhãn mác xa lạ đã tràn ngập thị trường các nước. (Lược)\nĐể nhãn hợp chuẩn phát huy được chức năng vốn có của nó, cần phải có sự nhận biết của đông đảo mọi người và hiểu đúng ý nghĩa của nhãn. Ngoài ra, cần có bằng chứng cho thấy việc đánh giá sự phù hợp – nền tảng cho độ tin cậy của thông tin mà nhãn truyền tải – đã được thực hiện thích đáng. Do đó, năm 1996, ISO (Tổ chức Tiêu chuẩn hóa Quốc tế) đã thành lập nhóm nghiên cứu về nhãn hợp chuẩn để bắt đầu phân tích vấn đề và xem xét giải pháp.",
+    "questions": [
+      {
+        "id": "n1_2014_07_m9_1-1",
+        "prompt": "①市場の健全さの表れとあるが、何が健全さの表れか。",
+        "choices": [
+          "製品のマークに無関心な人が多いこと",
+          "製品のマークの意味を知らない人がいないこと",
+          "製品のほとんどにマークが付いていること",
+          "製品の質がマークによって保証されていること"
+        ],
+        "answer": "製品のマークに無関心な人が多いこと",
+        "explanation": "Đoạn 1 viết ngay trước đó: người để ý đến nhãn mác ít, người tìm hiểu ý nghĩa càng ít hơn ('それに気づく人は少数であり、その意味を知ろうとする人は更に少数でしょう') và chỉ điều này là '①市場の健全さの表れ'."
+      },
+      {
+        "id": "n1_2014_07_m9_1-2",
+        "prompt": "②本来の機能とあるが、どのような機能か。",
+        "choices": [
+          "製品の不具合や問題点が解決されていることを証明する。",
+          "外国製品と自国の製品とを区別するための情報を与える。",
+          "消費者の購入意欲を高めるとともに、地域社会の経済を支える。",
+          "消費者に安心できる製品であることを伝え、公共の利益を守る。"
+        ],
+        "answer": "消費者に安心できる製品であることを伝え、公共の利益を守る。",
+        "explanation": "Đoạn 2 nêu mục đích của nhãn hợp chuẩn: loại bỏ sản phẩm trái lợi ích công cộng và chứng minh sản phẩm đạt chuẩn để truyền đạt thông tin cho người mua và người dùng."
+      },
+      {
+        "id": "n1_2014_07_m9_1-3",
+        "prompt": "適合マークについて、検討が必要になったきっかけは何だと筆者は述べているか。",
+        "choices": [
+          "外国製品に対する消費者の関心が高まったこと",
+          "各国の適合性評価への信頼性が失われていったこと",
+          "各国の適合マークが混在して理解しにくくなったこと",
+          "適合マークが付いていない外国製品が流通し始めたこと"
+        ],
+        "answer": "各国の適合マークが混在して理解しにくくなったこと",
+        "explanation": "Đoạn 3 nêu rõ do toàn cầu hóa, sản phẩm nước ngoài mang các nhãn xa lạ tràn ngập thị trường các nước khiến mọi người khó nhận biết và hiểu đúng ý nghĩa."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m9_2",
+    "passages": [
+      {
+        "text": "現状維持でいい。そう思った途端、進歩は止まる。外の世界では、絶え間ない進化と発展が続いている。何もせずに同じところにとどまっているのは、じつは最大のリスクなのである。\nこの国にもう、安全、安心、安定はない。自分は人生をどうしたいのか、会社をどう変えたいのか、この国をどうすべきか……一人ひとりが日本の置かれた現実を直視しながら、志高く毎日を真剣に生きないかぎり、未来も変わらない。\nそう言うと多くの日本人は反射的に、次のように思うかもしれない。\n（中略）「どうすればいいか、もっと具体的に教えてほしい」\nとりあえず「見本」のようなものがないと、何をやったらよいのか、見当がつかないのだろう。\nしかし、それぞれが置かれた状況によって、すべきことが異なるのは当然。ある人にとってはプラスのことが、別の人にとってはマイナスにつながることもあるかもしれない。そもそも私は、ノウハウ本なるものをまったく信用していない。そこに書いてあるのは、過去の成功法則でしかない。それをもとに時代に合致した新しい法則を考えるというのであればまだよいが、過去の成功例をそっくり踏襲して、うまくいくはずがない。\nいずれにせよ、情報が瞬時に世界を駆け巡るグローバル時代では、そうした成功法則は、あっという間に陳腐化（注1）してしまう。\nただし、時代が変化しても普遍的に通用する「考え方」というものなら、あるかもしれない。もちろんそれにしても、世の趨勢（注2）に影響されないことはない。しかし自らの視点があるかないかで、目の前の風景はまったく変わってくる。\n（柳井正『現実を視よ』による）\n（注1）陳腐化する：ここでは、古くなる\n（注2）趨勢：動向"
+      }
+    ],
+    "translation": "Chỉ cần duy trì hiện trạng là được. Ngay khoảnh khắc nghĩ như vậy, sự tiến bộ sẽ dừng lại. Ở thế giới bên ngoài, sự tiến hóa và phát triển không ngừng vẫn đang tiếp diễn. Việc không làm gì mà chỉ giậm chân tại chỗ thực chất lại là rủi ro lớn nhất.\nĐất nước này không còn an toàn, an tâm hay ổn định nữa. Bản thân muốn làm gì với cuộc đời mình, muốn thay đổi công ty ra sao, phải làm gì cho đất nước này... chừng nào từng người chưa nhìn thẳng vào thực tế mà Nhật Bản đang đối mặt và sống nghiêm túc mỗi ngày với chí hướng cao, tương lai cũng sẽ không thay đổi.\nNói vậy thì nhiều người Nhật có thể sẽ phản xạ mà nghĩ ngay rằng: (Lược) 'Hãy chỉ cụ thể hơn xem phải làm thế nào'. Có lẽ nếu không có thứ gì đó giống như 'hình mẫu', họ sẽ không biết phải làm gì.\nThế nhưng, tùy theo hoàn cảnh của mỗi người mà việc cần làm khác nhau là điều đương nhiên. Điều có lợi với người này biết đâu lại dẫn đến bất lợi cho người khác. Vốn dĩ tôi hoàn toàn không tin tưởng vào cái gọi là sách bí quyết (know-how). Thứ viết trong đó chẳng qua chỉ là quy luật thành công trong quá khứ. Nếu dựa vào đó để nghĩ ra quy luật mới phù hợp với thời đại thì còn tạm được, chứ rập khuôn nguyên xi ví dụ thành công quá khứ thì làm sao mà suôn sẻ được.\nDù sao đi nữa, trong kỷ nguyên toàn cầu hóa nơi thông tin lan truyền khắp thế giới trong chớp mắt, những quy luật thành công như thế sẽ nhanh chóng trở nên lỗi thời.\nTuy nhiên, nếu là 'cách tư duy' có giá trị phổ quát dù thời đại thay đổi thì có lẽ là có. Dĩ nhiên ngay cả thứ đó cũng không tránh khỏi bị ảnh hưởng bởi xu thế thời cuộc. Thế nhưng có góc nhìn của riêng mình hay không sẽ làm khung cảnh trước mắt thay đổi hoàn toàn.",
+    "questions": [
+      {
+        "id": "n1_2014_07_m9_2-1",
+        "prompt": "何もせずに同じところにとどまっているのがリスクなのは、なぜか。",
+        "choices": [
+          "安定や安心を失うから",
+          "未来を考えられなくなるから",
+          "社会の進歩を止めてしまうから",
+          "周囲の進歩から取り残されるから"
+        ],
+        "answer": "周囲の進歩から取り残されるから",
+        "explanation": "Đoạn 1 nêu rõ: trong khi thế giới bên ngoài không ngừng tiến hóa và phát triển, nếu không làm gì và dừng lại thì tiến bộ sẽ ngừng lại (bị tụt lại phía sau sự tiến bộ của xung quanh)."
+      },
+      {
+        "id": "n1_2014_07_m9_2-2",
+        "prompt": "ノウハウ本なるものをまったく信用していないとあるが、なぜか。",
+        "choices": [
+          "過去の成功例から、新しい法則は導き出せないから",
+          "過去の成功例から、成功した本人にしか再現できないから",
+          "変化の速い現代においては、過去の成功例は役に立たないから",
+          "グローバル時代においては、個人の成功例はささいなものだから"
+        ],
+        "answer": "変化の速い現代においては、過去の成功例は役に立たないから",
+        "explanation": "Tác giả giải thích sách bí quyết chỉ viết quy luật thành công quá khứ, và trong thời đại toàn cầu hóa thông tin chạy nhanh như hiện nay, chúng nhanh chóng bị lỗi thời (陳腐化してしまう)."
+      },
+      {
+        "id": "n1_2014_07_m9_2-3",
+        "prompt": "筆者によると、変化する時代を生きていくうえで必要なことは何か。",
+        "choices": [
+          "社会の動きを敏感に察知できること",
+          "自身で主体的に世の中をとらえること",
+          "世の中の変化を広い視野でとらえること",
+          "他者と自身の視点の違いを見つけること"
+        ],
+        "answer": "自身で主体的に世の中をとらえること",
+        "explanation": "Câu cuối khẳng định: '自らの視点があるかないかで、目の前の風景はまったく変わってくる' (có góc nhìn chủ động của bản thân hay không sẽ quyết định tất cả)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m9_3",
+    "passages": [
+      {
+        "text": "ぼくらは、自由という言葉にある重さを感じる。自由と勝手とは似て非なるもので、自由を与えられと、その尊さ故にどう扱っていいかと緊張するのである。そのように教えられたわけではないのだが、その解釈する感性が少なくとも備わっていたということだろう。\n日常の仕事のことでもいい、ちょっと思い返すと、①それが実感できる。\n②自由におやり下さいと言われると、無邪気に、あるいは無責任に、これは楽だと思えるだろうか。自由におやり下さいの自由は、あなたの思うままお好きな世界を構築して結構ですという、全幅（注1）の信頼や神の如き好意ではないのである。\nもっとつき放している。お手並（注2）拝見という底意地の悪さもある。だから、言われた側の本心としては、自由にやらせていただけるのですかと、感動のリアクション（注3）を示しながら、実は大して期待していないな、要するにあてにされていないなと思ったりするのである。\nそれもこれも、自由という言葉の持つ重さと、それを使いこなす困難さを知っているからである。だから、ぼくらは若い時、自由に書いて下さい、自由に解釈して下さい、自由に生きて下さいと言われると、捨てられたような戦慄を覚えた（注4）ものである。\n自由に善玉、制約は悪玉だと伝えられているが、制約を示されたほうが人は安心して生きられるところもあるのである。\n（中略）ぼくは、自由を理解し、自由を享受し、自由を主張するためには、無免許であってはならないと思っている。少なくとも許されることと、許されざることの判別が可能な人だけに交付されるべきなのである。\n（阿久悠『清らかな厭世―言葉を失くした日本人へ』による）\n（注1）全幅：最大限\n（注2）手並：技量\n（注3）リアクション：反応\n（注4）戦慄を覚える：ここでは、ひどく恐ろしいと感じる"
+      }
+    ],
+    "translation": "Chúng ta cảm nhận được một sức nặng nhất định trong từ 'tự do'. Tự do và tùy tiện là hai khái niệm thoạt giống nhưng hoàn toàn khác nhau; khi được trao cho tự do, chính vì sự cao quý của nó mà ta thấy căng thẳng không biết phải xử lý thế nào. Dù không được dạy bảo như vậy, nhưng hẳn ít nhất chúng ta đã sẵn có cảm quan để lý giải điều đó.\nNgay cả trong công việc thường ngày cũng vậy, chỉ cần nhớ lại một chút là có thể cảm nhận rõ điều đó.\nKhi được bảo 'Xin hãy làm một cách tự do', liệu ta có thể ngây thơ hoặc vô trách nhiệm mà nghĩ rằng thế này thật khỏe không? Sự tự do trong câu 'Xin hãy làm tự do' không phải là sự tin tưởng tuyệt đối hay thiện ý như thần thánh kiểu 'bạn cứ tự do xây dựng thế giới mình thích theo ý muốn'.\nNó mang tính buông bỏ, mặc kệ nhiều hơn. Lại còn có cả sự hiểm hóc kiểu 'để xem tài nghệ tới đâu'. Vì thế, thực tâm phía người nghe dù ngoài mặt tỏ ra cảm động 'Ồ, được làm tự do ạ', nhưng trong lòng lại nghĩ rằng hóa ra họ chẳng kỳ vọng gì nhiều, tóm lại là mình chẳng được trông cậy gì.\nTất cả những điều đó đều là do ta biết sức nặng của từ tự do và sự khó khăn để làm chủ nó. Bởi vậy hồi trẻ, khi bị bảo 'hãy viết tự do đi', 'hãy hiểu tự do đi', 'hãy sống tự do đi', chúng tôi đã từng cảm thấy rùng mình như thể bị bỏ rơi.\nNgười ta thường rao giảng tự do là phe thiện còn ràng buộc là phe ác, nhưng thực ra cũng có những khía cạnh con người được chỉ rõ ràng buộc thì lại sống an tâm hơn.\n(Lược) Tôi cho rằng để hiểu tự do, thụ hưởng tự do và đòi hỏi tự do, ta không được phép 'không có bằng lái'. Ít nhất nó chỉ nên được cấp cho những người có khả năng phân biệt được đâu là điều được phép và đâu là điều không được phép.",
+    "questions": [
+      {
+        "id": "n1_2014_07_m9_3-1",
+        "prompt": "①それが実感できるとあるが、何が実感できるのか。",
+        "choices": [
+          "自由という言葉の重さ",
+          "自由という言葉のあいまいさ",
+          "自由という言葉の解釈の違い",
+          "自由という言葉の使い方の難しさ"
+        ],
+        "answer": "自由という言葉の重さ",
+        "explanation": "Đoạn 1 mở đầu bằng 'ぼくらは、自由という言葉にある重さを感じる' và nối tiếp ở đoạn 2 bằng '①それが実感できる' nên 'それ' chỉ sức nặng của từ tự do."
+      },
+      {
+        "id": "n1_2014_07_m9_3-2",
+        "prompt": "②自由におやり下さいと言われると、どのように感じると筆者は述べているか。",
+        "choices": [
+          "失敗すると思われている。",
+          "責任を押しつけられている。",
+          "思いどおりにやらせてもらえる。",
+          "あまり頼りにならないと思われている。"
+        ],
+        "answer": "あまり頼りにならないと思われている。",
+        "explanation": "Đoạn 4 viết rõ suy nghĩ thực tâm của người nghe: '実は大して期待していないな、要するにあてにされていないな' (thực ra chẳng kỳ vọng gì nhiều, tóm lại là không được trông cậy/tin cậy)."
+      },
+      {
+        "id": "n1_2014_07_m9_3-3",
+        "prompt": "この文章で筆者が最も言いたいことは何か。",
+        "choices": [
+          "自由を定義できなければ、自由を主張するべきではない。",
+          "自由の本当の意味がわからなければ、自由を与えられるべきではない。",
+          "自由に伴う責任を感じられなければ、自由という言葉を使うべきではない。",
+          "自由と不自由の違いがわからなければ、自由に生きることを許されるべきではない。"
+        ],
+        "answer": "自由の本当の意味がわからなければ、自由を与えられるべきではない。",
+        "explanation": "Đoạn cuối kết luận: tự do chỉ nên được cấp cho những người hiểu được nó và phân biệt được điều được phép với điều không được phép (không được phép 'vô bằng lái')."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m9_1",
+    "passages": [
+      {
+        "text": "不安は、正体がつかみきれないときほど膨らんでいく。長く引きずる。\n人間だれでも、自分に都合の悪いこと、恐ろしいことは考えたくない。そういう心理が働くから、無意識のうちに問題をあいまいにして解決を保留にする。\nそうして結局、いつまでも不安をダラダラと抱え続けてしまう。\n逆に自分の何がどのように不安なのか、不安に思う必要があるのかどうかを把握すれば、それだけで不安は減る。\n不安の正体が明確になって、これは何かしなくてはまずいと認識されれば、それは「危機感」になる。危機感は不安と違う。危機感をもてば、行動を起こそうという意欲が湧く。さらに情報を集めて、行動計画をたてようとする。やるべきことが明確になる。だからスタートが切れるのだ。\n問題は鍵となる不安は何なのかということだ。様々な不安の中から、それを特定して意識する。その不安は、思いきり光を当てて自分で正体を見極められれば、次にどうすればいいかの対策も講じられる。\n（中略）\n不安には、しばらく保留にしておいても大丈夫な不安もある。それがわかった瞬間、不安は、また少し減る。\nこうして、自分が何をやらなければいけないかが見えてくる。やる気が出てくる。動く気になる。不安の解決策を考えながら、夢が膨らんでくることもある。\n（佐々木直彦『「仕事も人生もうまくいく人」の考え方』による）"
+      }
+    ],
+    "translation": "Nỗi bất an càng khó nắm bắt được bản chất thì càng phình to ra và kéo dài dai dẳng.\nCon người ai cũng không muốn nghĩ đến những điều bất lợi hay đáng sợ cho bản thân. Chính vì tâm lý đó vận hành nên một cách vô thức, ta làm mờ nhạt vấn đề và trì hoãn việc giải quyết.\nVà kết cục là cứ ôm mãi nỗi bất an một cách lê thê không dứt.\nNgược lại, chỉ cần nắm bắt xem bản thân đang bất an điều gì, như thế nào, và liệu có cần phải bất an hay không thì nỗi bất an đã giảm đi rồi.\nKhi bản chất của nỗi bất an trở nên rõ ràng và ta nhận thức được rằng 'nếu không làm gì đó thì gay go', nó sẽ biến thành 'cảm giác khủng hoảng'. Cảm giác khủng hoảng khác với bất an. Có cảm giác khủng hoảng thì động lực hành động sẽ trỗi dậy. Ta sẽ thu thập thêm thông tin và lập kế hoạch hành động. Những việc cần làm trở nên rõ ràng. Vì thế mà ta có thể xuất phát.\nVấn đề là nỗi bất an mang tính then chốt là gì. Giữa vô vàn nỗi bất an, ta xác định cụ thể và ý thức về nó. Nếu rọi ánh sáng hết cỡ để tự mình nhìn thấu bản chất của nỗi bất an đó, ta cũng sẽ vạch ra được đối sách cho bước tiếp theo.\n(Lược)\nTrong các nỗi bất an, cũng có những nỗi bất an tạm thời gác lại cũng không sao. Ngay khoảnh khắc nhận ra điều đó, nỗi bất an lại giảm đi thêm một chút.\nNhờ vậy, ta nhìn thấy rõ bản thân phải làm gì. Động lực xuất hiện. Ta có tinh thần hành động. Trong lúc suy nghĩ giải pháp cho nỗi bất an, đôi khi ước mơ cũng lớn dần lên.",
+    "questions": [
+      {
+        "id": "n1_2014_12_m9_1-1",
+        "prompt": "いつまでも不安をダラダラと抱え続けてしまうとあるが、なぜか。",
+        "choices": [
+          "不安の原因がいくつもあって対処できないから。",
+          "不安について考えることを避けてしまうから。",
+          "不安が一人では解決できないほど大きいから。",
+          "不安に向き合うと不安はさらに膨らんでいくから。"
+        ],
+        "answer": "不安について考えることを避けてしまうから。",
+        "explanation": "Đoạn 2 giải thích: con người không muốn nghĩ đến những điều bất lợi hay đáng sợ ('考えたくない'), nên vô thức làm mờ nhạt vấn đề và trì hoãn giải quyết."
+      },
+      {
+        "id": "n1_2014_12_m9_1-2",
+        "prompt": "筆者によると、危機感をもつとどうなるか。",
+        "choices": [
+          "次の行動に移れる。",
+          "行動に自信がもてる。",
+          "不安の原因が把握できる。",
+          "不安の正体を突き止めたくなる。"
+        ],
+        "answer": "次の行動に移れる。",
+        "explanation": "Đoạn 5 nêu: có cảm giác khủng hoảng thì động lực hành động trỗi dậy, lập kế hoạch hành động và có thể bắt đầu hành động ('スタートが切れる')."
+      },
+      {
+        "id": "n1_2014_12_m9_1-3",
+        "prompt": "不安について、筆者はどのように考えているか。",
+        "choices": [
+          "解決しやすい不安から順々に対応するといい。",
+          "保留にするべきではない不安をまず特定するといい。",
+          "不安を感じたときはすぐに解決策を考えて実行するといい。",
+          "不安の原因が何かわかるまでしばらく保留にしておくといい。"
+        ],
+        "answer": "保留にするべきではない不安をまず特定するといい。",
+        "explanation": "Đoạn 6 và 7 nhấn mạnh: cần xác định nỗi bất an then chốt (鍵となる不安) để xử lý, còn có những nỗi bất an tạm gác lại (保留) cũng không sao."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m9_2",
+    "passages": [
+      {
+        "text": "自分の泣いているときの表情や、笑ったときの表情をまともに見たことのある人は、まずない。写真やビデオになれば、自然な笑いがおさめられることもあるかもしれないが、そこに映っているのは過去のそれであって、いま内側から生きている感情と重なり合うものではない。その点、鏡ならばそれを同時に捉えられそうにもみえる。しかし、じっさいには自分が笑っているとき、その笑っている自分の顔を見たとたん、もはや笑いつづけられなくて、さっと笑いがさめてしまうものである。泣いているときも同じである。\n（中略）\n自分の表情を視覚的に捉えることには、そもそも無理がある。他方、他者の表情を内的に捉えることも、私たちが他者の身体を内側から生きることができない以上、不可能である。ならば他者の表情の理解はほんらい不可能なことだということになるはずだが、私たちは日頃から、表情の理解が不可能だとか、困難だとか、ほとんど思いもしない。現に私たちは他者のわずかな表情の変化にも敏感であるし、その表情の理解を土台にすることで人間関係の基本部分を成り立たせている。\n表情は、ほぼ人類に共通であって、微妙な表情は別として、人種がちがっても、それを読み間違うことはまずない。含み笑いとか、苦笑い、あるいは愛想笑いとかいったものだと、同じく笑いでも文化差があって、読み間違うことがあるかもしれないが、典型的な表情に関してはまず間違わない。そうだとすれば類としての人間のなかに、表情を通して人どうしわかり合うメカニズムが、個の単位を越えて存在するものと考えねばならない。\n（浜田寿美男『「私」とは何か』による）"
+      }
+    ],
+    "translation": "Hầu như chẳng có ai từng nhìn thấy một cách trực diện biểu cảm của bản thân lúc đang khóc hay lúc đang cười. Qua ảnh hay video thì có thể ghi lại được nụ cười tự nhiên, nhưng thứ hiện lên ở đó là của quá khứ chứ không trùng khớp với cảm xúc đang sống động từ bên trong ngay lúc này. Xét về điểm đó, gương có vẻ như bắt trọn được đồng thời hai thứ. Thế nhưng thực tế khi đang cười, hễ nhìn thấy khuôn mặt đang cười của mình trong gương là ngay lập tức không thể cười tiếp được nữa, tiếng cười vụt tắt ngay. Lúc khóc cũng tương tự như vậy.\n(Lược)\nViệc nắm bắt biểu cảm của bản thân bằng thị giác vốn dĩ là bất khả thi. Mặt khác, việc nắm bắt biểu cảm của người khác từ bên trong cũng bất khả thi, bởi chúng ta không thể sống bên trong cơ thể của người khác. Vậy thì lẽ ra việc thấu hiểu biểu cảm của người khác vốn là điều không thể, nhưng thường ngày chúng ta hầu như chẳng bao giờ nghĩ rằng hiểu biểu cảm là bất khả thi hay khó khăn cả. Thực tế là chúng ta rất nhạy cảm với từng thay đổi nhỏ trên nét mặt người khác, và lấy sự thấu hiểu biểu cảm đó làm nền tảng để thiết lập phần cơ bản của các mối quan hệ con người.\nBiểu cảm gần như mang tính phổ quát ở nhân loại; trừ những biểu cảm tinh tế, còn lại dù khác chủng tộc thì hầu như cũng không bao giờ đọc nhầm. Những kiểu như cười thầm, cười gượng hay cười xã giao thì dù cùng là cười nhưng có khác biệt văn hóa nên có thể đọc nhầm, chứ với các biểu cảm điển hình thì hầu như không nhầm được. Nếu vậy thì phải cho rằng bên trong con người với tư cách một giống loài, tồn tại một cơ chế thấu hiểu lẫn nhau thông qua biểu cảm, vượt lên trên đơn vị cá thể.",
+    "questions": [
+      {
+        "id": "n1_2014_12_m9_2-1",
+        "prompt": "いま内側から生きている感情と重なり合う表情について、筆者はどのように考えているか。",
+        "choices": [
+          "写真やビデオだけでなく、鏡でも見ることができる。",
+          "写真やビデオはもちろん、鏡ですら見ることはできない。",
+          "写真やビデオでは見られるが、鏡では見ることができない。",
+          "写真やビデオでは見られないが、鏡では見ることができる。"
+        ],
+        "answer": "写真やビデオはもちろん、鏡ですら見ることはできない。",
+        "explanation": "Đoạn 1 chỉ rõ: ảnh và video chỉ ghi lại quá khứ nên không trùng khớp với cảm xúc hiện tại, còn gương thì hễ nhìn vào là nụ cười hay tiếng khóc lập tức tắt ngấm."
+      },
+      {
+        "id": "n1_2014_12_m9_2-2",
+        "prompt": "他者の表情を理解することについて、筆者はどのように考えているか。",
+        "choices": [
+          "人間関係が成立すれば容易に理解できるが、それ以前には困難である。",
+          "人間関係を成立させる上で理解が欠かせないが、現実には容易ではない。",
+          "理解できないはずだが、現実には人間関係を構築する基盤になっている。",
+          "理解しようと努力することが、人間関係を構築する上で役立っている。"
+        ],
+        "answer": "理解できないはずだが、現実には人間関係を構築する基盤になっている。",
+        "explanation": "Đoạn 2 viết: về lý thuyết thì '他者の表情の理解はほんらい不可能なこと', nhưng thực tế ta lại 'その表情の理解を土台にすることで人間関係の基本部分を成り立たせている'."
+      },
+      {
+        "id": "n1_2014_12_m9_2-3",
+        "prompt": "筆者の考えに合うものはどれか。",
+        "choices": [
+          "表情から理解し合うことは、人間に備わったメカニズムだと考えられる。",
+          "感情を表情で表現することは、人間に共通するメカニズムだと考えられる。",
+          "他者の表情を理解するメカニズムは、経験を通して精巧になると考えられる。",
+          "典型的な表情の違いを理解するメカニズムには、文化差があると考えられる。"
+        ],
+        "answer": "表情から理解し合うことは、人間に備わったメカニズムだと考えられる。",
+        "explanation": "Câu cuối khẳng định: trong loài người tồn tại cơ chế thấu hiểu nhau thông qua biểu cảm vượt trên cấp độ cá thể ('表情を通して人どうしわかり合うメカニズム')."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m9_3",
+    "passages": [
+      {
+        "text": "多くの大人は、子供よりも先に生きているから、自分の方が人生を知っていると思っている。しかしこれはウソである。彼らが知っているのは「生活」であって、決して「人生」ではない。生活の仕方、いかに生活するかを知っているのを、人生を知っていることだと思っている。そして生活を教えることが、人生を教えることだと間違えているのである。\nしかし、「生活」と「人生」とはどちらも「ライフ」だが、この両者は大違いである。「何のために」生活するのと問われたら、どう答えるだろう。\nこういう基本的なところで大間違いをしているから、小中学校で仕事体験をさせようといった愚にもつかない（注1）教育になる。（中略）生活の必要のない年齢には、生活に必要のないことを学ぶ必要があるのだ。それはこの年齢、このわずかな期間にのみ許された、きわめて貴重な時間なのだ。生活に必要のないことは、人生に必要なことだ。すなわち、人生とは何かを考えるための時間があるのは、この年代の特権なのである。\n「人生とは何か」とは、そこにおいて生活が可能となるところの生存そのもの、これを問う問いである。「生きている」、すなわち「存在する」とは、どういうことなのか。\nこの問いの不思議に気がつけば、どの教科も、それを純粋に知ることの面白さがわかるはずだ。国語においては言葉、算数においては数と図形、理科においては物質と生命、社会においては人倫（注2）、どれもこの存在と宇宙の不思議を知ろうとするものだと知るはずだ。人間精神の普遍的な営みとして、自分と無縁なものはひとつもない。どれも自分の人生の役に立つ学びだと知るはずなのだ。\n（池田晶子『人間自身 考えることに終わりなく』による）\n（注1）愚にもつかない：ここでは、ばかばかしい\n（注2）人倫：人として守るべき道"
+      }
+    ],
+    "translation": "Nhiều người lớn vì sống trước trẻ con nên cứ nghĩ mình hiểu biết về cuộc đời (nhân sinh) hơn. Thế nhưng điều này là dối trá. Thứ họ biết là 'sinh hoạt' (cách mưu sinh), chứ tuyệt nhiên không phải 'nhân sinh'. Họ cứ ngỡ biết cách sinh hoạt, sống làm sao để mưu sinh nghĩa là biết về nhân sinh. Và họ nhầm lẫn rằng dạy cách sinh hoạt chính là dạy về nhân sinh.\nTuy nhiên, 'sinh hoạt' và 'nhân sinh' tuy cùng là 'life', nhưng hai thứ này khác nhau một trời một vực. Nếu bị hỏi 'Sinh hoạt để làm gì?', họ sẽ trả lời sao đây?\nChính vì mắc sai lầm lớn ở điểm cơ bản như thế nên mới sinh ra thứ giáo dục ngớ ngẩn như cho học sinh tiểu học, trung học cơ sở đi trải nghiệm công việc. (Lược) Ở lứa tuổi chưa cần phải lo mưu sinh, trẻ cần học những điều không cần thiết cho việc mưu sinh. Đó là khoảng thời gian vô cùng quý giá chỉ được ban cho ở lứa tuổi này, trong quãng thời gian ngắn ngủi này. Những điều không cần thiết cho việc mưu sinh lại là những điều cần thiết cho nhân sinh. Nói cách khác, việc có thời gian để suy ngẫm nhân sinh là gì chính là đặc quyền của lứa tuổi này.\n'Nhân sinh là gì' là câu hỏi chất vấn chính bản thân sự sinh tồn – thứ làm nền tảng cho việc sinh hoạt trở nên khả thi. 'Đang sống', tức là 'tồn tại', rốt cuộc là thế nào?\nNếu nhận ra sự kỳ diệu của câu hỏi này, hẳn ta sẽ hiểu được cái hay khi thuần túy tìm hiểu bất kỳ môn học nào. Quốc ngữ là ngôn từ, Toán học là con số và hình khối, Khoa học là vật chất và sự sống, Xã hội là đạo lý làm người; hẳn ta sẽ nhận ra tất cả đều nhằm tìm hiểu sự kỳ diệu của sự tồn tại và vũ trụ này. Với tư cách là hoạt động phổ quát của tinh thần nhân loại, không có thứ nào là vô can với bản thân ta cả. Hẳn ta sẽ hiểu rằng môn nào cũng là kiến thức hữu ích cho cuộc đời mình.",
+    "questions": [
+      {
+        "id": "n1_2014_12_m9_3-1",
+        "prompt": "多くの大人について、筆者はどのように考えているか。",
+        "choices": [
+          "生活も人生もわかっていない。",
+          "生活と人生の違いがわかっていない。",
+          "生活と人生の両方を考えている。",
+          "生活と人生の違いを考えている。"
+        ],
+        "answer": "生活と人生の違いがわかっていない。",
+        "explanation": "Đoạn 1 nêu rõ: người lớn tưởng mình biết 'nhân sinh' nhưng thực chất chỉ biết 'sinh hoạt', và nhầm lẫn giữa hai khái niệm này."
+      },
+      {
+        "id": "n1_2014_12_m9_3-2",
+        "prompt": "筆者によると、子どもにとって必要なのはどのような時間か。",
+        "choices": [
+          "働くことの意義を考える。",
+          "人生と生活の違いを学ぶ。",
+          "生活に必要なことを学ぶ。",
+          "人が生きている意味を考える。"
+        ],
+        "answer": "人が生きている意味を考える。",
+        "explanation": "Đoạn 3 và 4 viết: lứa tuổi này có đặc quyền có thời gian suy ngẫm 'nhân sinh là gì', tức là chất vấn ý nghĩa của việc đang sống / tồn tại ('生きている、すなわち存在するとは、どういうことなのか')."
+      },
+      {
+        "id": "n1_2014_12_m9_3-3",
+        "prompt": "「人生とは何か」と問うことによって、筆者は何がわかると考えているか。",
+        "choices": [
+          "自分がなぜ存在しているかということ。",
+          "すべての学びが自分にとって有益だということ。",
+          "教科で扱われている事柄は生活に必要だということ。",
+          "人間が存在すること自体が不思議であるということ。"
+        ],
+        "answer": "すべての学びが自分にとって有益だということ。",
+        "explanation": "Đoạn cuối khẳng định khi nhận ra điều kỳ diệu của câu hỏi này, ta sẽ thấy mọi môn học đều không vô can với mình và 'どれも自分の人生の役に立つ学びだと知るはず'."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m9_1",
+    "passages": [
+      {
+        "text": "私たちは、日々、大量の情報を処理しなければならない現代において、本もまた、「できるだけ速く、たくさん読まなければいけない」という一種の強迫観念にとらわれている（注1）。「速読コンプレックス」と言い換えてもいいかもしれない。しかも、楽をしてそれができるのであれば、言うことはない。巷に溢れかえっている速読法を説く本は、①そうした心理に巧みにつけこむ（注2）ように書かれている。\nもちろん、時と場合によっては、速く読むことも必要だろう。「明日までに大量の資料を読んで書類を作らなければいけない」といった状況下では、速読や斜め読み（注3）は避けられないだろう。しかしそれは、単に一時的な情報の処理であり、書かれた内容を十分に理解し、その知識を、自分の財産として身につけるための読書ではない。単に、情報の渦の中に否応なく巻き込まれてしまっているだけで、自分の人生を、今日のこの瞬間までよりも、さらに豊かで、個性的なものにするための読書ではないのである。\n読書を楽しむ秘訣は、何よりも、「速読コンプレックス」から解放されることである！本を速く読まなければならない理由は何もない。速く読もうと思えば、速く読めるような内容の薄い本へと自然と手が伸びがちである。その反対に、ゆっくり読むことを心がけていれば、時間をかけるにふさわしい、手応えのある本を好むようになるだろう。\n（平野啓一郎『本の読み方スローリーディングの実践』による）\n（注1）強迫観念にとらわれている：ここでは、強い思い込みから逃げられない\n（注2）～に巧みにつけこむ：ここでは、～をうまく利用する\n（注3）斜め読み：ざっと読むこと"
+      }
+    ],
+    "translation": "Trong thời đại ngày nay khi hàng ngày phải xử lý lượng thông tin khổng lồ, đối với sách vở chúng ta cũng bị ám ảnh bởi một thứ mặc cảm cưỡng bức rằng 'phải đọc càng nhanh, càng nhiều càng tốt'. Có lẽ có thể gọi cách khác là 'mặc cảm đọc nhanh'. Hơn nữa, nếu có thể làm được điều đó một cách nhàn nhã không tốn sức thì còn gì bằng. Những cuốn sách dạy phương pháp đọc nhanh nhan nhản ngoài thị trường đều được viết để lợi dụng một cách khéo léo tâm lý đó.\nDĩ nhiên, tùy lúc tùy nơi mà việc đọc nhanh cũng cần thiết. Trong tình huống như 'phải đọc đống tài liệu lớn để làm xong văn bản trước ngày mai', việc đọc nhanh hay đọc lướt là điều khó tránh khỏi. Thế nhưng đó đơn thuần chỉ là việc xử lý thông tin tạm thời, chứ không phải việc đọc sách để thấu hiểu đầy đủ nội dung và tiếp thu kiến thức đó làm tài sản của bản thân. Nó chỉ là việc bị cuốn vào vòng xoáy thông tin một cách bất đắc dĩ, chứ không phải việc đọc sách để làm cuộc đời mình trở nên phong phú và giàu bản sắc hơn so với cho tới khoảnh khắc hôm nay.\nBí quyết để tận hưởng việc đọc sách, hơn hết thảy, chính là giải phóng bản thân khỏi 'mặc cảm đọc nhanh'! Chẳng có lý do gì bắt buộc phải đọc sách nhanh cả. Nếu định đọc nhanh, tay ta sẽ tự nhiên có xu hướng tìm đến những cuốn sách nội dung mỏng nhẹ để dễ đọc nhanh. Ngược lại, nếu chú tâm đọc chậm rãi, ta sẽ dần yêu thích những cuốn sách có chiều sâu, xứng đáng để bỏ thời gian nghiền ngẫm.",
+    "questions": [
+      {
+        "id": "n1_2015_07_m9_1-1",
+        "prompt": "①そうした心理とあるが、どのような心理か。",
+        "choices": [
+          "本をたくさん読めるようになりたい。",
+          "大した努力なしに速読法を身につけたい。",
+          "「速読コンプレックス」に縛られずに読みたい。",
+          "内容を理解しなければという思いから解放されたい。"
+        ],
+        "answer": "大した努力なしに速読法を身につけたい。",
+        "explanation": "Câu ngay trước đó viết: muốn đọc nhanh, đọc nhiều và 'しかも、楽をしてそれができるのであれば、言うことはない' (nếu nhàn nhã không tốn công sức mà làm được thì tuyệt)."
+      },
+      {
+        "id": "n1_2015_07_m9_1-2",
+        "prompt": "筆者によると、速読をしなければならないのはどのようなときか。",
+        "choices": [
+          "情報の渦の中に巻き込まれないようにするとき",
+          "多くの情報を急いで処理しなければならないとき",
+          "多くの知識を自分のものとして蓄えようとするとき",
+          "社会の変化の速さに取り残されないようにするとき"
+        ],
+        "answer": "多くの情報を急いで処理しなければならないとき",
+        "explanation": "Đoạn 2 nêu ví dụ cụ thể khi cần đọc nhanh là lúc phải đọc lượng lớn tài liệu để làm xong văn bản trước ngày mai (xử lý nhiều thông tin gấp)."
+      },
+      {
+        "id": "n1_2015_07_m9_1-3",
+        "prompt": "筆者によると、読書を楽しむにはどうすればよいか。",
+        "choices": [
+          "手応えのある本を繰り返し読む",
+          "本の内容に応じて速さを変えて読む",
+          "速さにこだわらずできるだけ多くの本を読む",
+          "速さや量にこだわらず時間をかけて本を読む"
+        ],
+        "answer": "速さや量にこだわらず時間をかけて本を読む",
+        "explanation": "Đoạn 3 khuyên giải phóng khỏi mặc cảm đọc nhanh (không câu nệ tốc độ hay số lượng) và chú tâm đọc chậm, dành thời gian cho những cuốn sách có chiều sâu."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m9_2",
+    "passages": [
+      {
+        "text": "中学生や高校生の頃、歴史の時間が退屈だった。\n（中略）\nそんな私が四十歳の頃から歴史に興味を持ち始めた。何かを調べるとその辺りに知識の島ができ、別のことを調べるとまた別の島ができる。そのうちに孤立していたはずの二つの島が橋でつながる。「こういうことだったのか」という①驚きがある。一見関係のなさそうな二つのものが結びつくという意外性は、自然科学における醍醐味の最たるものでもある。歴史を調べれば調べるほど島々がネットワークのように結ばれて行く。人間や情報は地球上を移動するから当然なのだが、ネットワークの構築はなぜか脳にすこぶる心地よい。その上あらゆる現象に人間が絡んでいて余計に面白い。②歴史とは地球を舞台とした途方もなく（注1）壮大な演劇なのだ。自分や先祖も舞台の隅で参加している。それに人間の本質は変わらないから、人は似た状況で似たヘマ（注2）を何度も繰返す。だから現在を考えるのに実に役立つ。\n若い頃にこの面白さに気付いていれば、今と違い記憶力もよかったから強大かつ緻密なネットワークを完成することができ演劇をもっと深く味わえたのにとも思う。無理だったかもしれない。中年にさしかかって初めてこれまで生きてきた、そしてそう遠くない将来に消える自分の立ち位置を確かめたくなるからだ。家系を調べたくなったり先祖や自らがどのような時代の流れの中で生を受け生を営んできたかを知りたくなる。無邪気なままこの世から退場したくなくなるのだ。十代で歴史に興味を持つ者の気持ちは私には不思議だが、中年になって歴史に興味を持たない者の気持ちはそれ以上に不思議だ。\n（藤原正彦『週刊新潮』2010年10月28日号による）\n（注1）途方もない：とんでもない。比べるものもない。\n（注2）ヘマ：失敗"
+      }
+    ],
+    "translation": "Hồi cấp hai, cấp ba, giờ học lịch sử thật nhàm chán.\n(Lược)\nMột người như tôi từ khoảng năm bốn mươi tuổi lại bắt đầu có hứng thú với lịch sử. Tìm hiểu một điều gì đó thì quanh đó hình thành một hòn đảo kiến thức, tìm hiểu chuyện khác lại thêm một hòn đảo khác. Chẳng bao lâu, hai hòn đảo vốn bị cô lập bỗng nối với nhau bằng một cây cầu. Có một sự ngạc nhiên kiểu 'À, hóa ra là như thế này!'. Tính bất ngờ khi hai thứ thoạt nhìn chẳng liên quan gì lại kết nối với nhau cũng là cái thú tuyệt vời nhất trong khoa học tự nhiên. Càng tra cứu lịch sử, các hòn đảo càng kết nối với nhau như một mạng lưới. Vì con người và thông tin di chuyển trên trái đất nên đó là chuyện đương nhiên, nhưng việc xây dựng mạng lưới ấy không hiểu sao lại mang đến cảm giác vô cùng dễ chịu cho não bộ. Hơn nữa, trong mọi hiện tượng đều có con người dính líu vào nên lại càng thú vị. Lịch sử chính là một vở kịch vĩ đại khôn cùng lấy trái đất làm sân khấu. Bản thân ta và tổ tiên cũng đang tham gia ở một góc sân khấu đó. Thêm nữa, bản chất con người không thay đổi nên người ta cứ lặp đi lặp lại những sai lầm tương tự trong những hoàn cảnh tương tự. Vì thế nó thực sự hữu ích để suy ngẫm về hiện tại.\nTôi cũng nghĩ giá mà hồi trẻ nhận ra cái hay này, khi ấy trí nhớ còn tốt khác với bây giờ nên đã có thể hoàn thiện một mạng lưới hùng mạnh và tinh vi, thưởng thức vở kịch sâu sắc hơn rồi. Nhưng có lẽ cũng bất khả thi thôi. Bởi phải bước vào tuổi trung niên người ta mới lần đầu muốn xác nhận vị thế của bản thân đã sống từ trước tới nay và chẳng bao lâu nữa sẽ biến mất trong tương lai không xa. Người ta muốn tìm hiểu gia phả, muốn biết tổ tiên và chính mình đã sinh ra và sống trong dòng chảy thời đại nào. Ta không muốn rời khỏi thế gian này một cách ngây ngô không biết gì. Tâm trạng của người hứng thú với lịch sử ở tuổi thiếu niên đối với tôi thật kỳ lạ, nhưng tâm trạng của người đến tuổi trung niên rồi mà vẫn không hứng thú với lịch sử còn kỳ lạ hơn gấp bội.",
+    "questions": [
+      {
+        "id": "n1_2015_07_m9_2-1",
+        "prompt": "①驚きがあるとあるが、なぜ驚いたのか。",
+        "choices": [
+          "調べれば調べるほど、歴史の新しい事実がわかってくるから",
+          "自分は歴史が嫌いだと思っていたが、実は好きであることを発見したから",
+          "全く別だと思っていたものの間に、思いがけない関連性が見えてくるから",
+          "関連性があると思っていたものが、全く関係がないことがわかったから"
+        ],
+        "answer": "全く別だと思っていたものの間に、思いがけない関連性が見えてくるから",
+        "explanation": "Đoạn 2 giải thích: hai hòn đảo kiến thức vốn cô lập nối với nhau, tức là '一見関係のなさそうな二つのものが結びつくという意外性'."
+      },
+      {
+        "id": "n1_2015_07_m9_2-2",
+        "prompt": "筆者が考える②歴史とはどのようなものか。",
+        "choices": [
+          "先祖や自分たちもかかわって作ってきたドラマ",
+          "自分たちの先祖が残した完成されたドラマ",
+          "自分が生きてきた時代を映したドラマ",
+          "過去の人間が複雑に絡んでいるドラマ"
+        ],
+        "answer": "先祖や自分たちもかかわって作ってきたドラマ",
+        "explanation": "Bài viết định nghĩa: lịch sử là vở kịch khổng lồ lấy trái đất làm sân khấu, và '自分や先祖も舞台の隅で参加している' (bản thân ta và tổ tiên cũng tham gia)."
+      },
+      {
+        "id": "n1_2015_07_m9_2-3",
+        "prompt": "筆者の気持ちに合っているものはどれか。",
+        "choices": [
+          "若いうちは歴史に興味がないのに中年になって自然に興味がわいてくるのは驚きだ。",
+          "少しでも歴史を学べば時代の流れの中での自分の位置を知りたくなるのは当然だ。",
+          "中年になって歴史における自分の位置を知ろうとしない人もいることは意外だ。",
+          "十代のうちに歴史に関する知識のネットワークを構築しておくことが大切だ。"
+        ],
+        "answer": "中年になって歴史における自分の位置を知ろうとしない人もいることは意外だ。",
+        "explanation": "Câu cuối cùng nêu rõ: '中年になって歴史に興味を持たない者の気持ちはそれ以上に不思議だ' (cảm thấy kỳ lạ/bất ngờ với những người đến tuổi trung niên vẫn không quan tâm đến lịch sử)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m9_3",
+    "passages": [
+      {
+        "text": "人類は、「都市」という空間をつくったときに、それまでの部族的（注1）、あるいは村落的な社会空間とは本質的に異なる社会空間を経験した。村落においては人々は、共に生き、共に死んでいくものとして、互いのこと、そのまた親の世代のこと、祖先のことまで熟知していることを前提とした社会的な関係を形成する。都市の街頭においては、人々は、互いの匿名性を前提として、見ず知らずの他人同士の視線によるコミュニケーションを交わす。都市のなかの市場では相手の人柄や家族のことなどなにも知らないことを前提とした商品の売買や機能的な結びつきを形成する。さらにそれを恒常化した組織も、村落の人と人の関係とは違って人々の分業を最適な状態で実現するための機能的なつながりである。\n都市の社会空間の経験は、人類にとっての社会のイメージを決定的に変えたし、したがって自己のイメージも変えた。人々は、自分を個人という単位として意識する機会が多くなり、財は一族（注2）や集団のものではなく、個人のものと意識され、才能は個々の人間の属性（注3）として考えられるようになった。都市の空間の間にも、うわさが飛び交うような口頭のコミュニケーションは発達したが、都市社会が大型化し、複雑化するにしたがって、それだけでは情報の共有に不安定性が拡大してくる。マスメディアは、誰でもアクセス可能であることを原理とする一方向の公開型メディアである。そのため、都市型のコミュニケーションを補完（注4）し、あるいはそれを強化する機能をになっている。\n（成田康昭『メディア空間文化論一いくつもの私との遭遇』による）\n（注1）部族：共通の文化を持つ地域的集団\n（注2）一族：血縁関係の集団\n（注3）属性：人やものに備わる固有の性質\n（注4）補完する：補う"
+      }
+    ],
+    "translation": "Khi tạo ra không gian mang tên 'đô thị', nhân loại đã trải nghiệm một không gian xã hội khác biệt về bản chất so với không gian xã hội mang tính bộ tộc hay làng xã trước đó. Ở làng xã, con người coi nhau như những người cùng sống cùng chết, hình thành các mối quan hệ xã hội trên tiền đề hiểu tường tận về nhau, về thế hệ cha mẹ và cả tổ tiên của nhau. Trên đường phố đô thị, mọi người giao tiếp bằng ánh nhìn giữa những người xa lạ không quen biết trên tiền đề ẩn danh lẫn nhau. Trong khu chợ của đô thị, người ta hình thành việc mua bán hàng hóa và những gắn kết mang tính chức năng dựa trên tiền đề không hề biết gì về tính cách hay gia đình đối phương. Hơn nữa, ngay cả các tổ chức được duy trì thường xuyên cũng khác với quan hệ giữa người với người ở làng xã, đó là sự kết nối mang tính chức năng nhằm hiện thực hóa sự phân công lao động của con người ở trạng thái tối ưu.\nTrải nghiệm về không gian xã hội đô thị đã làm thay đổi mang tính quyết định hình ảnh về xã hội đối với nhân loại, và theo đó cũng làm thay đổi hình ảnh về bản thân. Con người có nhiều cơ hội ý thức mình là một đơn vị cá nhân, tài sản không còn là của dòng tộc hay tập thể mà được ý thức là của cá nhân, tài năng cũng được xem là thuộc tính của từng con người riêng lẻ. Ngay cả giữa con người ở đô thị, giao tiếp truyền miệng kiểu tin đồn lan truyền cũng phát triển, nhưng khi xã hội đô thị phình to và phức tạp hóa, chỉ riêng điều đó sẽ làm gia tăng tính bất ổn trong việc chia sẻ thông tin. Truyền thông đại chúng (mass media) là loại hình truyền thông công khai một chiều dựa trên nguyên lý ai cũng có thể tiếp cận. Chính vì vậy, nó đảm nhận chức năng bổ khuyết hoặc tăng cường cho kiểu giao tiếp đô thị.",
+    "questions": [
+      {
+        "id": "n1_2015_07_m9_3-1",
+        "prompt": "都市の社会空間の特徴について、筆者はどのように述べているか。",
+        "choices": [
+          "人々が他人に関心を持たず、社会的なつながりが希薄になっている。",
+          "人々が互いを知らないことを前提として、機能で結びついている。",
+          "人々が相手との親密さより、機能的なつながりを優先している。",
+          "人々が匿名性を前提としたコミュニケーションを好んでいる。"
+        ],
+        "answer": "人々が互いを知らないことを前提として、機能で結びついている。",
+        "explanation": "Đoạn 1 chỉ rõ tại đô thị, mọi người không biết về nhân cách hay gia đình nhau ('なにも知らないことを前提とした') và kết nối với nhau theo chức năng ('機能的な結びつき・つながり')."
+      },
+      {
+        "id": "n1_2015_07_m9_3-2",
+        "prompt": "都市の社会空間の経験によって、人々の自己に対する意識はどう変わったか。",
+        "choices": [
+          "集団のなかの一員という立場を意識するようになった。",
+          "個人であるということをより強く自覚するようになった。",
+          "自分が果たすべき義務をより明確に意識するようになった。",
+          "自分の才能は社会のなかで生かすべきものだと考えるようになった。"
+        ],
+        "answer": "個人であるということをより強く自覚するようになった。",
+        "explanation": "Đoạn 2 nêu: '自分を個人という単位として意識する機会が多くなり' (tăng cơ hội ý thức bản thân là một đơn vị cá nhân)."
+      },
+      {
+        "id": "n1_2015_07_m9_3-3",
+        "prompt": "都市社会におけるマスメディアについて、筆者はどのようにとらえているか。",
+        "choices": [
+          "人々の間の情報共有を安定させている。",
+          "人々の社会的な関係を強化している。",
+          "情報の複雑化を抑制している。",
+          "口頭のコミュニケーションの発達を促している。"
+        ],
+        "answer": "人々の間の情報共有を安定させている。",
+        "explanation": "Khi giao tiếp truyền miệng không đủ khiến '情報の共有に不安定性が拡大してくる', truyền thông đại chúng ra đời để bổ khuyết và tăng cường cho giao tiếp đô thị, giúp ổn định việc chia sẻ thông tin."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m9_1",
+    "passages": [
+      {
+        "text": "以下は、ある映画監督が書いた文章である。\n勝負を続けている限りは、負けは確定しない。勝ったり負けたりしながら、人生は続いていく。ただ、勝負を続けていくうちにだんだん勝負勘はついてくるし、くだらない失敗はしなくなってくる。スキル（注1）が上がってくるからだ。\n映画の話で言えば、僕は映画制作のシステムそのものに、大負けをしない仕掛けを組み込んだ。それは、①「他人と仕事をする」ということだ。他人という客観性を映画制作の現場に持ち込めば、独りよがり（注2）な作品に突っ走ることを彼らが防いでくれる。それに僕は優秀なやつとしか組まないから、僕ひとりで何もかも考えるよりずっと映画の質は高くなるのだ。\n勝負を続けていると、思わぬ成果が飛び込んでくることがある。かつて負けたと思い込んでいた勝負に、後になって勝ってしまうことがあるのだ。僕の例で言えば、愚直に（注3）映画を撮り続けて、ある程度の評価を得るうちに、かつてボロクソに言われ（注4）た作品に光が当たり、再評価されるようなこともある。（中略）\nだから②絶対に勝負を諦めてはいけない。ただし、常勝を狙うのは禁物だ。勝負をしなければ勝つことはできないが、必ず勝とう、絶対に失敗しないようにしようと意気込んだら、緊張感や気負いや、そんな余計なものを背負い込んで結果的に負けてしまう。\n（押井守『凡人として生きるということ』による）\n（注1）スキル：技術\n（注2）独りよがりな：ここでは、自己満足の\n（注3）愚直に：ここでは、まじめに、こつこつと\n（注4）ボロクソに言われる：ここでは、ひどい評価を受ける。"
+      }
+    ],
+    "translation": "Dưới đây là bài viết của một đạo diễn phim.\nChừng nào còn tiếp tục cuộc đấu thì thất bại vẫn chưa được định đoạt. Cuộc đời cứ thế tiếp diễn trong khi thắng rồi lại thua. Chỉ có điều, trong quá trình tiếp tục thi đấu, trực giác thi đấu sẽ dần nhạy bén hơn và ta sẽ không mắc những sai lầm ngớ ngẩn nữa. Bởi vì kỹ năng được nâng cao.\nNói về chuyện làm phim, tôi đã cài cắm sẵn vào chính hệ thống sản xuất phim một cơ chế để không bị thua đậm. Đó là việc 'làm việc cùng người khác'. Nếu đưa tính khách quan mang tên 'người khác' vào hiện trường làm phim, họ sẽ ngăn không cho tôi lao đầu vào một tác phẩm tự thỏa mãn bản thân. Hơn nữa, vì tôi chỉ hợp tác với những người xuất sắc nên chất lượng bộ phim cao hơn hẳn so với việc một mình tôi nghĩ ngợi mọi thứ.\nKhi tiếp tục cuộc đấu, đôi khi những thành quả bất ngờ sẽ ập đến. Có những trận đấu mà trước đây ta cứ đinh ninh mình đã thua, nhưng về sau lại trở thành người chiến thắng. Lấy ví dụ từ bản thân tôi, khi cứ miệt mài quay phim một cách cần mẫn và đạt được sự đánh giá nhất định, những tác phẩm từng bị chê bai tơi tả trước kia bỗng được soi sáng và được đánh giá lại. (Lược)\nBởi vậy, tuyệt đối không được từ bỏ cuộc đấu. Tuy nhiên, việc nhắm tới thắng mọi trận là điều tối kỵ. Không thi đấu thì không thể thắng, nhưng nếu quá hăng máu quyết phải thắng bằng được, tuyệt đối không được thất bại thì ta sẽ tự gánh thêm sự căng thẳng, áp lực và những thứ thừa thãi khác, dẫn đến kết cục thua cuộc.",
+    "questions": [
+      {
+        "id": "n1_2015_12_m9_1-1",
+        "prompt": "①「他人と仕事をする」ことの利点について、筆者はどのように述べているか。",
+        "choices": [
+          "負けた責任をひとりで背負わなくて済むため、楽な気持ちで作品が作れる。",
+          "思い込みによる失敗がなくなり、誰にでも受け入れられる作品が作れる。",
+          "仕事の負担が減り、作品の質を高めることに集中できる。",
+          "作品の客観性が保たれる上に、質も上げられる。"
+        ],
+        "answer": "作品の客観性が保たれる上に、質も上げられる。",
+        "explanation": "Đoạn 2 nêu hai lợi ích: mang lại tính khách quan để tránh tác phẩm tự mãn ('客観性') và hợp tác với người giỏi giúp nâng cao chất lượng phim ('映画の質は高くなる')."
+      },
+      {
+        "id": "n1_2015_12_m9_1-2",
+        "prompt": "②絶対に勝負を諦めてはいけないとあるが、なぜか。",
+        "choices": [
+          "後で作品の価値が認められることがあるから。",
+          "よい作品は必ず評価されるものだから。",
+          "どんな勝負にも得るものがあるから。",
+          "勝負に慣れて緊張しなくなるから。"
+        ],
+        "answer": "後で作品の価値が認められることがあるから。",
+        "explanation": "Đoạn 3 đưa ra lý do ngay trước đó: tiếp tục bền bỉ làm phim thì có khi tác phẩm từng bị chê bai lại được đánh giá lại ('再評価されるようなこともある')."
+      },
+      {
+        "id": "n1_2015_12_m9_1-3",
+        "prompt": "筆者によると、勝負を続ける上で気をつけるべき点は何か。",
+        "choices": [
+          "勝負以外のことは考えてはいけない。",
+          "勝ち負けにこだわってはいけない。",
+          "いつも勝とうと思ってはいけない。",
+          "負ける自分を想像してはいけない。"
+        ],
+        "answer": "いつも勝とうと思ってはいけない。",
+        "explanation": "Đoạn 4 cảnh báo rõ: 'ただし、常勝を狙うのは禁物だ' (tuy nhiên, nhắm tới việc lúc nào cũng thắng là điều tối kỵ)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m9_2",
+    "passages": [
+      {
+        "text": "環境が高速化しても、私たちの神経的な伝達速度や知覚認知の処理時間は変化しないことから、人間が一時にできる認知的課題の数もそれほど変わらないことが推察される。このことは、様々な情報が手に入り、やりたいこと、したいこと、そして実際にできる可能性が高まったとしても、①実際にできる事柄の数がそれほど増えるわけではないことを示唆している。\nもちろん、技術革新によって、一つの事柄をやり遂げるまでに要する時間は大いに短縮された。筆者自身、パーソナルコンピュータを使って論文などを書くようになって、論文一本あたりにかける時間と労力はずいぶん減少したと思う。特に、原稿を清書したり作図したり、という手作業の段階に要する時間はかなり減った。\nしかし、そうはいっても、論文を書く際に論理展開をまとめるのに要する時間はそれほど短縮されるわけではない。考えるためには、どうしてもそれなりの時間が必要だ。\n（中略）\n人間が一つのことをやり遂げるにはどうしても一定の時間がかかる。その時間が技術革新や経験、学習によって、増えた欲望を満たすのに必要な時間以上に短縮されないとしたらどうなるだろうか。当然、潜在的な可能性に基づいて肥大する欲望のうち、実際に満たされるものは一部のみということになる。この場合、やりたいこと、やれるはずのことは数多くあるのに、なかなかそれが実現できない②ジレンマが生じる。\nそうなると、むしろ、できる事柄が少なかったころよりも時間が足りず、忙しく、やりたいことができないという感覚が強くなっているかもしれない。\n（一川誠『大人の時間はなぜ短いのか』による）"
+      }
+    ],
+    "translation": "Dù môi trường có tăng tốc đi nữa, tốc độ dẫn truyền thần kinh hay thời gian xử lý nhận thức tri giác của chúng ta vẫn không thay đổi, từ đó có thể suy đoán rằng số lượng nhiệm vụ nhận thức mà con người có thể làm cùng lúc cũng không thay đổi nhiều. Điều này gợi ý rằng dù có thu thập được nhiều thông tin, có nhiều điều muốn làm và khả năng thực hiện được trên thực tế có tăng lên đi chăng nữa, thì số lượng công việc thực sự làm được cũng chẳng tăng lên là bao.\nTất nhiên, nhờ đổi mới công nghệ, thời gian cần thiết để hoàn thành một việc đã được rút ngắn đáng kể. Bản thân tôi từ khi dùng máy tính cá nhân để viết luận văn, tôi thấy thời gian và công sức bỏ ra cho mỗi bài luận đã giảm đi rất nhiều. Đặc biệt là thời gian ở khâu thủ công như viết sạch lại bản thảo hay vẽ biểu đồ đã giảm đi khá nhiều.\nTuy nhiên nói vậy chứ thời gian cần thiết để tổng hợp mạch triển khai logic khi viết luận văn thì lại không được rút ngắn bao nhiêu. Để suy nghĩ thì dù thế nào vẫn cần một khoảng thời gian tương xứng.\n(Lược)\nĐể con người hoàn thành một việc thì dù thế nào cũng mất một khoảng thời gian nhất định. Nếu khoảng thời gian đó không được rút ngắn bởi đổi mới công nghệ, kinh nghiệm hay học tập vượt quá mức thời gian cần để thỏa mãn những ham muốn đã tăng lên thì sẽ ra sao? Đương nhiên, trong số những ham muốn phình to dựa trên khả năng tiềm ẩn, chỉ có một phần được thỏa mãn trên thực tế. Trong trường hợp này, sẽ nảy sinh tình thế tiến thoái lưỡng nan khi có rất nhiều điều muốn làm và lẽ ra có thể làm được, nhưng mãi vẫn không thể hiện thực hóa.\nKhi đó, ngược lại so với thời trước kia khi số việc làm được còn ít ỏi, ta có lẽ lại càng cảm thấy thiếu thời gian, bận rộn và không làm được điều mình muốn mạnh mẽ hơn.",
+    "questions": [
+      {
+        "id": "n1_2015_12_m9_2-1",
+        "prompt": "①実際にできる事柄の数がそれほど増えるわけではないのはなぜか。",
+        "choices": [
+          "人間は高速化した環境では考える時間があまりないから。",
+          "人間が物事を認知できる速度はあまり変化しないから。",
+          "人間の認知的な能力を超えた課題が増えているから。",
+          "人間に与えられた時間は限られているから。"
+        ],
+        "answer": "人間が物事を認知できる速度はあまり変化しないから。",
+        "explanation": "Đoạn 1 nêu rõ nguyên nhân: '私たちの神経的な伝達速度や知覚認知の処理時間は変化しないことから'."
+      },
+      {
+        "id": "n1_2015_12_m9_2-2",
+        "prompt": "技術革新によって、一つの事柄の完成に要する時間はどうなったか。",
+        "choices": [
+          "質の高さが求められるようになったため、完成までの時間は変わらない。",
+          "考える時間は短縮されないため、完成までの時間は変わらない。",
+          "様々な情報が入手しやすくなり、完成までの時間も短縮された。",
+          "手作業の時間が短縮された分、完成までの時間も短縮された。"
+        ],
+        "answer": "手作業の時間が短縮された分、完成までの時間も短縮された。",
+        "explanation": "Đoạn 2 và 3 cho biết thời gian suy nghĩ không giảm nhiều nhưng thời gian khâu thủ công (手作業) giảm đáng kể nên tổng thời gian hoàn thành một việc đã được rút ngắn ('一つの事柄をやり遂げるまでに要する時間は大いに短縮された')."
+      },
+      {
+        "id": "n1_2015_12_m9_2-3",
+        "prompt": "②ジレンマが生じるとあるが、なぜか。",
+        "choices": [
+          "人間の欲望が増えすぎて、できることとできないことが見極められないから",
+          "人間の欲望は増えたが、欲望を満たすのに必要な時間は短くならないから",
+          "技術革新で作業効率が上がったが、しなければならないことも増えているから",
+          "技術革新の速度が速すぎて、追いつくのが難しくなっているから"
+        ],
+        "answer": "人間の欲望は増えたが、欲望を満たすのに必要な時間は短くならないから",
+        "explanation": "Đoạn 4 giải thích: ham muốn phình to (欲望が増えた), nhưng thời gian để thực hiện một việc không rút ngắn kịp mức tăng của ham muốn (必要な時間は短くならない)."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m9_3",
+    "passages": [
+      {
+        "text": "類人猿（注1）の四足歩行と人間の二足歩行を比べると、時速4kmくらいの速度で歩くと、二足歩行のほうがエネルギー効率がいい。しかも長く歩けば歩くほどエネルギーの節約率が高くなる。すなわち、初期の人類は長い距離をゆっくりした速度で歩く必要性に迫られて、直立二足歩行を採用したと考えられるのだ。これは初期の人類が徐々に熱帯雨林を出ようとしていたこととぴったり符合する（注2）。熱帯雨林の外では果実が散在していて、広い範囲を探し回る必要がある。これを可能にする歩行様式として、二足で歩くことが有利になった可能性がある。\nしかし、長距離を歩くことになると群れの全員がまとまって移動するのは困難になる。子どもや身重（注3）の女性、老人など速い速度で長距離を歩くことがむずかしい仲間がいる。そのため、体力のある男たちが少数のグループを組み、広く歩き回って食物を集め、それを女や子どもたちのもとへ持ち帰っていっしょに食べたのではないかと思われるのだ。これが食物共有仮説である。\nだが、サバンナへ出たサルたちは二足にならなかった。なぜ人間だけがなったのか。それは、サバンナ（注4）へ出たパタスザルやアヌビスヒヒ、マントヒヒたちはオスがメスより格段に大きくなり長い犬歯を発達させて群れの防御をするようになったからである。しかも胃腸の強い彼らは人類ほど広い範囲を歩き回って食物を探す必要はなかった。一方、人類の祖先は男が大きくなるどころか、性差が小さく、犬歯（注5）も縮小して武器としては使えなくなっている。これは人類の男たちが捕食動物と戦うよりも、その目を避けながら食物を探し歩いていたことを物語っている。\n（朝倉敏夫編『火と食』による）\n（注1）類人猿：生物学上、最もヒトに近いサル類\n（注2）符合する：合う\n（注3）身重：妊娠中\n（注4）サバンナ：熱帯地方に見られる草原\n（注5）犬歯：ここでは、特に鋭い歯"
+      }
+    ],
+    "translation": "So sánh dáng đi bốn chân của loài vượn người và dáng đi hai chân của con người, khi đi với vận tốc khoảng 4 km/h thì đi bằng hai chân có hiệu suất năng lượng tốt hơn. Hơn nữa, càng đi lâu thì tỷ lệ tiết kiệm năng lượng càng cao. Nói cách khác, người ta cho rằng loài người sơ khai bị buộc phải đi quãng đường dài với tốc độ chậm nên đã lựa chọn dáng đi thẳng bằng hai chân. Điều này khớp hoàn toàn với việc loài người sơ khai đang dần rời khỏi rừng mưa nhiệt đới. Bên ngoài rừng mưa nhiệt đới, hoa quả mọc rải rác nên cần phải đi tìm kiếm trên phạm vi rộng. Là kiểu di chuyển giúp thực hiện điều này, việc đi bằng hai chân có khả năng đã trở nên có lợi.\nTuy nhiên, khi phải đi đường dài thì cả đàn cùng di chuyển tập trung trở nên khó khăn. Có những thành viên khó đi đường dài với tốc độ nhanh như trẻ em, phụ nữ mang thai, người già. Vì vậy, người ta cho rằng những người đàn ông có thể lực đã lập thành nhóm nhỏ, đi khắp nơi thu thập thức ăn rồi mang về cho phụ nữ và trẻ em cùng ăn. Đây là giả thuyết chia sẻ thức ăn.\nThế nhưng, các loài khỉ bước ra thảo nguyên xavan lại không chuyển sang đi hai chân. Tại sao chỉ có con người? Đó là vì những loài như khỉ Patas, khỉ đầu chó Anubis hay khỉ đầu chó Hamadryas khi ra thảo nguyên, con đực trở nên to lớn hơn hẳn con cái và phát triển răng nanh dài để bảo vệ bầy đàn. Hơn nữa, chúng có hệ tiêu hóa khỏe nên không cần đi tìm thức ăn trên phạm vi rộng như loài người. Ngược lại, tổ tiên loài người chẳng những đàn ông không to lớn lên, mà sự khác biệt giới tính còn nhỏ và răng nanh cũng thu nhỏ lại không dùng làm vũ khí được nữa. Điều này cho thấy đàn ông loài người đã lẩn tránh tầm mắt của thú săn mồi để đi tìm thức ăn hơn là chiến đấu với chúng.",
+    "questions": [
+      {
+        "id": "n1_2015_12_m9_3-1",
+        "prompt": "筆者によると、人類が二足歩行を採用したのはなぜか。",
+        "choices": [
+          "広い範囲を長く歩き続けられるから",
+          "広い範囲を時間をかけずに移動できるから",
+          "遠くまで見渡しながら歩けるから",
+          "必要に応じて速度を変えながら歩けるから"
+        ],
+        "answer": "広い範囲を長く歩き続けられるから",
+        "explanation": "Đoạn 1 giải thích: đi hai chân tiết kiệm năng lượng khi đi đường dài và giúp tìm kiếm thức ăn trên phạm vi rộng ngoài rừng nhiệt đới."
+      },
+      {
+        "id": "n1_2015_12_m9_3-2",
+        "prompt": "群れの行動は、二足歩行によってどのように変化したと考えられるか。",
+        "choices": [
+          "移動が困難な者がグループを組み、ゆっくり食物を探し歩くようになった。",
+          "移動が困難な者を体力のある者が助けながら、共に食物を探すようになった。",
+          "体力のある者のグループができ、その中で食物を共有するようになった。",
+          "体力のある者のグループができ、移動が困難な者に食物を分け与えるようになった。"
+        ],
+        "answer": "体力のある者のグループができ、移動が困難な者に食物を分け与えるようになった。",
+        "explanation": "Đoạn 2 trình bày giả thuyết chia sẻ thức ăn: đàn ông có thể lực lập nhóm đi tìm thức ăn rồi mang về ăn chung với phụ nữ và trẻ em (những người khó đi xa)."
+      },
+      {
+        "id": "n1_2015_12_m9_3-3",
+        "prompt": "人類の祖先について、筆者の考えに合うのはどれか。",
+        "choices": [
+          "男たちが身体をより大きく見せて群れを防御していた。",
+          "男たちが捕食動物との遭遇を避けながら食物を探し回っていた。",
+          "男たちが捕食動物からできるだけ速く逃げて身を守っていた。",
+          "男たちが武器を持って群れを防御しながら食物を探し回っていた。"
+        ],
+        "answer": "男たちが捕食動物との遭遇を避けながら食物を探し回っていた。",
+        "explanation": "Câu cuối đoạn 3 nêu rõ: '人類の男たちが捕食動物と戦うよりも、その目を避けながら食物を探し歩いていたことを物語っている'."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m9_1",
+    "passages": [
+      {
+        "text": "いつでも帰ってこられる場所があると思っていられるのは、ずいぶんと心強いことだと思うんです。別に帰ってこなくてもいい。「帰れるところがある」と思っている人と、そんな場所がない人では、人生の選択肢の数が違う。当たり前ですけれど、「退路のある」人の方が発想がずっと自由になれる。ずっと冒険的になれる。\n親子関係も同じじゃないかと思います。10年ほど前に高校を卒業した娘が東京へ行くときに、ぼくが娘に言ったのは二つだけです。「金なら貸すぞ」と「困ったらいつでも帰っておいで」。親が子どもに向かって言ってあげられる言葉はこれに尽きるん（注1）じゃないでしょうか。泊まるところがなかったら、いつだって君のためのご飯とベッドは用意してあるよ。この言葉だけは親はどんなことがあっても意地でも言い続けないといけないと思うんです。「そんなに甘やかすと自立の妨げになる」と苦言を言う人もいますけれど、ぼくはそれは違うと思う。\n「人間は弱い」というのがぼくの人間観の根本なんです。だから、最優先の仕事はどうやってその弱い人間を慰め、癒し、支援する場を安定的に確保するか、です。（中略）家は、メンバーのポテンシャル（注2）を高めたり、競争に勝つために鍛えたりするための場じゃない。そういう機会なら家の外にいくらでもある。家というのは、外に出て、傷つき、力尽き、壊れてしまったメンバーがその傷を癒して、また外へ出て行く元気を回復するための備えの場であるべきだとぼくは思っています。\n（内田樹『ぼくの住まい論』による）\n（注1）これに尽きる：これしかない\n（注2）ポテンシャル：ここでは、可能性"
+      }
+    ],
+    "translation": "Tôi nghĩ việc có thể tin rằng mình luôn có một nơi để quay về là điều vô cùng vững dạ. Thực ra không cần phải quay về cũng được. Giữa người nghĩ 'mình có nơi để về' và người không có chốn nào như thế, số lượng lựa chọn trong đời khác hẳn nhau. Điều hiển nhiên là người 'có đường lui' thì tư duy sẽ tự do hơn nhiều, và dám phiêu lưu hơn nhiều.\nQuan hệ cha mẹ và con cái tôi nghĩ cũng vậy thôi. Khoảng 10 năm trước, khi cô con gái vừa tốt nghiệp cấp ba lên Tokyo, tôi chỉ nói với con đúng hai điều: 'Tiền thì bố cho vay nhé' và 'Khi nào gặp khó khăn thì cứ về nhà bất cứ lúc nào'. Lời mà cha mẹ có thể nói với con cái chẳng phải chỉ gói gọn ở chừng đó thôi sao? Nếu không có chỗ trọ, lúc nào cơm và giường cho con cũng được chuẩn bị sẵn sàng. Riêng lời này thì dù có chuyện gì xảy ra, cha mẹ cũng phải cố chấp mà nói mãi không thôi. Cũng có người chê trách rằng 'Nuông chiều thế sẽ cản trở tính tự lập', nhưng tôi nghĩ không phải vậy.\n'Con người vốn yếu đuối' là nền tảng trong nhân sinh quan của tôi. Vì thế, công việc ưu tiên hàng đầu là làm sao bảo đảm một cách ổn định nơi để an ủi, chữa lành và hỗ trợ con người yếu đuối ấy. (Lược) Nhà không phải là nơi để nâng cao tiềm năng của các thành viên hay rèn luyện để chiến thắng trong cạnh tranh. Những cơ hội như thế ở bên ngoài nhà có thiếu gì đâu. Tôi cho rằng nhà phải là nơi dự phòng để các thành viên khi ra ngoài bị tổn thương, kiệt sức, gục ngã có thể quay về chữa lành vết thương và hồi phục sinh lực để lại bước ra ngoài một lần nữa.",
+    "questions": [
+      {
+        "id": "n1_2016_07_m9_1-1",
+        "prompt": "「帰れるところがある」と思っている人について、筆者はどのように述べているか。",
+        "choices": [
+          "人生の選択肢に迷わない。",
+          "人生の可能性が広がる。",
+          "自分に自信が持てる。",
+          "将来に不安を感じない。"
+        ],
+        "answer": "人生の可能性が広がる。",
+        "explanation": "Đoạn 1 nêu rõ người có nơi để về thì số lượng lựa chọn trong đời khác hẳn ('人生の選択肢の数が違う'), tư duy tự do và dám phiêu lưu hơn (mở rộng khả năng cuộc sống)."
+      },
+      {
+        "id": "n1_2016_07_m9_1-2",
+        "prompt": "筆者は親が子どものためにどうすればよいと考えているか。",
+        "choices": [
+          "いつでも助けてあげられることを伝える。",
+          "「人間は弱い」ということを教える。",
+          "自立の妨げになることをしない。",
+          "将来お金に困らないようにする。"
+        ],
+        "answer": "いつでも助けてあげられることを伝える。",
+        "explanation": "Đoạn 2 nhấn mạnh cha mẹ phải luôn nói với con rằng lúc nào cũng có thể cho vay tiền và sẵn sàng đón con về bất cứ lúc nào gặp khó khăn."
+      },
+      {
+        "id": "n1_2016_07_m9_1-3",
+        "prompt": "筆者は、家はどのような場であるべきだと考えているか。",
+        "choices": [
+          "競争に勝つためにさらに自信をつける場",
+          "社会で自立するための能力を身につける場",
+          "どんなときでも、穏やかな気持ちになれる場",
+          "つらくなったときでも、活力を取り戻せる場"
+        ],
+        "answer": "つらくなったときでも、活力を取り戻せる場",
+        "explanation": "Câu cuối đoạn 3 định nghĩa nhà là nơi để thành viên bị tổn thương, kiệt sức chữa lành vết thương và hồi phục sinh lực ('元気を回復するための備えの場')."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m9_2",
+    "passages": [
+      {
+        "text": "何であれ、一個の製品を完璧に仕上げるのに要求される技能は、たいへんなものです。そんな芸当（注1）が可能な職人の数は限られていることでしょう。作り出せる製品の数も、自然と限られています。ところが、作業工程を細分化してみますと、個々の工程は意外に単純だったりします。より単純な、一つひとつの工程であれば、きちんとこなせる職人の数は、製品をまるごと作れる職人の数に比べて、ずっと多くなるでしょう。また、未熟練だった職人が腕を上げる（注2）のも、より単純な一工程に限定しての話であれば、ずっと容易です。作業の細分化と役割分担、つまり分業化は、確かに①生産性を向上させるものなのです。\n一個の経済に属するということは、その経済に属する他の人たちと分業関係を取り結ぶことを意味します。あなたの仕事も、同じ日本に住んでいる面識もない誰かの仕事も、②同じ分業の網の目に属しているのです。今では分業関係は世界全体に広がっていますから、あなたがした仕事が、地球の裏側にいる誰かのした仕事と組み合わさっているということも、さらにあります。そして、分業の網の目が全世界に広がり、たとえば一個の工業製品を生産するために、構想からデザイン、原型の製作、部品の製造、組み立てといったさまざまな作業が全世界に広がっている現代は、確かに人類史上最も豊かな時代なのです。\n（徳川家広『自分を守る経済学』による）\n（注1）芸当：普通の人にはまねのできない技\n（注2）腕を上げる：技術を上達させる"
+      }
+    ],
+    "translation": "Bất kể là thứ gì, kỹ năng đòi hỏi để hoàn thiện trọn vẹn một sản phẩm đều rất ghê gớm. Số lượng người thợ có khả năng làm được kỳ công đó hẳn rất hạn chế. Số lượng sản phẩm tạo ra được theo đó cũng tự nhiên bị giới hạn. Thế nhưng, khi thử chia nhỏ quy trình làm việc ra thì từng công đoạn riêng lẻ lại đơn giản đến bất ngờ. Nếu là từng công đoạn đơn giản hơn, số lượng thợ có thể đảm đương chỉn chu hẳn sẽ đông hơn nhiều so với số thợ làm được trọn vẹn cả sản phẩm. Ngoài ra, việc người thợ chưa lành nghề nâng cao tay nghề cũng dễ dàng hơn nhiều nếu chỉ giới hạn trong một công đoạn đơn giản. Việc chia nhỏ công việc và phân chia vai trò – tức là chuyên môn hóa phân công lao động – quả thực giúp nâng cao năng suất.\nThuộc về một nền kinh tế có nghĩa là thiết lập mối quan hệ phân công lao động với những người khác cùng thuộc nền kinh tế đó. Công việc của bạn, cũng như công việc của một người xa lạ không quen biết sống cùng ở Nhật Bản, đều nằm trong cùng một mạng lưới phân công lao động. Hiện nay quan hệ phân công lao động đã mở rộng ra toàn thế giới, nên thậm chí còn có chuyện công việc bạn làm được kết hợp với công việc của một ai đó ở nửa bên kia trái đất. Và thời đại ngày nay – khi mạng lưới phân công lao động lan rộng khắp toàn cầu, chẳng hạn để sản xuất một sản phẩm công nghiệp thì đủ mọi công đoạn từ lên ý tưởng, thiết kế, chế tạo mẫu, sản xuất linh kiện đến lắp ráp được trải rộng khắp thế giới – quả thực là thời đại trù phú nhất trong lịch sử nhân loại.",
+    "questions": [
+      {
+        "id": "n1_2016_07_m9_2-1",
+        "prompt": "①生産性を向上させるとあるが、なぜか。",
+        "choices": [
+          "作業工程が細分化されると、一つひとつの作業が速くなるから",
+          "作業工程が細分化されると、職人でなくてもできるから",
+          "一工程であれば、仕上げられる職人の数が増えるから",
+          "一工程であれば、どんな職人でもできるから"
+        ],
+        "answer": "一工程であれば、仕上げられる職人の数が増えるから",
+        "explanation": "Đoạn 1 giải thích: từng công đoạn đơn giản thì số thợ làm được nhiều hơn hẳn ('きちんとこなせる職人の数は…ずっと多くなる'), và thợ mới cũng dễ nâng cao tay nghề hơn."
+      },
+      {
+        "id": "n1_2016_07_m9_2-2",
+        "prompt": "②同じ分業の網の目に属しているとは、どのようなことを意味しているか。",
+        "choices": [
+          "一連の作業工程の中の一つの役割を担っているということ",
+          "作業工程が細分化されて分業関係が多様であるということ",
+          "誰もがどの工程でもこなせる状態にあるということ",
+          "同じ工程を分担している人が数多くいるということ"
+        ],
+        "answer": "一連の作業工程の中の一つの役割を担っているということ",
+        "explanation": "Đoạn 2 giải thích mọi người trong nền kinh tế đều thiết lập quan hệ phân công lao động với nhau, công việc của mỗi người kết hợp với người khác như các mắt xích trong một quy trình chung."
+      },
+      {
+        "id": "n1_2016_07_m9_2-3",
+        "prompt": "筆者は現代をどのような時代だと考えているか。",
+        "choices": [
+          "世界全体に熟練した職人の技術が広められている。",
+          "世界全体の分業関係で経済が成り立っている。",
+          "世界中で工業製品の品質が高くなっている。",
+          "世界のすべての国で分業が重視されている。"
+        ],
+        "answer": "世界全体の分業関係で経済が成り立っている。",
+        "explanation": "Đoạn 2 nêu rõ mạng lưới phân công lao động đã mở rộng ra toàn cầu ('分業の網の目が全世界に広がり'), các công đoạn sản xuất trải rộng khắp thế giới."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m9_3",
+    "passages": [
+      {
+        "text": "以下は、長年インタビューを仕事にしている人が書いた文章である。\n何かと取材しつくされたような今の時代にも、乗った電車で横に座った、ぐらいの近くにいる普通の人たちの辿った過去、精神的な道のりを取材することには①可能性が残されている。これは幸福な感触だった。普通の人に対して、話題の人物と同じような方法でなるべく丁寧に話をうかがってみたけれど（そのうちの一部分は、これはある職業における普通の人たちへのインタビューとして、昨年発表した拙著『善き書店員』という本にまとめた）。特殊な人物の発言よりむしろそんな普通の人たちの実感こそ、数十年後に振り返れば時代の証言にも聞こえるのではと思うようになっていった。②有意義な取材が開拓されきったような空白の時代に、特別で極端な物語はもういいやという状況で隙間を見つけようとして、そこら辺にごろんと転がっている声の実りにたまたま気づかされたわけだ。\n過去は、文句の言えない形で③「これだ」と見せられるようなものではない。映像などで記録されていてさえ、人物の内面で起きた心の大事件みたいなものは捉えられなかったりもする。解釈は変化するから、同じ出来事への同じ人物の談話も十年前と今でかなり異なることもよくあり、つまり過去は人物の内面で揺れ動き続けていて、形を持たない怪物のようでもある。過去の解釈は、本人が切実に感じているからこそ人生に陰影を与えるため、主観の記憶の何が真実かさえも重要ではない場面がある。有名無名を問わず、さまざまな方に取材で話をうかがううちに、この過去という確固たる形を持たず動き続ける怪物にこそ人間は振り回されたり、あるいは歩き続けていくための滋養（注）をもらったりするようだな、と思うようになっていった。\n（木村俊介『暮しの手帖』2014年6-7月号による）\n（注）滋養：ここでは、力"
+      }
+    ],
+    "translation": "Dưới đây là bài viết của một người có nhiều năm làm nghề phỏng vấn.\nNgay cả trong thời đại ngày nay khi dường như đề tài nào cũng đã bị khai thác cạn kiệt, việc phỏng vấn về quá khứ và chặng đường tinh thần mà những con người bình thường – ở ngay gần như kiểu người ngồi cạnh trên chuyến tàu ta đi – đã trải qua vẫn còn ẩn chứa nhiều tiềm năng. Đây là một cảm nhận đầy hạnh phúc. Tôi đã thử lắng nghe câu chuyện của những người bình thường một cách trân trọng hết mức bằng phương pháp tương tự như với nhân vật nổi tiếng (một phần trong số đó tôi đã tập hợp thành cuốn sách 'Những người bán sách tốt bụng' xuất bản năm ngoái dưới dạng phỏng vấn những người bình thường trong một nghề nghiệp nhất định). Tôi dần nghĩ rằng chính cảm nhận thực tế của những người bình thường như thế, chứ không phải phát ngôn của những nhân vật đặc biệt, khi nhìn lại sau vài chục năm nữa có khi lại nghe như chứng ngôn của thời đại. Trong thời kỳ trống rỗng khi những đề tài phỏng vấn ý nghĩa dường như đã bị khai phá hết, giữa tình cảnh chán ngấy những câu chuyện đặc biệt và cực đoan, khi cố tìm một khe hở thì tôi tình cờ nhận ra thành quả của những tiếng nói đang lăn lóc ngay xung quanh mình.\nQuá khứ không phải là thứ có thể trưng ra một cách không thể chối cãi rằng 'chính là cái này đây'. Ngay cả khi được ghi lại bằng hình ảnh, những biến cố lớn trong tâm hồn diễn ra bên trong nội tâm nhân vật đôi khi cũng chẳng thể nắm bắt được. Vì cách lý giải luôn thay đổi, nên lời kể của cùng một người về cùng một sự kiện giữa mười năm trước và hiện tại khác hẳn nhau là chuyện rất thường tình; nói cách khác, quá khứ cứ luôn dao động bên trong nội tâm con người và giống như một con quái vật vô hình. Cách lý giải quá khứ chính vì được bản thân người đó cảm nhận một cách thiết tha nên mới tạo nên chiều sâu cho cuộc đời, bởi vậy có những trường hợp ngay cả việc đâu là sự thật trong ký ức chủ quan cũng không còn quan trọng nữa. Trong quá trình phỏng vấn đủ mọi người bất kể nổi tiếng hay vô danh, tôi dần nghĩ rằng chính con quái vật mang tên quá khứ không có hình hài cố định và luôn chuyển động này mới là thứ khiến con người bị quay cuồng, hoặc ngược lại ban cho con người nguồn dưỡng chất để tiếp tục bước đi.",
+    "questions": [
+      {
+        "id": "n1_2016_07_m9_3-1",
+        "prompt": "①可能性とはどのようなことか。",
+        "choices": [
+          "普通の人のほうが、丁寧に取材に応じてくれること",
+          "普通の人の実感に、取材すべきものを見いだせること",
+          "普通の人への取材では、共感できる話を聞けること",
+          "普通の人への取材のほうが、幸福な時間に感じられること"
+        ],
+        "answer": "普通の人の実感に、取材すべきものを見いだせること",
+        "explanation": "Đoạn 1 cho biết cảm nhận thực tế của người bình thường có giá trị như chứng ngôn thời đại, là thành quả tiếng nói ngay xung quanh đáng để khai thác phỏng vấn."
+      },
+      {
+        "id": "n1_2016_07_m9_3-2",
+        "prompt": "②有意義な取材とはどのようなものだったか。",
+        "choices": [
+          "普通の人から時代の証言になるような話を聞く。",
+          "普通の人から数多くの普通の話を聞く。",
+          "話題の人物から日常の何げない話を聞く。",
+          "特別な人から特別な話を聞く。"
+        ],
+        "answer": "特別な人から特別な話を聞く。",
+        "explanation": "Đọc kỹ ngữ cảnh câu có ②: '②有意義な取材が開拓されきったような空白の時代に、特別で極端な物語はもういいやという状況で隙間を見つけようとして' -> ②有意義な取材 ở đây chỉ những đề tài phỏng vấn kiểu cũ đã bị khai phá hết (tức là nghe chuyện đặc biệt từ người đặc biệt), đối lập với hướng đi mới là phỏng vấn người bình thường."
+      },
+      {
+        "id": "n1_2016_07_m9_3-3",
+        "prompt": "過去は③「これだ」と見せられるようなものではないとあるが、なぜか。",
+        "choices": [
+          "過去は心の中で形を変えていくものだから",
+          "過去はあまりに多くの出来事を含んでいるから",
+          "過去の記録は過去の一部でしかないから",
+          "過去の記録は徐々に薄れていくものだから"
+        ],
+        "answer": "過去は心の中で形を変えていくものだから",
+        "explanation": "Đoạn 2 giải thích: cách lý giải thay đổi, quá khứ cứ dao động trong nội tâm và giống như con quái vật không có hình hài cố định ('人物の内面で揺れ動き続けていて、形を持たない怪物のようでもある')."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m9_1",
+    "passages": [
+      {
+        "text": "人に従順な飼い犬は、もともとオオカミの仲間を飼い馴らしたものである。（中略）ところが、「人間がオオカミを飼い馴らした」という話には謎が多い。犬が人間と暮らすようになったのは、15000年ほど前の旧石器時代のことであると推測されている。当時の人類にとって、肉食獣は恐れるべき敵であった。そんな恐ろしい肉食獣を飼い馴らすという発想を当時の人類が持ち得たのだろうか。しかも犬を飼うということは、犬にエサをやらなければならない。わずかな食糧で暮らしていた人類に、犬を飼うほどの余裕があったのだろうか。また当時の人類は犬がいなくても、狩りをすることができた。犬を必要とする理由はなかったのである。\n最近の研究では、人間が犬を必要としたのではなく、犬の方から人間を求めて寄り添ってきたと考えられている。犬の祖先となったとされる弱いオオカミたちは、群れの中での順位が低く、食べ物も十分ではない。そこで、人間に近づき、食べ残しをあさるようになったのではないかと考えられているのである。\n弱いオオカミだけでは、狩りをすることができないが、人間の手助けをすることはできる。そして、やがて人間と犬とが共に狩りをするようになったと推察されている。こう考えると、当時、自然界の中で強い存在となりつつあった人間に寄り添うことは、犬にとって得なことが多かった。つまり、人間が犬を利用したのではなく、犬が人間を利用したかもしれないのである。\n（稲垣栄洋『弱者の戦略』による）"
+      }
+    ],
+    "translation": "Loài chó nhà ngoan ngoãn phục tùng con người vốn dĩ được thuần hóa từ họ hàng của loài sói. (Lược) Thế nhưng, câu chuyện 'con người đã thuần hóa loài sói' ẩn chứa rất nhiều điều bí ẩn. Người ta suy đoán rằng chó bắt đầu sống cùng con người vào thời kỳ đồ đá cũ khoảng 15.000 năm trước. Đối với loài người thời bấy giờ, thú ăn thịt là kẻ thù đáng sợ. Liệu loài người thời đó có thể nảy ra ý tưởng thuần hóa một loài thú ăn thịt đáng sợ như vậy hay không? Hơn nữa, nuôi chó đồng nghĩa với việc phải cho chó ăn. Loài người vốn sống bằng lượng lương thực ít ỏi liệu có dư dả đến mức nuôi được chó không? Ngoài ra, loài người thời đó không cần chó vẫn có thể săn bắn được. Họ chẳng có lý do gì để cần đến chó cả.\nTrong các nghiên cứu gần đây, người ta cho rằng không phải con người cần chó, mà chính phía chó đã tìm đến và nương tựa vào con người. Những con sói yếu ớt được cho là tổ tiên của loài chó có thứ bậc thấp trong bầy đàn và không có đủ thức ăn. Vì thế, người ta cho rằng chúng đã lại gần con người và bới tìm thức ăn thừa.\nChỉ riêng những con sói yếu ớt thì không thể tự săn mồi, nhưng chúng có thể hỗ trợ con người. Và người ta suy luận rằng chẳng bao lâu sau, con người và chó đã bắt đầu cùng nhau đi săn. Nghĩ như vậy thì việc nương tựa vào con người – loài đang dần trở thành kẻ mạnh trong tự nhiên thời bấy giờ – mang lại rất nhiều cái lợi cho chó. Nói cách khác, không phải con người đã lợi dụng chó, mà có khi chính chó đã lợi dụng con người.",
+    "questions": [
+      {
+        "id": "n1_2016_12_m9_1-1",
+        "prompt": "謎が多いとあるが、謎に合うのはどれか。",
+        "choices": [
+          "犬ではなくオオカミを飼おうとしたこと",
+          "オオカミを肉食獣だと思わなかったこと",
+          "恐ろしいオオカミを飼って利用しようと考えたこと",
+          "狩りの邪魔になるのに恐ろしいオオカミを飼おうとしたこと"
+        ],
+        "answer": "恐ろしいオオカミを飼って利用しようと考えたこと",
+        "explanation": "Đoạn 1 đặt câu hỏi nghi vấn: thú ăn thịt là kẻ thù đáng sợ, làm sao con người thời đó lại nảy ra ý tưởng thuần hóa loài thú ăn thịt đáng sợ ấy trong khi không thiếu khả năng săn bắn."
+      },
+      {
+        "id": "n1_2016_12_m9_1-2",
+        "prompt": "筆者によると、どのようなオオカミが犬の祖先だと考えられるか。",
+        "choices": [
+          "人間から頼りにされたオオカミ",
+          "狩りの上手なオオカミ",
+          "群れから追い出されたオオカミ",
+          "群れの中で下位のオオカミ"
+        ],
+        "answer": "群れの中で下位のオオカミ",
+        "explanation": "Đoạn 2 viết rõ: '犬の祖先となったとされる弱いオオカミたちは、群れの中での順位が低く' (những con sói yếu có thứ bậc thấp trong bầy đàn)."
+      },
+      {
+        "id": "n1_2016_12_m9_1-3",
+        "prompt": "犬の祖先が人間と暮らすようになったきっかけについて、筆者はどのように考えているか。",
+        "choices": [
+          "人間を利用して仲間からの危険を避けようとした。",
+          "人間に近づいて食糧を得ようとした。",
+          "人間が狩りの手助けをさせた。",
+          "人間がエサを与えた。"
+        ],
+        "answer": "人間に近づいて食糧を得ようとした。",
+        "explanation": "Đoạn 2 nêu: vì không đủ thức ăn nên chúng lại gần con người để kiếm thức ăn thừa ('人間に近づき、食べ残しをあさるようになった')."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m9_2",
+    "passages": [
+      {
+        "text": "子どもはこれから自分は大人になっていくのだから、自分はどうなるのだろうとそれは一生懸命に大人を観察している。その大人に魅力を感じれば、あんなふうになりたいと思うかもしれない。ほんのちょっとチャーミングなところを認めて、ああ失敗しても、どじ（注1）ばかりでもいいんだと思えることもあるかもしれない。あるいは、僕はあんな大人にはならないだろうけれど、あんなふうにするのもすてきだなと感じることもあるに違いない。とにかく子どもは、①そんなふうに常に大人を見ているのである。\n（中略）\nこどもはやがて大人になる。その大人に魅力がなかったら、それは自分に明日がないと言われているのと同じことだ。大人になってもつまらなそうだ。楽しいことがなさそうだと感じたら、君の未来はこの程度のものだと突き付けられているのと変わらない。②これほど子どもにとって不幸なことはない。\n大人はいつも子供に見つめられている、こどもが自分を観察しているということを自覚していなければいけないと思う。わが身をつくろって、いいかっこするのではない。正直に失敗するのなら、こどもより上手に失敗してみせよう、傷つくなら子供より上手に傷ついてみせよう。人生の先輩としてというより、現役の子供に対してベテランの子供として、ベテランらしいところを見せてやろうじゃないか。そういう気概の（注2）大人がたくさんいれば、子供たちはきっと大人の世界に魅力を見いだすに違いない。それが幸福なこどもの将来につながるのだと思う。\n（大林信彦『父の失恋 娘の結婚―べそっかき幸福そうな顔』による）\n（注1）どじ：うっかりした失敗\n（注2）気概の：ここでは、強い気持ちを持った"
+      }
+    ],
+    "translation": "Trẻ em vì sau này sẽ trở thành người lớn nên chúng quan sát người lớn vô cùng chăm chú để xem bản thân mình rồi sẽ ra sao. Nếu cảm thấy sức hút ở người lớn ấy, có lẽ chúng sẽ muốn trở thành người như thế. Khi nhận ra một chút nét duyên dáng đáng yêu nào đó, có khi chúng lại nghĩ 'À, hóa ra thất bại hay cứ hậu đậu suốt cũng chẳng sao'. Hoặc chắc chắn cũng có lúc chúng cảm thấy 'Dù mình sẽ không trở thành người lớn như thế, nhưng làm như vậy cũng thật tuyệt'. Dù sao đi nữa, trẻ em lúc nào cũng nhìn người lớn theo cách như vậy.\n(Lược)\nTrẻ em rồi sẽ trở thành người lớn. Nếu người lớn đó không có sức hút, thì điều đó cũng giống như bị bảo rằng mình không có ngày mai vậy. Nếu chúng cảm thấy lớn lên rồi cũng thật nhàm chán, chẳng có gì vui vẻ, thì chẳng khác nào bị dí vào mặt câu nói 'tương lai của cậu chỉ đến mức này thôi'. Không có gì bất hạnh đối với trẻ em bằng điều này.\nTôi nghĩ người lớn phải luôn ý thức rằng mình đang bị trẻ em dõi theo, đang bị trẻ em quan sát. Không phải là tô vẽ bản thân để ra vẻ oách đâu. Nếu thất bại một cách thẳng thắn thì hãy thử thất bại khéo léo hơn trẻ con xem, nếu tổn thương thì hãy thử tổn thương bản lĩnh hơn trẻ con xem. Thay vì với tư cách tiền bối của cuộc đời, hãy với tư cách một 'đứa trẻ lão luyện' đối với những 'đứa trẻ đương nhiệm' mà cho chúng thấy phong thái của kẻ lão luyện đi nào. Nếu có nhiều người lớn mang khí phách như vậy, chắc chắn lũ trẻ sẽ tìm thấy sức hút ở thế giới người lớn. Tôi tin điều đó sẽ dẫn tới tương lai hạnh phúc cho trẻ thơ.",
+    "questions": [
+      {
+        "id": "n1_2016_12_m9_2-1",
+        "prompt": "①そんなふうにとあるが、子供はどんなふうに大人を見ているのか。",
+        "choices": [
+          "早く大人になりたいと思っている。",
+          "大人の姿から魅力的な部分を探している。",
+          "自分が失敗したときどうするか考えている。",
+          "あんな大人にはなりたくないと思っている。"
+        ],
+        "answer": "大人の姿から魅力的な部分を探している。",
+        "explanation": "Đoạn 1 mô tả trẻ em quan sát người lớn để tìm kiếm nét hấp dẫn, duyên dáng, hay những cách làm tuyệt vời ở họ."
+      },
+      {
+        "id": "n1_2016_12_m9_2-2",
+        "prompt": "②これほど子どもにとって不幸なことはないとあるが、何が不幸なのか。",
+        "choices": [
+          "大人を見ても未来の自分に希望が持てないこと",
+          "大人を見てもすてきな大人になる自信が持てないこと",
+          "大人を見ても今何をしておけばいいか分からないこと",
+          "大人を見ても将来自分のしたいことが見つからないこと"
+        ],
+        "answer": "大人を見ても未来の自分に希望が持てないこと",
+        "explanation": "Đoạn 2 giải thích nếu người lớn không có sức hút, trẻ sẽ thấy lớn lên thật chán và giống như bị bảo rằng mình không có ngày mai ('自分に明日がないと言われているのと同じこと')."
+      },
+      {
+        "id": "n1_2016_12_m9_2-3",
+        "prompt": "筆者が大人に対して伝えたいことは何か。",
+        "choices": [
+          "人生の先輩らしく、いつもかっこいい大人でいよう。",
+          "ベテランの子どもとして、子どもを幸福な将来へ導いてあげよう。",
+          "子どもたちに、大人の魅力的な世界を教えよう。",
+          "子どもたちに、ベテランの子どもとしての行いを示そう。"
+        ],
+        "answer": "子どもたちに、ベテランの子どもとしての行いを示そう。",
+        "explanation": "Đoạn 3 kêu gọi người lớn hãy thể hiện phong thái của 'đứa trẻ lão luyện' ('ベテランの子供として、ベテランらしいところを見せてやろうじゃないか') trong cách đối diện với thất bại và tổn thương."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m9_3",
+    "passages": [
+      {
+        "text": "科学記者を始めた20年ほど前、記者の訪問を歓迎しない科学者は、けっして珍しくなかった。「新聞記者との付き合いには何のメリットもなく、時間の無駄。記者と親しい科学者は、同僚からうさんくさい目で見られる。真理の探究に没頭する科学者が、記者なんていう世俗を相手にしては沽券（注1）にかかわる」というわけだ。それが今は、まったく違う。科学者も、研究に税金を使うからには自分の仕事を積極的に世間に説明するのが当然だとみなされ、大学や研究所はメディア戦略を練るまでになった。変われば変わるものだ。（中略）\n科学者側の広報が巧みになればなるほど、科学ジャーナリズムは科学者集団のたんなる宣伝係で仕事をした気になってしまう恐れがある。\n「サイエンス」や英国の「ネイチャー」に載る科学者の論文を、どの新聞も毎週のように記事にして紹介している。その多くが、これらの論文誌の巧みな広報資料や研究者の記者発表をもとにしているのだが、これなどまさに、何を社会に伝えるかは自分で決めるというジャーナリズムの要（注2）を、科学者集団側になかば預けてしまっているのではないか。\n自分でネタ探しをするよりも、このほうがたしかに効率的なのだ。\n米国の科学ジャーナリズム教科書には、科学者たちはマスメディアを自分たちの広報機関のようにとらえるものだと書いてある。科学ジャーナリズムは、広報戦略に長けてきた（注3）科学者たちとどう付き合っていくべきか。その哲学と戦略を、こちら側も改めて肝に銘じて（注4）おかなければならない時代になった。\n（YOMIURI ONLINE 2010年3月7日取得による）\n（注1）沽券にかかわる：体面を損ねる\n（注2）要：最も大切な部分\n（注3）長けてきた：上手になってきた\n（注4）肝に銘じて：忘れないように心にしっかりととどめて"
+      }
+    ],
+    "translation": "Khoảng 20 năm trước khi tôi mới bắt đầu làm phóng viên khoa học, những nhà khoa học không hoan nghênh sự ghé thăm của phóng viên chẳng hề hiếm gặp. Họ cho rằng 'Qua lại với phóng viên báo chí chẳng có lợi ích gì, chỉ tổ lãng phí thời gian. Nhà khoa học thân thiết với phóng viên sẽ bị đồng nghiệp nhìn bằng ánh mắt nghi ngại. Nhà khoa học đắm mình trong việc truy tìm chân lý mà đi tiếp xúc với hạng thế tục như phóng viên thì mất hết thể diện'. Thế mà bây giờ lại hoàn toàn khác. Các nhà khoa học cũng bị xem là đương nhiên phải tích cực giải thích công việc của mình cho xã hội vì nghiên cứu sử dụng tiền thuế, và các trường đại học hay viện nghiên cứu thậm chí còn vạch ra chiến lược truyền thông. Thay đổi thật là chóng mặt. (Lược)\nHoạt động quảng bá từ phía các nhà khoa học càng khéo léo bao nhiêu, báo chí khoa học càng có nguy cơ ảo tưởng rằng mình đã hoàn thành công việc khi chỉ làm chân tuyên truyền đơn thuần cho giới khoa học.\nCác bài luận văn của nhà khoa học đăng trên tạp chí 'Science' hay 'Nature' của Anh tuần nào cũng được hầu hết các tờ báo viết thành bài giới thiệu. Phần lớn trong số đó dựa trên tài liệu quảng bá khéo léo của các tạp chí khoa học này hoặc thông cáo báo chí của nhà nghiên cứu; điều này chẳng phải chính là việc báo chí đã giao phó một nửa cốt lõi của mình – quyền tự quyết định sẽ truyền đạt điều gì tới xã hội – cho phía giới khoa học hay sao?\nSo với việc tự đi tìm kiếm đề tài, cách này quả thực hiệu quả hơn.\nTrong sách giáo khoa về báo chí khoa học của Mỹ có viết rằng các nhà khoa học thường coi truyền thông đại chúng như cơ quan quảng bá của riêng họ. Báo chí khoa học nên ứng xử thế nào với các nhà khoa học ngày càng lão luyện trong chiến lược truyền thông? Đã đến thời đại mà phía chúng ta cũng phải khắc cốt ghi tâm lại triết lý và chiến lược đó.",
+    "questions": [
+      {
+        "id": "n1_2016_12_m9_3-1",
+        "prompt": "変われば変わるものだとあるが、科学者はどのように変わったのか。",
+        "choices": [
+          "以前は記者を世俗的だと見ていたが、現在はメディアを信頼するようになった",
+          "以前は記者と距離を置いていたが、現在は積極的にメディアとかかわるようになった",
+          "以前は同僚の目を気にしていたが、現在は記者の目をより気にするようになった",
+          "以前は自らメディア戦略を練っていたが、現在は記者の力を借りるようになった"
+        ],
+        "answer": "以前は記者と距離を置いていたが、現在は積極的にメディアとかかわるようになった",
+        "explanation": "Đoạn 1 đối chiếu rõ: trước kia không hoan nghênh phóng viên (giữ khoảng cách), còn nay chủ động giải thích và lập chiến lược truyền thông (tích cực gắn kết với truyền thông)."
+      },
+      {
+        "id": "n1_2016_12_m9_3-2",
+        "prompt": "科学者との関係で、今のジャーナリズムにはどのような問題があるか。",
+        "choices": [
+          "科学者が望む論文を記事にしていない。",
+          "科学者が十分満足できる広報をしていない。",
+          "科学者から提供された情報をそのまま伝えている。",
+          "科学者から提供された情報を十分理解せずに報じている。"
+        ],
+        "answer": "科学者から提供された情報をそのまま伝えている。",
+        "explanation": "Đoạn 2 và 3 chỉ trích báo chí đang trở thành '宣伝係' (nhân viên tuyên truyền), viết bài dựa theo tài liệu quảng bá và thông cáo báo chí của giới khoa học."
+      },
+      {
+        "id": "n1_2016_12_m9_3-3",
+        "prompt": "この文章で筆者が最も言いたいことは何か。",
+        "choices": [
+          "科学者は、科学ジャーナリズムの立場をもっと理解すべきである。",
+          "科学者は、科学ジャーナリズムとの関係のあり方を改めて見直すべきである。",
+          "科学ジャーナリズムは、報道内容の決定にあたって主体的であるべきだ。",
+          "科学ジャーナリズムは、科学の価値を正しく認めてもらえるよう努めるべきだ。"
+        ],
+        "answer": "科学ジャーナリズムは、報道内容の決定にあたって主体的であるべきだ。",
+        "explanation": "Tác giả nhấn mạnh quyền tự quyết định truyền đạt gì tới xã hội ('何を社会に伝えるかは自分で決める') là cốt lõi của báo chí và kêu gọi báo chí phải giữ vững triết lý, chiến lược chủ động của mình."
+      }
+    ],
+    "level": "N1"
   }
 ]

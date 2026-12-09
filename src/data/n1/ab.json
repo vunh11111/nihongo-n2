@@ -268,5 +268,333 @@
       }
     ],
     "level": "N1"
+  },
+  {
+    "id": "n1_2013_07_m11",
+    "passages": [
+      {
+        "label": "A",
+        "text": "現代の若者向けのファッションは、かつての一流デザイナー主導とは異なり、消費者自らの感性で選択するものに変わってきている。\nある衣料専門店では、客の目線に近い若い店員に好きな服をデザインさせて、これまでにない若者向けのファッションを形にしてきた。店内にはいろいろなバリエーションを楽しみたいという客の要望に応えられるように、あらゆるタイプの商品が置かれている。また、一対一で接客することを基本としているため、売り場には多くの店員がいる。悩んでいる客には一時間以上対応することもある。この丁寧さのおかげで、客は喜んで買い物をして、何度も足を運ぶ客となっていく。このような努力を重ねた結果、売り上げを確実に伸ばし、現在ではトップクラスの専門店となっている。"
+      },
+      {
+        "label": "B",
+        "text": "店はがらがらなのに、長期間増収を続けている大手衣料品店がある。\nどの店舗も広々としていて、店内が客で混雑することはない。通路もショッピングカートが楽々とすれちがえるほど広く、カートを止めて商品を見ていても邪魔にならない。子供連れでも他の客に気を遣うこともなく買い物ができる。ある店舗が混雑するようになると、近くに新店舗を作ってしまうというのだから、驚きだ。\n店には多種多様な商品があり、それらはすべてハンガーで壁一面につり下げられている。客は、一目で欲しいものが見つけ出せるので、無駄な時間を費やすことなく買い物を済ませられる。このような経営スタイルが好評で顧客満足度が高く、増収につながっているのだ。"
+      }
+    ],
+    "translation": "A:\nThời trang dành cho giới trẻ hiện đại, khác với thời kỳ trước đây do các nhà thiết kế hàng đầu dẫn dắt, đang chuyển sang việc người tiêu dùng tự lựa chọn bằng cảm quan của chính mình.\nTại một cửa hàng chuyên doanh quần áo nọ, họ cho các nhân viên trẻ có góc nhìn gần với khách hàng tự thiết kế những bộ trang phục mình thích, tạo nên kiểu thời trang dành cho giới trẻ chưa từng có trước đây. Trong cửa hàng bày bán đủ mọi loại sản phẩm để đáp ứng nhu cầu của những khách hàng muốn tận hưởng sự đa dạng. Ngoài ra, vì lấy việc tiếp khách một kèm một làm cơ bản nên tại khu vực bán hàng có rất nhiều nhân viên. Với những khách hàng đang phân vân, họ có thể dành hơn một tiếng đồng hồ để tư vấn. Nhờ sự tận tâm này, khách hàng vui vẻ mua sắm và trở thành khách quen quay lại nhiều lần. Kết quả của việc tích lũy những nỗ lực như vậy là doanh số tăng trưởng chắc chắn, và hiện nay nơi đây đã trở thành cửa hàng chuyên doanh hàng đầu.\n\nB:\nCó một cửa hàng quần áo quy mô lớn tuy lúc nào cũng vắng vẻ thưa thớt nhưng lại liên tục tăng doanh thu trong thời gian dài.\nCửa hàng nào cũng rộng rãi, bên trong không bao giờ bị đông đúc chật chội. Lối đi cũng rộng đến mức xe đẩy hàng có thể dễ dàng tránh nhau, dù có dừng xe lại ngắm hàng cũng không gây vướng víu. Ngay cả người đi cùng trẻ nhỏ cũng có thể mua sắm mà không phải e ngại các khách hàng khác. Nghe nói hễ một chi nhánh nào bắt đầu đông khách là họ lại mở thêm cửa hàng mới ở gần đó, thật đáng kinh ngạc.\nTrong cửa hàng có đủ loại sản phẩm đa dạng, tất cả đều được treo trên móc phủ kín cả bức tường. Khách hàng có thể tìm thấy món đồ mình muốn chỉ trong nháy mắt nên có thể mua sắm xong xuôi mà không lãng phí thời gian. Phong cách kinh doanh như vậy được đánh giá cao, mức độ hài lòng của khách hàng lớn, dẫn đến tăng trưởng doanh thu.",
+    "questions": [
+      {
+        "id": "n1_2013_07_m11-1",
+        "prompt": "AとBで紹介されている店の共通点は何か。",
+        "choices": [
+          "商品が見やすく並べられていること",
+          "様々な商品がそろえられていること",
+          "時間を気にせずに買い物できること",
+          "客の要望を品ぞろえに反映していること"
+        ],
+        "answer": "様々な商品がそろえられていること",
+        "explanation": "Đoạn A nêu cửa hàng có đủ mọi loại sản phẩm để đáp ứng nhu cầu đa dạng (あらゆるタイプの商品が置かれている), còn đoạn B cũng nêu cửa hàng có nhiều chủng loại hàng hóa đa dạng (多種多様な商品があり). Do đó điểm chung là có sẵn nhiều loại sản phẩm đa dạng."
+      },
+      {
+        "id": "n1_2013_07_m11-2",
+        "prompt": "AとBで紹介されている店の経営方針は、どのような点で異なるか。",
+        "choices": [
+          "Aの店は客への対応を重視し、Bの店は客の買い物の効率を重視している。",
+          "Aの店は固定客の確保を重視し、Bの店は新規の客の増加を重視している。",
+          "Aの店は商品の価格設定を重視し、Bの店は顧客満足度を重視している。",
+          "Aの店は商品のデザイン性を重視し、Bの店は商品の実用性を重視している。"
+        ],
+        "answer": "Aの店は客への対応を重視し、Bの店は客の買い物の効率を重視している。",
+        "explanation": "Cửa hàng A lấy việc tiếp khách 1-1 tận tình làm nền tảng, sẵn sàng tư vấn hơn 1 giờ; trong khi cửa hàng B treo toàn bộ hàng lên tường để khách tìm ngay được thứ mình cần mà không mất thời gian. Vì vậy A chú trọng phục vụ khách hàng, còn B chú trọng hiệu quả mua sắm của khách."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2013_12_m11",
+    "passages": [
+      {
+        "label": "A",
+        "text": "近年食品問題への関心が高い。その多くは食品の安全性を不安視する声だ。すでに政府は中立の立場で公正に科学的評価を行う機関を設置し、企業も独自の検査や表示を行うなどの対策を始めた結果、以前より安全性は向上していると言える。\nしかし残念ながら、まだ消費者の安心感には結びついていない。今後必要なのは、安全な物は安全だと消費者が正しく理解できることではないだろうか。科学的に安全だと判断された食品が、消費者にも安全だと認知されれば消費者の安心につながる。そのためには、提供する側のわかりやすい説明とともに、消費者側もそれを理解するための科学的知識を備える必要があるだろう。"
+      },
+      {
+        "label": "B",
+        "text": "発生した食品事故に対して適切な対策がとられ、科学的に安全が証明された後も、いつまでもその食品の消費回復が見られないということはよくある。消費者が納得しないのである。（中略）\n安全に関しては、絶対安全ということはありえないにしても、コストさえ掛ければ技術的に安全度を上げることが可能である。しかも安全度は多くの場合、科学的に数値として明示できる。しかし安心の場合には、示された客観的な事実に納得するかどうかは、消費者一人一人の主観によっており、これを説得するのは簡単なことではない。安全を安心に繋げる難しさには、フードシステム（注）に対する消費者の信頼の程度が大きく関係する。消費者と生産者あるいは政府の間に信頼関係が構築されていれば、安全証明がほぼ同時に安心へと繋がる。\n（時子山ひろみ『安全で良質な食生活を手に入れる―フードシステム入門』による）\n（注）フードシステム：食品が生産者から消費者に届くまでの流れ"
+      }
+    ],
+    "translation": "A:\nNhững năm gần đây, sự quan tâm đối với vấn đề thực phẩm đang ở mức cao. Phần lớn trong số đó là những tiếng nói lo ngại về tính an toàn của thực phẩm. Chính phủ đã thành lập cơ quan thực hiện đánh giá khoa học công bằng trên lập trường trung lập, và các doanh nghiệp cũng bắt đầu triển khai các biện pháp như tự kiểm tra hay ghi nhãn riêng; kết quả là có thể nói mức độ an toàn đã được nâng cao hơn trước.\nThế nhưng đáng tiếc là điều đó vẫn chưa gắn kết được với cảm giác an tâm của người tiêu dùng. Điều cần thiết trong thời gian tới chẳng phải là việc người tiêu dùng có thể hiểu đúng rằng thứ an toàn là an toàn hay sao? Nếu thực phẩm được phán đoán là an toàn về mặt khoa học cũng được người tiêu dùng nhận thức là an toàn thì sẽ dẫn đến sự an tâm của người tiêu dùng. Để làm được điều đó, cùng với sự giải thích dễ hiểu từ phía nhà cung cấp, phía người tiêu dùng cũng cần trang bị kiến thức khoa học để hiểu được điều ấy.\n\nB:\nThường xuyên có chuyện ngay cả sau khi đã áp dụng các biện pháp thích hợp cho sự cố thực phẩm xảy ra và tính an toàn đã được chứng minh về mặt khoa học, mức tiêu thụ thực phẩm đó vẫn mãi không thấy hồi phục. Người tiêu dùng không thấy thuyết phục. (Lược)\nVề mặt an toàn, dù không thể nói là an toàn tuyệt đối, nhưng chỉ cần bỏ chi phí là có thể nâng cao độ an toàn về mặt kỹ thuật. Hơn nữa, trong nhiều trường hợp độ an toàn có thể được biểu thị rõ ràng bằng con số khoa học. Thế nhưng trong trường hợp sự an tâm, việc có bị thuyết phục bởi sự thật khách quan được đưa ra hay không lại tùy thuộc vào chủ quan của từng người tiêu dùng, và việc thuyết phục điều này không hề đơn giản. Sự khó khăn trong việc nối liền an toàn với an tâm có liên quan lớn đến mức độ tin tưởng của người tiêu dùng đối với hệ thống thực phẩm. Nếu giữa người tiêu dùng với nhà sản xuất hoặc chính phủ đã xây dựng được mối quan hệ tin cậy, thì chứng nhận an toàn sẽ gần như đồng thời dẫn đến sự an tâm.",
+    "questions": [
+      {
+        "id": "n1_2013_12_m11-1",
+        "prompt": "AとBの認識で共通しているのは何か。",
+        "choices": [
+          "食品の安全対策に消費者の意見が反映されていない。",
+          "食品問題への対策は安全性を考えるだけでは十分ではない。",
+          "食品の安全性に関して科学的な証明が重視されていない。",
+          "食品は絶対に安全だと言えなければ消費者は納得しない。"
+        ],
+        "answer": "食品問題への対策は安全性を考えるだけでは十分ではない。",
+        "explanation": "Cả A và B đều cho thấy dù tính an toàn đã được cải thiện hay chứng minh về mặt khoa học, điều đó vẫn chưa đủ để mang lại sự an tâm và thuyết phục người tiêu dùng."
+      },
+      {
+        "id": "n1_2013_12_m11-2",
+        "prompt": "AとBは、どうしたら消費者が安心を得られると述べているか。",
+        "choices": [
+          "AもBも、消費者自身が食の安全により関心を持つことで得られると述べている。",
+          "AもBも、消費者が信頼できる説明を生産者側がすることで得られると述べている。",
+          "Aは消費者が安全性を理解することで得られると述べ、Bは消費者と生産者側が信頼関係を築くことで得られると述べている。",
+          "Aは消費者が科学的知識を身に付けることで得られると述べ、Bは生産者側がより精度の高い安全証明をすることで得られると述べている。"
+        ],
+        "answer": "Aは消費者が安全性を理解することで得られると述べ、Bは消費者と生産者側が信頼関係を築くことで得られると述べている。",
+        "explanation": "Đoạn A cho rằng cần người tiêu dùng nhận thức đúng rằng thực phẩm an toàn là an toàn (消費者が安全だと認知されれば安心につながる); đoạn B nhấn mạnh nếu xây dựng được mối quan hệ tin cậy giữa người tiêu dùng và nhà sản xuất/chính phủ thì chứng nhận an toàn sẽ dẫn đến sự an tâm."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_07_m11",
+    "passages": [
+      {
+        "label": "A",
+        "text": "子どもたちが社会全般のあらゆる分野に関心を向けようとするとき、マンガはその垣根を低くしてくれる。これは、マンガというメディアの強みだと思う。気軽に手にしたマンガをきっかけに、知的好奇心が刺激されたりすることもあるだろう。正味15分たらずの休み時間、マンガの世界に入り込んでいた子どもたちの横顔を思い出す。マンガならではの魅力があることも確かだ。魅力は堪能してほしいし、強みは学校図書館活性化に利用したい。\nまだ人生の入り口ともいえる小学生。彼らを多様なメディアの魅力に出会わせたいという思いと、学校図書館が彼らにとって魅力的な場所であってほしいという思いがある。だから小学校でも（制約は多くても）選書のアンテナ（注）はマンガにもはっておいてほしいと、職を離れたいまも思っているのである。\n（若葉千佳子『子どもの本棚』2007年12月号による）\n（注）アンテナをはる：情報を集めるために常に気を配る"
+      },
+      {
+        "label": "B",
+        "text": "マンガを他の本と区別して考える方向は間違っているといえる。マンガを図書館に置くことによって、子どもは勉強しなくなるという神話から決別すべきである。学校図書館としては、絵本や写真集、童話や物語などの本の読み方を教えるように、マンガやアニメについてもその見方や特性を教えなくてはならないし、そのことを通して適切な学習資料を適切な場面で活用するようになると思われる。\n（中略）学校図書館の担当者は、図書購入に際して、直接学習に役立つ図書だけを購入するのでなく、長い目で見て子どもたちの学習や人格形成に役立つ図書も購入するゆとりを持つことが大切である。\n（渡部康夫『現代の図書館』第192号による）"
+      }
+    ],
+    "translation": "A:\nKhi trẻ em hướng sự quan tâm tới mọi lĩnh vực của xã hội nói chung, truyện tranh giúp hạ thấp rào cản đó. Tôi nghĩ đây là thế mạnh của phương tiện truyền thông mang tên truyện tranh. Cũng có khi từ cuốn truyện tranh tình cờ cầm lên, trí tò mò tri thức lại được kích thích. Tôi nhớ lại dáng vẻ chăm chú của những đứa trẻ đắm mình vào thế giới truyện tranh trong giờ ra chơi ngắn ngủi chưa đầy 15 phút. Quả thực truyện tranh có sức hấp dẫn riêng của nó. Tôi muốn các em được tận hưởng sức hấp dẫn đó, và muốn tận dụng thế mạnh ấy để làm cho thư viện trường học trở nên sôi nổi hơn.\nHọc sinh tiểu học vẫn có thể coi là mới bước vào ngưỡng cửa cuộc đời. Tôi mong muốn các em được tiếp xúc với sức hấp dẫn của nhiều loại hình truyền thông đa dạng, và mong thư viện trường học trở thành nơi hấp dẫn đối với các em. Vì vậy, ngay cả khi đã rời khỏi công việc, đến giờ tôi vẫn mong rằng ở trường tiểu học (dù có nhiều ràng buộc), người ta vẫn để mắt tìm chọn cả truyện tranh khi lựa sách.\n\nB:\nCó thể nói xu hướng tách biệt truyện tranh ra khỏi các loại sách khác là sai lầm. Cần phải từ bỏ cái huyền thoại cho rằng đặt truyện tranh trong thư viện sẽ khiến trẻ em không chịu học hành. Về phía thư viện trường học, giống như việc dạy cách đọc sách tranh, tập ảnh, truyện đồng thoại hay truyện kể, thì đối với truyện tranh hay hoạt hình cũng phải dạy cách nhìn nhận và đặc tính của chúng; thông qua đó, các em sẽ biết vận dụng tài liệu học tập phù hợp vào đúng tình huống.\n(Lược) Người phụ trách thư viện trường học khi mua sách, đừng chỉ mua những cuốn sách có ích trực tiếp cho việc học, mà điều quan trọng là cần có sự rộng mở để mua cả những cuốn sách xét về lâu dài sẽ giúp ích cho việc học tập và hình thành nhân cách của trẻ em.",
+    "questions": [
+      {
+        "id": "n1_2014_07_m11-1",
+        "prompt": "漫画について、AとBはどのように述べているか。",
+        "choices": [
+          "AもBも、子どもにとって魅力的なメディアだと述べている。",
+          "AもBも、子どもの学習の妨げになるという考えは間違いだと述べている。",
+          "Aは子どもの知識を深めるのに役立つと述べ、Bは学習資料などとして活用できると述べている。",
+          "Aは子どもの関心を広げるきっかけになると述べ、Bは見方や特性を教えれば子どものためになると述べている。"
+        ],
+        "answer": "Aは子どもの関心を広げるきっかけになると述べ、Bは見方や特性を教えれば子どものためになると述べている。",
+        "explanation": "Đoạn A viết truyện tranh giúp hạ thấp rào cản khi trẻ hướng sự quan tâm tới mọi lĩnh vực và kích thích trí tò mò tri thức; đoạn B viết cần dạy cách xem và đặc tính của truyện tranh, qua đó trẻ sẽ biết vận dụng tài liệu học tập phù hợp."
+      },
+      {
+        "id": "n1_2014_07_m11-2",
+        "prompt": "学校図書館に漫画を置くことについて、AとBはどのように述べているか。",
+        "choices": [
+          "AもBも、他の本と同じように選択肢に含めたほうがよいと述べている。",
+          "AもBも、図書館が魅力的な場所になるのでよいと述べている。",
+          "Aは図書館の活性化につながるのでよいと述べ、Bは直接学習に役立つものならよいと述べている。",
+          "Aは図書の選択は慎重にならざるをえないと述べ、Bは長期的な視点で検討すべきだと述べている。"
+        ],
+        "answer": "AもBも、他の本と同じように選択肢に含めたほうがよいと述べている。",
+        "explanation": "Đoạn A mong muốn việc chọn sách ở trường tiểu học vẫn chú ý đến cả truyện tranh; đoạn B phê phán việc tách biệt truyện tranh khỏi các sách khác và khuyên nên mua cả sách giúp ích cho việc học và nhân cách về lâu dài."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2014_12_m11",
+    "passages": [
+      {
+        "label": "A",
+        "text": "世界遺産への関心が高まるのは喜ばしい。各地で登録をめざす動きも活発化している。新聞をはじめとしたメディアがそれらを報じる機会も増えた。ただ、いつも気になるのは、そこに「地元では観光振興に結びつくのを期待している」といったたぐいの文言が、必ずと言ってよいほど目につくことだ。\n私としては、観光・経済効果の拡大を否定はしないし、文化財保護との両立はできると考えている。しかし、近年の状況を眺めると、遺産の保護という基本理念が、あまりにも置き去りにされてしまってはいないだろうか。\n（中村俊介『世界遺産が消えてゆく』による）"
+      },
+      {
+        "label": "B",
+        "text": "日本では映像や書籍など、さまざまなメディアで世界遺産を商品化し、パッケージ・ツアーが数多く組まれ、観光産業と深く結び付く。だが、それは本当に建築や自然を愛し、歴史への理解を深める人間を増やしているのだろうか。\n（中略）\n世界遺産であろうとなかろうと、建築の価値は個別に判断すればいい。人間も肩書きだけで、すべてを理解できないだろう。世界遺産に認定されたからといって、株のように、建築の価値が上昇するわけではない。もちろん、観光資源として巨額の富をもたらすだろうが、モノとしては同じままである。私が気になるのは、世界遺産だけを特別視するあまり、逆にそれ以外のものはがんばって保存しなくてもいいという風潮を助長するのではないかということだ。\n（五十嵐太郎『建築はいかに社会と回路をつなぐのか』による）"
+      }
+    ],
+    "translation": "A:\nViệc sự quan tâm đối với Di sản Thế giới ngày càng tăng là điều đáng mừng. Phong trào hướng tới việc đăng ký công nhận ở các địa phương cũng trở nên sôi nổi. Cơ hội báo chí và các phương tiện truyền thông đưa tin về chúng cũng tăng lên. Chỉ có điều, tôi luôn thấy băn khoăn là ở đó hầu như chắc chắn sẽ đập vào mắt những câu chữ kiểu như 'Tại địa phương đang kỳ vọng điều này sẽ gắn liền với việc thúc đẩy du lịch'.\nVề phần mình, tôi không phủ nhận việc mở rộng hiệu quả du lịch, kinh tế và cho rằng có thể song hành cùng việc bảo vệ tài sản văn hóa. Thế nhưng, nhìn vào tình hình những năm gần đây, chẳng phải lý tưởng cơ bản là bảo vệ di sản đang bị bỏ quên quá mức hay sao?\n\nB:\nTại Nhật Bản, người ta thương mại hóa Di sản Thế giới trên đủ loại phương tiện truyền thông như phim ảnh hay sách vở, rất nhiều tour trọn gói được thiết kế, gắn kết sâu sắc với ngành công nghiệp du lịch. Nhưng liệu điều đó có thực sự làm tăng thêm những người yêu kiến trúc, thiên nhiên và đào sâu hiểu biết về lịch sử hay không?\n(Lược)\nDù có là Di sản Thế giới hay không thì giá trị của công trình kiến trúc cũng nên được đánh giá riêng biệt. Con người cũng đâu thể hiểu hết mọi thứ chỉ qua chức danh. Không phải cứ được công nhận là Di sản Thế giới thì giá trị của công trình lại tăng vọt lên như cổ phiếu. Dĩ nhiên nó sẽ mang lại nguồn lợi khổng lồ với tư cách tài nguyên du lịch, nhưng xét về bản thân sự vật thì vẫn y nguyên như cũ. Điều khiến tôi lo ngại là vì quá coi trọng riêng Di sản Thế giới, ngược lại có thể sẽ tiếp tay cho xu hướng cho rằng những thứ ngoài danh sách đó không cần phải cố gắng bảo tồn nữa hay không.",
+    "questions": [
+      {
+        "id": "n1_2014_12_m11-1",
+        "prompt": "近年の世界遺産について、AとBが共通して認識している点は何か。",
+        "choices": [
+          "世界遺産の報道のしかたが過剰になってきている。",
+          "世界遺産への登録をめざす動きが過熱している。",
+          "世界遺産への登録で登録以前より価値が上がる。",
+          "世界遺産は観光振興と密接に関係している。"
+        ],
+        "answer": "世界遺産は観光振興と密接に関係している。",
+        "explanation": "Đoạn A nhắc đến kỳ vọng gắn với thúc đẩy du lịch và hiệu quả kinh tế - du lịch; đoạn B nói rõ di sản được thương mại hóa, lập nhiều tour trọn gói, gắn kết sâu sắc với ngành du lịch và mang lại nguồn lợi tài nguyên du lịch."
+      },
+      {
+        "id": "n1_2014_12_m11-2",
+        "prompt": "AとBは、世界遺産をめぐってどのような姿勢を持つべきだと述べているか。",
+        "choices": [
+          "AもBも、世界遺産への登録による経済効果は期待すべきではないと述べている。",
+          "AもBも、認定にかかわらず文化財として価値のあるものは保護すべきだと述べている。",
+          "Aは保護という本来の目的に立ち戻るべきだと述べ、Bは認定に惑わされずもの自体の価値を見定めるべきだと述べている。",
+          "Aは世界遺産に値するか冷静に再検討すべきだと述べ、Bは世界遺産だけを特別視せず他にも目を向けるべきだと述べている。"
+        ],
+        "answer": "Aは保護という本来の目的に立ち戻るべきだと述べ、Bは認定に惑わされずもの自体の価値を見定めるべきだと述べている。",
+        "explanation": "Đoạn A nhấn mạnh lý tưởng cơ bản là bảo vệ di sản đang bị bỏ quên; đoạn B cho rằng không cần dựa vào danh hiệu Di sản Thế giới mà nên đánh giá giá trị của từng công trình một cách độc lập vì bản chất vật thể không thay đổi."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_07_m11",
+    "passages": [
+      {
+        "label": "A",
+        "text": "子どもの昆虫採集について、生命尊重や希少種保護の観点からの批判的な意見が聞かれる。これに対しては、子どもが採集する数など微々たるものなのだから、自然と触れ合うことのメリットを重視すべきだという反論もある。\n確かに幼少期の自然体験は自然観の形成に必要ではあるが、実際に子どもの昆虫採集の様子を見ると、子どもが魅力を感じているのは捕獲の瞬間だけだ。子どもの興味に任せるだけではただの遊びにしかならない。そのため、昆虫採集をより有意義な体験にするには、大人からの働きかけが必要だ。昆虫の体や生態を見て知る姿勢を教え、子どもが種の多様性に気づくようにすることが大切だ。"
+      },
+      {
+        "label": "B",
+        "text": "虫取りに夢中になって時間を忘れてしまう子や自分のつかまえたバッタ（注）に見入ってしまう子は、もうその活動の中にその子どものよさや可能性が秘められている。「どこがおもしろいの」と訊ねれば、彼らは根拠を持って今自分が価値を持って見つめているものについて答えてくれるだろう。彼らの学びは、もうすでに始まっているのだ。\n学びを通して、自然に対し自分なりの意味を構築していく中で「生命観」も「自然観」も進化していく。それに伴って、「生命愛護」「自然環境との共存」という心情も深化していくものだろう。（中略）そのように考えるとき、自然に対して自分なりの意味を見いだせるかということ、実感を伴った理解が行われるかということを抜きにして、「生命愛護」も「自然環境との共生」も語ることはできないだろう。\n（角屋重樹・森本信也編著『小学校理科教育はこう変わる―ニューサイエンスを求めて』による）\n（注）バッタ：昆虫の一種"
+      }
+    ],
+    "translation": "A:\nVề việc bắt côn trùng của trẻ em, người ta thường nghe thấy những ý kiến phê phán từ góc độ tôn trọng sự sống hay bảo vệ các loài quý hiếm. Đối lại với điều này, cũng có ý kiến phản bác rằng số lượng mà trẻ em bắt chỉ là rất nhỏ bé nên cần coi trọng lợi ích của việc tiếp xúc với thiên nhiên.\nQuả thực trải nghiệm thiên nhiên thời thơ ấu là cần thiết cho việc hình thành quan niệm về tự nhiên, nhưng khi quan sát thực tế cảnh trẻ em bắt côn trùng, thứ khiến trẻ thấy hấp dẫn chỉ là khoảnh khắc bắt được mà thôi. Nếu chỉ phó mặc cho sự hứng thú của trẻ thì nó chỉ dừng lại ở một trò chơi đơn thuần. Vì vậy, để biến việc bắt côn trùng thành một trải nghiệm có ý nghĩa hơn, cần có sự tác động từ người lớn. Điều quan trọng là dạy cho trẻ thái độ quan sát, tìm hiểu cơ thể và tập tính của côn trùng, giúp trẻ nhận ra sự đa dạng của các loài.\n\nB:\nNhững đứa trẻ say mê bắt côn trùng đến quên cả thời gian hay chăm chú ngắm nhìn con châu chấu mình vừa bắt được, thì ngay trong hoạt động đó đã ẩn chứa nét tốt đẹp và tiềm năng của đứa trẻ ấy rồi. Nếu ta hỏi 'Thú vị ở chỗ nào thế?', hẳn chúng sẽ trả lời một cách có căn cứ về thứ mà mình đang trân trọng ngắm nhìn. Việc học của chúng thực ra đã bắt đầu rồi đấy.\nThông qua việc học, trong quá trình tự xây dựng ý nghĩa riêng cho mình đối với thiên nhiên, cả 'quan niệm về sự sống' lẫn 'quan niệm về tự nhiên' đều phát triển. Kèm theo đó, tình cảm 'yêu thương bảo vệ sự sống' và 'chung sống cùng môi trường tự nhiên' cũng sẽ ngày càng sâu sắc. (Lược) Khi nghĩ như vậy, nếu tách rời việc liệu trẻ có tự tìm thấy ý nghĩa cho riêng mình đối với thiên nhiên hay không và việc có diễn ra sự thấu hiểu đi kèm cảm nhận thực tế hay không, thì chẳng thể nào nói đến 'bảo vệ sự sống' hay 'cộng sinh với môi trường tự nhiên' được.",
+    "questions": [
+      {
+        "id": "n1_2015_07_m11-1",
+        "prompt": "子どもが昆虫をつかまえることについて、AとBはどのように考えているか。",
+        "choices": [
+          "Aは観察する姿勢を身につけさせれば有益になると考え、Bは実感を伴った自然の理解に役立つと考えている。",
+          "Aは子どもの興味に任せるだけでは十分ではないと考え、Bは興味を持った子どもには積極的に勧めたほうがいいと考えている。",
+          "Aは自然を知るきっかけにはならないと考え、Bは子どものよさや可能性を伸ばすきっかけになると考えている。",
+          "Aは種の多様性を知る上で重要だと考え、Bは成長過程において欠かせない経験だと考えている。"
+        ],
+        "answer": "Aは観察する姿勢を身につけさせれば有益になると考え、Bは実感を伴った自然の理解に役立つと考えている。",
+        "explanation": "Đoạn A cho rằng để việc bắt côn trùng có ý nghĩa hơn cần người lớn dạy thái độ quan sát cơ thể và tập tính côn trùng; đoạn B cho rằng trẻ say mê bắt và ngắm côn trùng là đang bắt đầu việc học và giúp hình thành sự thấu hiểu gắn với cảm nhận thực tế về thiên nhiên."
+      },
+      {
+        "id": "n1_2015_07_m11-2",
+        "prompt": "AとBの認識で共通していることは何か。",
+        "choices": [
+          "子どもの成長過程で、自然保護に対する心情が深められていく。",
+          "子ども時代の自然との触れ合いを通した学びが自然観の基礎になる。",
+          "子どもの自発的な体験や学びだけでは自然観の形成には十分ではない。",
+          "自然体験が多い子どものほうが、自然保護の精神が強くなるわけではない。"
+        ],
+        "answer": "子ども時代の自然との触れ合いを通した学びが自然観の基礎になる。",
+        "explanation": "Đoạn A thừa nhận trải nghiệm thiên nhiên thời thơ ấu cần thiết cho việc hình thành quan niệm tự nhiên (自然観の形成に必要); đoạn B nêu việc học thông qua tiếp xúc với thiên nhiên giúp phát triển quan niệm sự sống và quan niệm tự nhiên."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2015_12_m11",
+    "passages": [
+      {
+        "label": "A",
+        "text": "現在の若者世代は、「車離れ」などの言葉に象徴されるように消費に対して消極的な世代だととらえられることが多い。高級車やブランド品などかつて若者があこがれたものに見向きもしない若者が増加しているという。要因の一つとしては、収入が少なく未来に希望が持てないために節約志向の若者が増えていることがあると言われているが、生まれたときから多くのものに囲まれて育ったおかげで、ものそのものに対する欲求が低いことも挙げられよう。\nとはいえ、そのような若者たちも全く消費をしないわけではない。彼らは、単なるものだけではなく、人とのつながりや体験を共有するためにお金を使うのだ。"
+      },
+      {
+        "label": "B",
+        "text": "若者の消費実態を俯瞰（注1）すると、今の若者は、デフレや流通環境の進化による消費社会の成熟化、情報通信をはじめとする技術進化の恩恵を受けて、バブル期（注2）の若者よりもお金をかけずに多様な商品・サービスを楽しめる環境にある。安価で高品質な商品・サービスがあふれ、娯楽も多様化していることで、選択できる対象も増えている。こういった変化によって、今の若者では消費に対するモノサシが変わり、「クルマ」や「高級ブランド品」といったバブル期の若者が欲していたものへの興味関心が相対的に薄れているのだろう。\nつまり、「若者はお金を使わない」わけではなく、お金を使わなくて済むようになり、価値観の変化により欲するものが変わってきている。\n（久我尚子『若者は本当にお金がないのか？―統計データが語る意外な真実』による）\n（注1）俯瞰する：ここでは、全体を見る\n（注2）バブル期：1980年代後半から1990年代初頭の、日本の景気が非常によかった時期"
+      }
+    ],
+    "translation": "A:\nThế hệ trẻ hiện nay thường bị nhìn nhận là thế hệ tiêu cực đối với tiêu dùng, tiêu biểu qua những cụm từ như 'xa rời ô tô'. Nghe nói ngày càng có nhiều người trẻ chẳng thèm ngó ngàng tới những thứ mà giới trẻ ngày xưa từng khao khát như xe sang hay hàng hiệu. Một trong những nguyên nhân được cho là do thu nhập ít và không có hy vọng vào tương lai nên số người trẻ có xu hướng tiết kiệm tăng lên, nhưng cũng có thể kể đến việc nhờ lớn lên trong sự bao bọc của rất nhiều vật chất ngay từ khi sinh ra nên ham muốn đối với bản thân đồ vật ở họ vốn dĩ thấp.\nTuy nhiên, những người trẻ như vậy cũng không phải là hoàn toàn không tiêu dùng. Họ không chỉ tiêu tiền cho đồ vật đơn thuần, mà dùng tiền để chia sẻ trải nghiệm và kết nối với mọi người.\n\nB:\nKhi nhìn bao quát thực trạng tiêu dùng của giới trẻ, giới trẻ ngày nay nhờ được hưởng lợi từ sự trưởng thành của xã hội tiêu dùng do giảm phát và sự tiến hóa của môi trường phân phối, cũng như tiến bộ công nghệ mà tiêu biểu là thông tin truyền thông, nên đang ở trong môi trường có thể tận hưởng đa dạng sản phẩm và dịch vụ mà không tốn nhiều tiền như giới trẻ thời kỳ bong bóng kinh tế. Vì sản phẩm, dịch vụ giá rẻ mà chất lượng cao tràn ngập, hình thức giải trí cũng đa dạng hóa nên đối tượng có thể lựa chọn cũng tăng lên. Nhờ những thay đổi đó, thước đo đối với tiêu dùng ở giới trẻ hiện nay đã thay đổi, khiến sự quan tâm hứng thú đối với những thứ mà giới trẻ thời bong bóng từng khao khát như 'xe hơi' hay 'hàng hiệu cao cấp' tương đối nhạt đi.\nNói cách khác, không phải là 'giới trẻ không tiêu tiền', mà là họ không cần phải tốn nhiều tiền nữa, và do sự thay đổi về hệ giá trị nên thứ họ mong muốn cũng đang thay đổi theo.",
+    "questions": [
+      {
+        "id": "n1_2015_12_m11-1",
+        "prompt": "現代の若者の消費傾向について、AとBはどのように述べているか。",
+        "choices": [
+          "AもBも、消費の対象が変化していると述べている。",
+          "AもBも、ものそのものに対する興味関心が低くなったと述べている。",
+          "Aはものを買わなくなったと述べ、Bは品質にこだわらなくなったと述べている。",
+          "Aは消費の対象がものではなくなったと述べ、Bは自身のために消費するようになったと述べている。"
+        ],
+        "answer": "AもBも、消費の対象が変化していると述べている。",
+        "explanation": "Đoạn A nêu giới trẻ tiêu tiền cho kết nối con người và chia sẻ trải nghiệm chứ không chỉ đồ vật đơn thuần; đoạn B kết luận do giá trị quan thay đổi nên thứ họ mong muốn cũng đang thay đổi (欲するものが変わってきている). Cả hai đều chỉ ra đối tượng tiêu dùng đã thay đổi."
+      },
+      {
+        "id": "n1_2015_12_m11-2",
+        "prompt": "若者の消費傾向の変化の要因について、AとBが共通して指摘している点は何か。",
+        "choices": [
+          "若者の購買力が下がったこと",
+          "若者が節約を好むようになったこと",
+          "若者がものに恵まれた環境にあること",
+          "若者にとって魅力的なものが少ないこと"
+        ],
+        "answer": "若者がものに恵まれた環境にあること",
+        "explanation": "Đoạn A nói giới trẻ sinh ra và lớn lên được bao quanh bởi nhiều vật chất (生まれたときから多くのものに囲まれて育った); đoạn B nói thị trường tràn ngập hàng hóa, dịch vụ giá rẻ chất lượng cao và đa dạng. Cả hai đều chỉ ra môi trường dồi dào vật chất/hàng hóa."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_07_m11",
+    "passages": [
+      {
+        "label": "A",
+        "text": "企業のような組織では、上下関係、年齢、性別などのさまざまな要因により、普段からメンバー全員がフラットに（注1）話し合える雰囲気がない場合も少なくありません。さらに、会議の場になると、誰かに対する遠慮や、ライバル心などが作用して、メンバーからまったく発言が出なかったり、話が平行線のまますり合わない、などといったことが起こってしまいます。\nこうした状況を活性化させて、メンバー全員でアイデアを出していくために重要なのが、チームリーダーからメンバーへ質問をすることです。\nチームリーダーという立場になると、ついつい、自分の考えや答えを、メンバーに提示してしまいがちですが、そうやって出た結論は得てして（注2）予定調和（注3）になりがちです。\nチームで創造的なアイデアを出していくためには、メンバーの内側にあるものを引き出すことが重要であり、そのきっかけを与えるのが「質問」なのです。\n（博報堂ブランドデザイン『チームのアイデア力―アイデアが出るチームになるための5つのステップ』による）"
+      },
+      {
+        "label": "B",
+        "text": "組織の力を生かすには、メンバー同士の積極的な意見交換が欠かせない。しかし再三会議は行われるものの、役職や人間関係を気にしすぎて積極的な議論にならず、生産性がないという声も聞かれる。こうした状況を打開するために、リーダーは会議でどうすべきか。\nまずリーダーが自身の明確なビジョンをメンバーに提示し、それについて広く意見を求めることが大切だ。目標がはっきり定まっていて、それに向けて具体的方策を練るという議論ならば、メンバーも発言しやすい。また、さまざまな方向性の意見が出て一つの結論へ収束させられないという非効率な事態も避けられる。リーダーは、目指すべき方向を示し、メンバーと議論を深めていける場を作ることが重要だ。\n（注1）フラットに：ここでは、対等に\n（注2）得てして：ともすれば\n（注3）予定調和：ここでは、無難なもの"
+      }
+    ],
+    "translation": "A:\nTrong một tổ chức như doanh nghiệp, do nhiều yếu tố như quan hệ trên dưới, tuổi tác, giới tính..., không ít trường hợp bình thường đã không có bầu không khí để toàn thể thành viên trao đổi bình đẳng với nhau. Hơn nữa, khi bước vào cuộc họp, tâm lý nể nang ai đó hay tâm lý cạnh tranh tác động khiến các thành viên hoàn toàn không phát biểu, hoặc câu chuyện cứ đi theo hai đường thẳng song song không khớp được với nhau.\nĐể làm sống động tình trạng này và giúp tất cả thành viên cùng đưa ra ý tưởng, điều quan trọng là trưởng nhóm phải đặt câu hỏi cho các thành viên.\nKhi đứng ở vị trí trưởng nhóm, người ta thường vô tình đưa ra suy nghĩ hay đáp án của bản thân cho thành viên, nhưng kết luận rút ra theo cách đó rất dễ trở thành thứ an toàn, rập khuôn.\nĐể cả nhóm đưa ra được những ý tưởng sáng tạo, điều quan trọng là khơi gợi được những gì nằm bên trong các thành viên, và thứ tạo ra cơ hội cho điều đó chính là 'câu hỏi'.\n\nB:\nĐể phát huy sức mạnh của tổ chức, việc trao đổi ý kiến tích cực giữa các thành viên là điều không thể thiếu. Thế nhưng, dù các cuộc họp được tổ chức hết lần này đến lần khác, vẫn có những tiếng nói cho rằng vì quá để ý đến chức vụ hay quan hệ cá nhân nên không thể thảo luận tích cực, dẫn đến thiếu hiệu quả. Để phá vỡ tình trạng này, người lãnh đạo nên làm gì trong cuộc họp?\nTrước hết, điều quan trọng là người lãnh đạo phải trình bày tầm nhìn rõ ràng của bản thân cho các thành viên và kêu gọi ý kiến rộng rãi về tầm nhìn đó. Nếu mục tiêu được xác định rõ ràng và cuộc thảo luận hướng tới việc xây dựng phương sách cụ thể cho mục tiêu ấy, các thành viên cũng dễ phát biểu hơn. Ngoài ra, cũng tránh được tình huống thiếu hiệu quả khi có quá nhiều ý kiến theo các hướng khác nhau khiến không thể quy tụ về một kết luận. Người lãnh đạo cần chỉ ra phương hướng cần hướng tới và tạo ra một không gian để có thể thảo luận sâu sắc cùng các thành viên.",
+    "questions": [
+      {
+        "id": "n1_2016_07_m11-1",
+        "prompt": "企業の問題点として、AとBが共通して指摘している点は何か。",
+        "choices": [
+          "社内の人間関係が悪いこと。",
+          "社内で無駄な会議が多すぎること。",
+          "社内会議で活発な議論が行われないこと。",
+          "社内会議の結論が業績向上に結びつかないこと。"
+        ],
+        "answer": "社内会議で活発な議論が行われないこと。",
+        "explanation": "Đoạn A nói trong cuộc họp do nể nang hoặc cạnh tranh nên không có phát biểu hoặc không khớp ý kiến; đoạn B nói dù họp nhiều lần nhưng vì quá để ý chức vụ, quan hệ nên không thành thảo luận tích cực. Cả hai đều chỉ ra việc thảo luận sôi nổi không diễn ra trong cuộc họp."
+      },
+      {
+        "id": "n1_2016_07_m11-2",
+        "prompt": "会議でのリーダーの姿勢について、AとBはどのように述べているか。",
+        "choices": [
+          "AもBも、メンバーから出た意見をうまく調整することが重要だと述べている。",
+          "AもBも、自身の意見は控えて、質問でメンバーの意見を引き出すことが重要だと述べている。",
+          "Aはメンバー同士で話し合うことが重要だと述べ、Bは自身の考えを示してメンバーの意見を求めるべきだと述べている。",
+          "Aは質問をしてメンバーの意見を集めるべきだと述べ、Bは目標を明確に示して議論を進めることが重要だと述べている。"
+        ],
+        "answer": "Aは質問をしてメンバーの意見を集めるべきだと述べ、Bは目標を明確に示して議論を進めることが重要だと述べている。",
+        "explanation": "Đoạn A nhấn mạnh trưởng nhóm cần đặt câu hỏi để khơi gợi ý tưởng của thành viên chứ không vội đưa ra đáp án; ngược lại, đoạn B khuyên lãnh đạo trước hết phải đưa ra tầm nhìn và mục tiêu rõ ràng rồi mới kêu gọi ý kiến thảo luận."
+      }
+    ],
+    "level": "N1"
+  },
+  {
+    "id": "n1_2016_12_m11",
+    "passages": [
+      {
+        "label": "A",
+        "text": "雑談はいろいろな意見を交換し合うことによって、ヒントを得ようというスケールの大きな場である。そこにいる誰もが自由に発言する権利を持っている。仮に自分とは反対意見であっても、まずは聞くという姿勢を保つこと、心理学のカウンセリングと同じである。そして相手の発言に対して、自分の意見を軽い気持ちで述べる、それが雑談である。\nどんなに間違っている、バカバカしいと思われる意見であっても、いったんそれを受け入れること。「なぜあの人はこのような発言をするのか」と考えていくと、自分がそれまで見落としていたことがあることに気がつくこともある。\n「話し上手は聞き上手」という言葉があるように、雑談では「いかに発言するか」よりも「いかに聞くか」が大切になる。\n（多胡輝『人の心をつかむ「雑談力」情報が集まる「雑談力」』による）"
+      },
+      {
+        "label": "B",
+        "text": "雑談は無駄だという人がいるが、本当にそうだろうか。辞書を調べると『無駄話』という意味もあるが、『さまざまなことを気楽に話し合うこと』という意味もある。気楽な気持ちのとき、人は本音を話すものだ。バカらしいと思う話もあるかもしれないが、雑談の中から相手の人間性が見えてくる。\nそうはいっても、気楽に話せる雰囲気を作るのは簡単なことではない。まずは、自分から話のきっかけになりそうな小さなエピソードを話そう。相手が話に乗って（注）きたと思ったら、そこで自分の本音を話してみよう。そうすれば、相手もやがて心を開いて話し始めるだろう。そうなれば、雑談も意味のある時間となる。\n（注）話に乗る：ここでは、話に興味を持つ"
+      }
+    ],
+    "translation": "A:\nTrò chuyện phiếm là một không gian rộng lớn nơi mọi người trao đổi đủ loại ý kiến để tìm kiếm gợi ý. Bất kỳ ai ở đó đều có quyền tự do phát biểu. Cho dù là ý kiến trái ngược với mình, trước hết vẫn phải giữ thái độ lắng nghe, giống như tham vấn tâm lý vậy. Và đối với phát ngôn của đối phương, ta nhẹ nhàng nêu lên ý kiến của mình, đó chính là trò chuyện phiếm.\nDù ý kiến đó có vẻ sai lầm hay ngớ ngẩn đến đâu, trước tiên hãy thử đón nhận nó. Khi suy nghĩ 'Tại sao người kia lại phát biểu như thế?', có khi ta sẽ nhận ra những điều mà trước đó mình từng bỏ sót.\nNhư câu nói 'Người khéo nói là người khéo nghe', trong trò chuyện phiếm, 'lắng nghe như thế nào' quan trọng hơn 'phát biểu như thế nào'.\n\nB:\nCó người nói chuyện phiếm là vô ích, nhưng liệu có đúng thế không? Tra từ điển thì đúng là có nghĩa 'chuyện tầm phào', nhưng cũng có nghĩa là 'thoải mái trò chuyện với nhau về nhiều điều'. Khi tâm trạng thoải mái, con người thường nói ra tiếng lòng thật của mình. Có thể cũng có những câu chuyện nghe thật ngớ ngẩn, nhưng từ trong cuộc trò chuyện phiếm, nhân cách của đối phương sẽ hiện ra.\nNói vậy nhưng tạo ra bầu không khí để trò chuyện thoải mái không phải điều dễ dàng. Trước hết, hãy tự mình kể một mẩu chuyện nhỏ có thể làm cái cớ gợi chuyện. Khi thấy đối phương bắt đầu hứng thú vào câu chuyện, lúc đó hãy thử nói ra tiếng lòng thật của mình. Làm vậy thì chẳng mấy chốc đối phương cũng sẽ mở lòng và bắt đầu nói. Khi đó, cuộc trò chuyện phiếm cũng trở thành khoảng thời gian có ý nghĩa.",
+    "questions": [
+      {
+        "id": "n1_2016_12_m11-1",
+        "prompt": "雑談の良い点について、AとBはどのように述べているか。",
+        "choices": [
+          "Aはお互いの考えを認め合えると述べ、Bは相手の人間性が見えてくると述べている。",
+          "Aは相手と意見交換ができると述べ、Bはバカらしい話をしても受け入れてもらえると述べている。",
+          "Aは自分が気づいていなかったことに気づけると述べ、Bは相手の本音を知ることができると述べている。",
+          "Aは誰もが自由に意見を発言できると述べ、Bは相手と自分との共通点を見つけることができると述べている。"
+        ],
+        "answer": "Aは自分が気づいていなかったことに気づけると述べ、Bは相手の本音を知ることができると述べている。",
+        "explanation": "Đoạn A viết khi suy nghĩ về lý do đối phương phát ngôn như vậy, ta có thể nhận ra điều mình từng bỏ sót (自分がそれまで見落としていたことがあることに気がつく); đoạn B viết trong lúc trò chuyện thoải mái, đối phương sẽ mở lòng nói ra tiếng lòng thật (本音) và nhân cách của họ."
+      },
+      {
+        "id": "n1_2016_12_m11-2",
+        "prompt": "雑談をするときの姿勢について、AとBはどのように述べているか。",
+        "choices": [
+          "AもBも、相手の話をよく聞くことが大切だと述べている。",
+          "AもBも、相手と自分が同じぐらいの割合で話すようにしようと述べている。",
+          "Aは相手の話を聞くことが大切だと述べ、Bは自分から話すようにしようと述べている。",
+          "Aは相手の発言の意図を考えることが大切だと述べ、Bはまずは相手に話をさせることが大切だと述べている。"
+        ],
+        "answer": "Aは相手の話を聞くことが大切だと述べ、Bは自分から話すようにしようと述べている。",
+        "explanation": "Đoạn A khẳng định 'いかに聞くか' (lắng nghe như thế nào) quan trọng hơn; còn đoạn B khuyên trước hết hãy tự mình kể một mẩu chuyện nhỏ rồi nói ra tiếng lòng thật của mình (まずは、自分から話のきっかけになりそうな小さなエピソードを話そう) để dẫn dắt đối phương mở lòng."
+      }
+    ],
+    "level": "N1"
   }
 ]
